@@ -97,7 +97,7 @@ window.PLAYLIST = [
     "artist": "Navraj Hans",
     "year": 2015,
     "q": "Wakhra Swag Navraj Hans",
-    "yt": null
+    "yt": "UALLjt6veOc"
   },
   {
     "title": "Brown Munde",

@@ -310,7 +310,7 @@ ceiling; 16 is the floor. Chhath currently has 8 and needs expanding.
 Existing scripts already do most of the work:
 
 - `scripts/harvest-ids.mjs` — cheap id harvesting from big playlists (1 unit per
-  50 items). Use it first.
+  50 items). Retired with the public-playlist model; tapes are hand-curated now.
 - `scripts/fill-ids.mjs` — exact search for leftovers (100 units each). Retired
   with the sync workflow; the tapes are hand-curated now.
 - `scripts/verify-ids.mjs` — already rejects compilations, wrong artists and

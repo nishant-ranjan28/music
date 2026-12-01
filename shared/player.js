@@ -648,7 +648,7 @@
 
     if (misses >= 4) {
       setStatus(
-        "no playable video ids in this playlist — see README, then run fill-ids" + link
+        "no playable video ids in this station" + link
       );
       return;
     }

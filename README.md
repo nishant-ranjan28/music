@@ -56,7 +56,7 @@ shared/base.css        design system — all themes set the same token names
 shared/player.js       playlist controller (YouTube IFrame API, hidden iframe)
 themes/themes.mjs      ← the only file you normally edit: one config per station
 build.mjs              generates sites/ + the hub index.html
-scripts/fill-ids.mjs   resolves YouTube video ids via the Data API
+scripts/verify-ids.mjs checks each track's YouTube id is embeddable and a real song
 sites/<slug>/          generated: index.html, theme.css, playlist.js, og.svg, favicon.svg
 index.html             generated hub linking all stations
 favicon.svg            generated hub icon
@@ -101,20 +101,16 @@ Everything else in `base.css` has a fallback. Useful optional ones: `--bg-gradie
 API in a hidden iframe, which is the licensed path. Do not swap in self-hosted MP3s
 of copyrighted songs.
 
-Each track has a `yt` field holding an 11-character video id. These are the fallback
-the player uses when a station's playlist fails to load, and they also supply the
-display title and artist for any track the playlist happens to contain. Fill missing
-ones with:
+Each track has a `yt` field holding an 11-character video id. The id is what the
+player loads, and it supplies the display title and artist. Check the ids with:
 
 ```bash
-YT_API_KEY=xxxx node scripts/fill-ids.mjs            # every station
-YT_API_KEY=xxxx node scripts/fill-ids.mjs ghazal     # one station
+YT_API_KEY=xxxx node scripts/verify-ids.mjs            # every station
+YT_API_KEY=xxxx node scripts/verify-ids.mjs ghazal     # one station
 ```
 
 Get a key at console.cloud.google.com → enable **YouTube Data API v3** → create an
-API key. Search costs 100 quota units per call against a 10,000/day default, so
-budget roughly 100 tracks per day, or request more quota. Already-filled ids are
-skipped on re-runs.
+API key. The check costs about 1 quota unit per 50 ids, so the whole catalogue is cheap.
 
 Or fill them by hand — the id is the `v=` parameter of a YouTube watch URL:
 
@@ -177,51 +173,17 @@ happens when you run it locally with `python3 -m http.server`.
 
 ## Keeping stations alive
 
-Playlists belong to other people. Videos get deleted, region-blocked or made
-private, playlists get emptied, and uploaders replace single songs with hour-long
-compilations. Nothing here notices on its own.
-
-`.github/workflows/sync-stations.yml` runs three schedules two days apart, each
-covering part of the catalogue:
-
-Membership is not listed anywhere — `scripts/sync-group.mjs` deals the
-stations in `sites/` round-robin across Monday, Wednesday and Friday. A new
-station therefore joins the rota automatically, and the groups stay balanced
-as the catalogue grows. To see the current split:
+Videos get deleted, region-blocked or made private, and uploaders replace single
+songs with hour-long compilations. Nothing here notices on its own. The tapes are
+hand-curated, so re-check them by hand after editing, or on whatever schedule you
+like:
 
 ```bash
-node scripts/sync-group.mjs --report
+YT_API_KEY=xxxx node scripts/verify-ids.mjs
 ```
 
-Each run checks the playlists still resolve, fills missing ids, audits what it
-filled, rebuilds, and commits if anything changed. They fire at 08:37 UTC,
-which is just after the YouTube quota resets at midnight US Pacific — the
-earlier 02:23 UTC slot landed at 19:23 PT, near the end of a Pacific day when
-the quota is most likely spent. Splitting into three keeps
-every run well under the 10,000 units/day allowance — one search costs 100 of
-them, which is what made a single full pass impossible by hand.
-
-**It needs one secret.** Add your key under *Settings → Secrets and variables →
-Actions* as `YT_API_KEY`, or:
-
-```bash
-gh secret set YT_API_KEY --repo <owner>/<repo>
-```
-
-Run a group by hand from the Actions tab (*Run workflow*), optionally passing
-specific slugs.
-
-### What the sync cannot catch
-
-`check-playlists.mjs` asks the Data API whether a playlist is public and
-populated. That is not sufficient: the first garbh sanskar playlist reported
-public with 40 embeddable videos and returned **zero items** to the embedded
-player, leaving the station silent with nothing in the console. Only loading a
-playlist in a real embed proves it works.
-
-The player covers the rest at runtime — if a playlist arrives empty it falls
-back to that station's curated ids, which is why the ids are still worth
-filling even though every station now streams a playlist.
+Without `--fix` the script only reports problems. Fix a bad id in
+`themes/themes.mjs` (the source of truth) and rebuild.
 
 ## OG images
 

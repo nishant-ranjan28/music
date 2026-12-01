@@ -46,7 +46,7 @@ const esc = (s) =>
     .replace(/"/g, "&quot;");
 
 /** Merge previously-resolved YouTube ids back in so `node build.mjs`
- *  never wipes work done by scripts/fill-ids.mjs. */
+ *  never wipes hand-edited or verified ids. */
 function existingIds(slug) {
   const file = join(SITES, slug, "playlist.js");
   if (!existsSync(file)) return {};

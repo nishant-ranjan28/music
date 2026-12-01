@@ -311,8 +311,8 @@ Existing scripts already do most of the work:
 
 - `scripts/harvest-ids.mjs` — cheap id harvesting from big playlists (1 unit per
   50 items). Use it first.
-- `scripts/fill-ids.mjs` — exact search for leftovers (100 units each). Use it
-  last, only for unmatched songs.
+- `scripts/fill-ids.mjs` — exact search for leftovers (100 units each). Retired
+  with the sync workflow; the tapes are hand-curated now.
 - `scripts/verify-ids.mjs` — already rejects compilations, wrong artists and
   long videos. Extend it to:
   - write `duration`, `channelTitle`, `embeddable` back into the catalogue;

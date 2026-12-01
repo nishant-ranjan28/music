@@ -13,6 +13,105 @@ window.PLAYLIST = [
     "yt": "hjWf8A0YNSE"
   },
   {
+    "title": "Sakhiyaan",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "A",
+    "duration": 199,
+    "q": "Sakhiyaan Maninder Buttar",
+    "yt": "S-ezhTXPVGU"
+  },
+  {
+    "title": "Pani Di Gal",
+    "artist": "Maninder Buttar, Asees Kaur",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Asees Kaur",
+    "side": "A",
+    "duration": 319,
+    "q": "Pani Di Gal Maninder Buttar, Asees Kaur",
+    "yt": "v6eMKfr8qEY"
+  },
+  {
+    "title": "Laare",
+    "artist": "Maninder Buttar, Sargun Mehta, B Praak",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Sargun Mehta, B Praak",
+    "side": "A",
+    "duration": 297,
+    "q": "Laare Maninder Buttar, Sargun Mehta, B Praak",
+    "yt": "mPhboJR0Llc"
+  },
+  {
+    "title": "Bachalo",
+    "artist": "Akhil",
+    "film": null,
+    "year": null,
+    "singers": "Akhil",
+    "side": "A",
+    "duration": 240,
+    "q": "Bachalo Akhil",
+    "yt": "SdO4L0IVsGs"
+  },
+  {
+    "title": "Udd Gaya",
+    "artist": "B Praak, Jaani, Gurnam Bhullar",
+    "film": null,
+    "year": null,
+    "singers": "B Praak, Jaani, Gurnam Bhullar",
+    "side": "A",
+    "duration": 250,
+    "q": "Udd Gaya B Praak, Jaani, Gurnam Bhullar",
+    "yt": "vg3tvzD5ymY"
+  },
+  {
+    "title": "Jutti",
+    "artist": "Ammy Virk, Mannat Noor",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Mannat Noor",
+    "side": "A",
+    "duration": 189,
+    "q": "Jutti Ammy Virk, Mannat Noor",
+    "yt": "8L1ON7MCpdw"
+  },
+  {
+    "title": "Jatti Jeone Morh Wargi",
+    "artist": "Sidhu Moose Wala, Sonam Bajwa",
+    "film": null,
+    "year": null,
+    "singers": "Sidhu Moose Wala, Sonam Bajwa",
+    "side": "A",
+    "duration": 204,
+    "q": "Jatti Jeone Morh Wargi Sidhu Moose Wala, Sonam Bajwa",
+    "yt": "SSbh67Q8TXs"
+  },
+  {
+    "title": "Mere Beliya Ve",
+    "artist": "Gurnam Bhullar, Tania",
+    "film": null,
+    "year": null,
+    "singers": "Gurnam Bhullar, Tania",
+    "side": "A",
+    "duration": 226,
+    "q": "Mere Beliya Ve Gurnam Bhullar, Tania",
+    "yt": "kKAfQWsiHME"
+  },
+  {
+    "title": "Dollar",
+    "artist": "Sidhu Moose Wala",
+    "film": null,
+    "year": null,
+    "singers": "Sidhu Moose Wala",
+    "side": "A",
+    "duration": 162,
+    "q": "Dollar Sidhu Moose Wala",
+    "yt": "GMUXWqiws9Q"
+  },
+  {
     "title": "Brown Munde",
     "artist": "AP Dhillon",
     "film": null,
@@ -33,6 +132,94 @@ window.PLAYLIST = [
     "duration": 339,
     "q": "Laembadgini Diljit Dosanjh",
     "yt": "15Sjjl_24x0"
+  },
+  {
+    "title": "Tutt Chali Yaari",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 234,
+    "q": "Tutt Chali Yaari Maninder Buttar",
+    "yt": "9mIMV9JbJ80"
+  },
+  {
+    "title": "Gulabi Paani",
+    "artist": "Ammy Virk, Mannat Noor",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Mannat Noor",
+    "side": "B",
+    "duration": 158,
+    "q": "Gulabi Paani Ammy Virk, Mannat Noor",
+    "yt": "GEhYTShhydY"
+  },
+  {
+    "title": "Ohle Ohle",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 183,
+    "q": "Ohle Ohle Maninder Buttar",
+    "yt": "AuGmj94AhH4"
+  },
+  {
+    "title": "Mera Yaar",
+    "artist": "Gurnam Bhullar, Tania",
+    "film": null,
+    "year": null,
+    "singers": "Gurnam Bhullar, Tania",
+    "side": "B",
+    "duration": 240,
+    "q": "Mera Yaar Gurnam Bhullar, Tania",
+    "yt": "hGArMXtnsyU"
+  },
+  {
+    "title": "Mera Rang",
+    "artist": "Maninder Buttar, Nargis Fakhri",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Nargis Fakhri",
+    "side": "B",
+    "duration": 249,
+    "q": "Mera Rang Maninder Buttar, Nargis Fakhri",
+    "yt": "IN5-ElYy9T4"
+  },
+  {
+    "title": "Kaali Kaali Kurti",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 149,
+    "q": "Kaali Kaali Kurti Maninder Buttar",
+    "yt": "IBErIpDJzZY"
+  },
+  {
+    "title": "Ranihaar",
+    "artist": "Nimrat Khaira",
+    "film": null,
+    "year": null,
+    "singers": "Nimrat Khaira",
+    "side": "B",
+    "duration": 263,
+    "q": "Ranihaar Nimrat Khaira",
+    "yt": "VGfloIcEMgo"
+  },
+  {
+    "title": "Wang Da Naap",
+    "artist": "Ammy Virk, Sonam Bajwa",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Sonam Bajwa",
+    "side": "B",
+    "duration": 175,
+    "q": "Wang Da Naap Ammy Virk, Sonam Bajwa",
+    "yt": "TEnM9ejfFqw"
   }
 ];
 

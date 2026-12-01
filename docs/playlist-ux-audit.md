@@ -468,10 +468,13 @@ The tape redesign is live on all nine stations.
   *Pahile Pahil* and *Supawo Naa Mile Maahi* — on Side A. The 56-track public
   Chhath playlist is off. All 2 ids verified; *Kelwa Ke Pat Par* was dropped
   because its upload reads as a compilation.
-- **Content (Bhojpuri):** 6 hand-picked Bhojpuri songs from the resolved pool —
-  *Chhalakata Hamro Jawoniya*, *Kala Odhani*, *Lal Ghaghra*, *Rajaji Ke Dilwa*,
-  *Palang Sagwan Ke*, *Nathuniya* (2020–2024 Pawan Singh / Khesari Lal Yadav era), on
-  Sides A/B. The ~144-track public Bhojpuri mix is off. All 6 ids verified.
+- **Content (Bhojpuri):** 20 hand-picked Bhojpuri songs (10 per side) — mostly
+  Pawan Singh, Khesari Lal Yadav, Shilpi Raj and Neelkamal Singh, 2017–2024. The
+  ~144-track public Bhojpuri mix is off. All 20 ids verified. Years are only set
+  where confirmed; the rest show none.
+- **Content (Punjabi):** 20 hand-picked Punjabi songs (10 per side) — Maninder
+  Buttar, Ammy Virk, Sidhu Moose Wala, Gurnam Bhullar and others. The ~259-track
+  public Punjabi mix is off. All 20 ids verified.
 - **Data model:** `build.mjs` accepts both the old `[title, artist, year]`
   tuple and the new track object, and writes the richer fields to
   `playlist.js` and `stations.js`.

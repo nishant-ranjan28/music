@@ -24,6 +24,94 @@ window.PLAYLIST = [
     "yt": "mOu_zBiFi5U"
   },
   {
+    "title": "Aaho Raja",
+    "artist": "Pawan Singh, Darshana Banik",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Darshana Banik",
+    "side": "A",
+    "duration": 180,
+    "q": "Aaho Raja Pawan Singh, Darshana Banik",
+    "yt": "Kx4c66-GjgE"
+  },
+  {
+    "title": "Kaisan Piyawa Ke Charitar Ba 2.0",
+    "artist": "Pawan Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh",
+    "side": "A",
+    "duration": 246,
+    "q": "Kaisan Piyawa Ke Charitar Ba 2.0 Pawan Singh",
+    "yt": "xkCUyMf_VAw"
+  },
+  {
+    "title": "Lahangwa Las Las Karta",
+    "artist": "Pawan Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh",
+    "side": "A",
+    "duration": 226,
+    "q": "Lahangwa Las Las Karta Pawan Singh",
+    "yt": "xY9_55sFFKc"
+  },
+  {
+    "title": "Tikuliya Ae Raja",
+    "artist": "Pawan Singh, Shivani Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Shivani Singh",
+    "side": "A",
+    "duration": 209,
+    "q": "Tikuliya Ae Raja Pawan Singh, Shivani Singh",
+    "yt": "IAKgCTk4CUw"
+  },
+  {
+    "title": "Piyar Farak Wali",
+    "artist": "Pawan Singh, Anupma Yadav",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Anupma Yadav",
+    "side": "A",
+    "duration": 193,
+    "q": "Piyar Farak Wali Pawan Singh, Anupma Yadav",
+    "yt": "4OegwK4kcVA"
+  },
+  {
+    "title": "Chulhi Me Jhok Di",
+    "artist": "Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Shilpi Raj",
+    "side": "A",
+    "duration": 211,
+    "q": "Chulhi Me Jhok Di Shilpi Raj",
+    "yt": "uUzSniB8tLk"
+  },
+  {
+    "title": "Lehenga Lucknowwa",
+    "artist": "Khesari Lal Yadav, Antra Singh Priyanka",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Antra Singh Priyanka",
+    "side": "A",
+    "duration": 228,
+    "q": "Lehenga Lucknowwa Khesari Lal Yadav, Antra Singh Priyanka",
+    "yt": "5HYOaKQZMKs"
+  },
+  {
+    "title": "Payal",
+    "artist": "Khesari Lal Yadav, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Shilpi Raj",
+    "side": "A",
+    "duration": 198,
+    "q": "Payal Khesari Lal Yadav, Shilpi Raj",
+    "yt": "cd6_A6MEL1o"
+  },
+  {
     "title": "Lal Ghaghra",
     "artist": "Pawan Singh, Shilpi Raj",
     "film": null,
@@ -66,6 +154,72 @@ window.PLAYLIST = [
     "duration": 228,
     "q": "Nathuniya Khesari Lal Yadav, Priyanka Singh",
     "yt": "iYRqAc10Ii8"
+  },
+  {
+    "title": "Maja Milela Na Pura",
+    "artist": "Neelkamal Singh",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh",
+    "side": "B",
+    "duration": 217,
+    "q": "Maja Milela Na Pura Neelkamal Singh",
+    "yt": "oxhdCm1ZGX8"
+  },
+  {
+    "title": "Pagli Dekhave Agarbatti",
+    "artist": "Neelkamal Singh",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh",
+    "side": "B",
+    "duration": 225,
+    "q": "Pagli Dekhave Agarbatti Neelkamal Singh",
+    "yt": "W3y-tkuLhvY"
+  },
+  {
+    "title": "Nadi Biche Naiya Dole",
+    "artist": "Shilpi Raj, Rani",
+    "film": null,
+    "year": null,
+    "singers": "Shilpi Raj, Rani",
+    "side": "B",
+    "duration": 237,
+    "q": "Nadi Biche Naiya Dole Shilpi Raj, Rani",
+    "yt": "BRQ-n5OYUuM"
+  },
+  {
+    "title": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke",
+    "artist": "Neelkamal Singh, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh, Shilpi Raj",
+    "side": "B",
+    "duration": 271,
+    "q": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke Neelkamal Singh, Shilpi Raj",
+    "yt": "5IjA5rfllC0"
+  },
+  {
+    "title": "Kamar Dabadi",
+    "artist": "Pawan Singh, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Shilpi Raj",
+    "side": "B",
+    "duration": 198,
+    "q": "Kamar Dabadi Pawan Singh, Shilpi Raj",
+    "yt": "GAM6m2JGIrc"
+  },
+  {
+    "title": "Lagelu Jahar",
+    "artist": "Khesari Lal Yadav, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Shilpi Raj",
+    "side": "B",
+    "duration": 233,
+    "q": "Lagelu Jahar Khesari Lal Yadav, Shilpi Raj",
+    "yt": "tZyG7QXDHCg"
   }
 ];
 

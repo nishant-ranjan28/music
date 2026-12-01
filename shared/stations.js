@@ -1361,6 +1361,105 @@ window.STATIONS = [
     "yt": "hjWf8A0YNSE"
    },
    {
+    "title": "Sakhiyaan",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "A",
+    "duration": 199,
+    "q": "Sakhiyaan Maninder Buttar",
+    "yt": "S-ezhTXPVGU"
+   },
+   {
+    "title": "Pani Di Gal",
+    "artist": "Maninder Buttar, Asees Kaur",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Asees Kaur",
+    "side": "A",
+    "duration": 319,
+    "q": "Pani Di Gal Maninder Buttar, Asees Kaur",
+    "yt": "v6eMKfr8qEY"
+   },
+   {
+    "title": "Laare",
+    "artist": "Maninder Buttar, Sargun Mehta, B Praak",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Sargun Mehta, B Praak",
+    "side": "A",
+    "duration": 297,
+    "q": "Laare Maninder Buttar, Sargun Mehta, B Praak",
+    "yt": "mPhboJR0Llc"
+   },
+   {
+    "title": "Bachalo",
+    "artist": "Akhil",
+    "film": null,
+    "year": null,
+    "singers": "Akhil",
+    "side": "A",
+    "duration": 240,
+    "q": "Bachalo Akhil",
+    "yt": "SdO4L0IVsGs"
+   },
+   {
+    "title": "Udd Gaya",
+    "artist": "B Praak, Jaani, Gurnam Bhullar",
+    "film": null,
+    "year": null,
+    "singers": "B Praak, Jaani, Gurnam Bhullar",
+    "side": "A",
+    "duration": 250,
+    "q": "Udd Gaya B Praak, Jaani, Gurnam Bhullar",
+    "yt": "vg3tvzD5ymY"
+   },
+   {
+    "title": "Jutti",
+    "artist": "Ammy Virk, Mannat Noor",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Mannat Noor",
+    "side": "A",
+    "duration": 189,
+    "q": "Jutti Ammy Virk, Mannat Noor",
+    "yt": "8L1ON7MCpdw"
+   },
+   {
+    "title": "Jatti Jeone Morh Wargi",
+    "artist": "Sidhu Moose Wala, Sonam Bajwa",
+    "film": null,
+    "year": null,
+    "singers": "Sidhu Moose Wala, Sonam Bajwa",
+    "side": "A",
+    "duration": 204,
+    "q": "Jatti Jeone Morh Wargi Sidhu Moose Wala, Sonam Bajwa",
+    "yt": "SSbh67Q8TXs"
+   },
+   {
+    "title": "Mere Beliya Ve",
+    "artist": "Gurnam Bhullar, Tania",
+    "film": null,
+    "year": null,
+    "singers": "Gurnam Bhullar, Tania",
+    "side": "A",
+    "duration": 226,
+    "q": "Mere Beliya Ve Gurnam Bhullar, Tania",
+    "yt": "kKAfQWsiHME"
+   },
+   {
+    "title": "Dollar",
+    "artist": "Sidhu Moose Wala",
+    "film": null,
+    "year": null,
+    "singers": "Sidhu Moose Wala",
+    "side": "A",
+    "duration": 162,
+    "q": "Dollar Sidhu Moose Wala",
+    "yt": "GMUXWqiws9Q"
+   },
+   {
     "title": "Brown Munde",
     "artist": "AP Dhillon",
     "film": null,
@@ -1381,6 +1480,94 @@ window.STATIONS = [
     "duration": 339,
     "q": "Laembadgini Diljit Dosanjh",
     "yt": "15Sjjl_24x0"
+   },
+   {
+    "title": "Tutt Chali Yaari",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 234,
+    "q": "Tutt Chali Yaari Maninder Buttar",
+    "yt": "9mIMV9JbJ80"
+   },
+   {
+    "title": "Gulabi Paani",
+    "artist": "Ammy Virk, Mannat Noor",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Mannat Noor",
+    "side": "B",
+    "duration": 158,
+    "q": "Gulabi Paani Ammy Virk, Mannat Noor",
+    "yt": "GEhYTShhydY"
+   },
+   {
+    "title": "Ohle Ohle",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 183,
+    "q": "Ohle Ohle Maninder Buttar",
+    "yt": "AuGmj94AhH4"
+   },
+   {
+    "title": "Mera Yaar",
+    "artist": "Gurnam Bhullar, Tania",
+    "film": null,
+    "year": null,
+    "singers": "Gurnam Bhullar, Tania",
+    "side": "B",
+    "duration": 240,
+    "q": "Mera Yaar Gurnam Bhullar, Tania",
+    "yt": "hGArMXtnsyU"
+   },
+   {
+    "title": "Mera Rang",
+    "artist": "Maninder Buttar, Nargis Fakhri",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar, Nargis Fakhri",
+    "side": "B",
+    "duration": 249,
+    "q": "Mera Rang Maninder Buttar, Nargis Fakhri",
+    "yt": "IN5-ElYy9T4"
+   },
+   {
+    "title": "Kaali Kaali Kurti",
+    "artist": "Maninder Buttar",
+    "film": null,
+    "year": null,
+    "singers": "Maninder Buttar",
+    "side": "B",
+    "duration": 149,
+    "q": "Kaali Kaali Kurti Maninder Buttar",
+    "yt": "IBErIpDJzZY"
+   },
+   {
+    "title": "Ranihaar",
+    "artist": "Nimrat Khaira",
+    "film": null,
+    "year": null,
+    "singers": "Nimrat Khaira",
+    "side": "B",
+    "duration": 263,
+    "q": "Ranihaar Nimrat Khaira",
+    "yt": "VGfloIcEMgo"
+   },
+   {
+    "title": "Wang Da Naap",
+    "artist": "Ammy Virk, Sonam Bajwa",
+    "film": null,
+    "year": null,
+    "singers": "Ammy Virk, Sonam Bajwa",
+    "side": "B",
+    "duration": 175,
+    "q": "Wang Da Naap Ammy Virk, Sonam Bajwa",
+    "yt": "TEnM9ejfFqw"
    }
   ]
  },
@@ -1431,6 +1618,94 @@ window.STATIONS = [
     "yt": "mOu_zBiFi5U"
    },
    {
+    "title": "Aaho Raja",
+    "artist": "Pawan Singh, Darshana Banik",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Darshana Banik",
+    "side": "A",
+    "duration": 180,
+    "q": "Aaho Raja Pawan Singh, Darshana Banik",
+    "yt": "Kx4c66-GjgE"
+   },
+   {
+    "title": "Kaisan Piyawa Ke Charitar Ba 2.0",
+    "artist": "Pawan Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh",
+    "side": "A",
+    "duration": 246,
+    "q": "Kaisan Piyawa Ke Charitar Ba 2.0 Pawan Singh",
+    "yt": "xkCUyMf_VAw"
+   },
+   {
+    "title": "Lahangwa Las Las Karta",
+    "artist": "Pawan Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh",
+    "side": "A",
+    "duration": 226,
+    "q": "Lahangwa Las Las Karta Pawan Singh",
+    "yt": "xY9_55sFFKc"
+   },
+   {
+    "title": "Tikuliya Ae Raja",
+    "artist": "Pawan Singh, Shivani Singh",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Shivani Singh",
+    "side": "A",
+    "duration": 209,
+    "q": "Tikuliya Ae Raja Pawan Singh, Shivani Singh",
+    "yt": "IAKgCTk4CUw"
+   },
+   {
+    "title": "Piyar Farak Wali",
+    "artist": "Pawan Singh, Anupma Yadav",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Anupma Yadav",
+    "side": "A",
+    "duration": 193,
+    "q": "Piyar Farak Wali Pawan Singh, Anupma Yadav",
+    "yt": "4OegwK4kcVA"
+   },
+   {
+    "title": "Chulhi Me Jhok Di",
+    "artist": "Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Shilpi Raj",
+    "side": "A",
+    "duration": 211,
+    "q": "Chulhi Me Jhok Di Shilpi Raj",
+    "yt": "uUzSniB8tLk"
+   },
+   {
+    "title": "Lehenga Lucknowwa",
+    "artist": "Khesari Lal Yadav, Antra Singh Priyanka",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Antra Singh Priyanka",
+    "side": "A",
+    "duration": 228,
+    "q": "Lehenga Lucknowwa Khesari Lal Yadav, Antra Singh Priyanka",
+    "yt": "5HYOaKQZMKs"
+   },
+   {
+    "title": "Payal",
+    "artist": "Khesari Lal Yadav, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Shilpi Raj",
+    "side": "A",
+    "duration": 198,
+    "q": "Payal Khesari Lal Yadav, Shilpi Raj",
+    "yt": "cd6_A6MEL1o"
+   },
+   {
     "title": "Lal Ghaghra",
     "artist": "Pawan Singh, Shilpi Raj",
     "film": null,
@@ -1473,6 +1748,72 @@ window.STATIONS = [
     "duration": 228,
     "q": "Nathuniya Khesari Lal Yadav, Priyanka Singh",
     "yt": "iYRqAc10Ii8"
+   },
+   {
+    "title": "Maja Milela Na Pura",
+    "artist": "Neelkamal Singh",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh",
+    "side": "B",
+    "duration": 217,
+    "q": "Maja Milela Na Pura Neelkamal Singh",
+    "yt": "oxhdCm1ZGX8"
+   },
+   {
+    "title": "Pagli Dekhave Agarbatti",
+    "artist": "Neelkamal Singh",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh",
+    "side": "B",
+    "duration": 225,
+    "q": "Pagli Dekhave Agarbatti Neelkamal Singh",
+    "yt": "W3y-tkuLhvY"
+   },
+   {
+    "title": "Nadi Biche Naiya Dole",
+    "artist": "Shilpi Raj, Rani",
+    "film": null,
+    "year": null,
+    "singers": "Shilpi Raj, Rani",
+    "side": "B",
+    "duration": 237,
+    "q": "Nadi Biche Naiya Dole Shilpi Raj, Rani",
+    "yt": "BRQ-n5OYUuM"
+   },
+   {
+    "title": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke",
+    "artist": "Neelkamal Singh, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Neelkamal Singh, Shilpi Raj",
+    "side": "B",
+    "duration": 271,
+    "q": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke Neelkamal Singh, Shilpi Raj",
+    "yt": "5IjA5rfllC0"
+   },
+   {
+    "title": "Kamar Dabadi",
+    "artist": "Pawan Singh, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Pawan Singh, Shilpi Raj",
+    "side": "B",
+    "duration": 198,
+    "q": "Kamar Dabadi Pawan Singh, Shilpi Raj",
+    "yt": "GAM6m2JGIrc"
+   },
+   {
+    "title": "Lagelu Jahar",
+    "artist": "Khesari Lal Yadav, Shilpi Raj",
+    "film": null,
+    "year": null,
+    "singers": "Khesari Lal Yadav, Shilpi Raj",
+    "side": "B",
+    "duration": 233,
+    "q": "Lagelu Jahar Khesari Lal Yadav, Shilpi Raj",
+    "yt": "tZyG7QXDHCg"
    }
   ]
  }

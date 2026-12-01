@@ -715,8 +715,25 @@ export const themes = [
       @keyframes pollen{to{transform:translate(-14px,-114vh);opacity:0}}`,
     tracks: [
       { title: "High Rated Gabru", film: null, year: 2017, singers: "Guru Randhawa", duration: 217, side: "A", yt: "hjWf8A0YNSE" },
+      { title: "Sakhiyaan", film: null, year: null, singers: "Maninder Buttar", duration: 199, side: "A", yt: "S-ezhTXPVGU" },
+      { title: "Pani Di Gal", film: null, year: null, singers: "Maninder Buttar, Asees Kaur", duration: 319, side: "A", yt: "v6eMKfr8qEY" },
+      { title: "Laare", film: null, year: null, singers: "Maninder Buttar, Sargun Mehta, B Praak", duration: 297, side: "A", yt: "mPhboJR0Llc" },
+      { title: "Bachalo", film: null, year: null, singers: "Akhil", duration: 240, side: "A", yt: "SdO4L0IVsGs" },
+      { title: "Udd Gaya", film: null, year: null, singers: "B Praak, Jaani, Gurnam Bhullar", duration: 250, side: "A", yt: "vg3tvzD5ymY" },
+      { title: "Jutti", film: null, year: null, singers: "Ammy Virk, Mannat Noor", duration: 189, side: "A", yt: "8L1ON7MCpdw" },
+      { title: "Jatti Jeone Morh Wargi", film: null, year: null, singers: "Sidhu Moose Wala, Sonam Bajwa", duration: 204, side: "A", yt: "SSbh67Q8TXs" },
+      { title: "Mere Beliya Ve", film: null, year: null, singers: "Gurnam Bhullar, Tania", duration: 226, side: "A", yt: "kKAfQWsiHME" },
+      { title: "Dollar", film: null, year: null, singers: "Sidhu Moose Wala", duration: 162, side: "A", yt: "GMUXWqiws9Q" },
       { title: "Brown Munde", film: null, year: 2020, singers: "AP Dhillon", duration: 268, side: "B", yt: "VNs_cCtdbPc" },
-      { title: "Laembadgini", film: null, year: 2016, singers: "Diljit Dosanjh", duration: 339, side: "B", yt: "15Sjjl_24x0" }
+      { title: "Laembadgini", film: null, year: 2016, singers: "Diljit Dosanjh", duration: 339, side: "B", yt: "15Sjjl_24x0" },
+      { title: "Tutt Chali Yaari", film: null, year: null, singers: "Maninder Buttar", duration: 234, side: "B", yt: "9mIMV9JbJ80" },
+      { title: "Gulabi Paani", film: null, year: null, singers: "Ammy Virk, Mannat Noor", duration: 158, side: "B", yt: "GEhYTShhydY" },
+      { title: "Ohle Ohle", film: null, year: null, singers: "Maninder Buttar", duration: 183, side: "B", yt: "AuGmj94AhH4" },
+      { title: "Mera Yaar", film: null, year: null, singers: "Gurnam Bhullar, Tania", duration: 240, side: "B", yt: "hGArMXtnsyU" },
+      { title: "Mera Rang", film: null, year: null, singers: "Maninder Buttar, Nargis Fakhri", duration: 249, side: "B", yt: "IN5-ElYy9T4" },
+      { title: "Kaali Kaali Kurti", film: null, year: null, singers: "Maninder Buttar", duration: 149, side: "B", yt: "IBErIpDJzZY" },
+      { title: "Ranihaar", film: null, year: null, singers: "Nimrat Khaira", duration: 263, side: "B", yt: "VGfloIcEMgo" },
+      { title: "Wang Da Naap", film: null, year: null, singers: "Ammy Virk, Sonam Bajwa", duration: 175, side: "B", yt: "TEnM9ejfFqw" }
     ]
   },
 
@@ -779,10 +796,24 @@ export const themes = [
     tracks: [
       { title: "Chhalakata Hamro Jawoniya", film: null, year: 2017, singers: "Pawan Singh", duration: 209, side: "A", yt: "c4JD7rEtIj8" },
       { title: "Kala Odhani", film: null, year: 2024, singers: "Pawan Singh, Shilpi Raj", duration: 206, side: "A", yt: "mOu_zBiFi5U" },
+      { title: "Aaho Raja", film: null, year: null, singers: "Pawan Singh, Darshana Banik", duration: 180, side: "A", yt: "Kx4c66-GjgE" },
+      { title: "Kaisan Piyawa Ke Charitar Ba 2.0", film: null, year: null, singers: "Pawan Singh", duration: 246, side: "A", yt: "xkCUyMf_VAw" },
+      { title: "Lahangwa Las Las Karta", film: null, year: null, singers: "Pawan Singh", duration: 226, side: "A", yt: "xY9_55sFFKc" },
+      { title: "Tikuliya Ae Raja", film: null, year: null, singers: "Pawan Singh, Shivani Singh", duration: 209, side: "A", yt: "IAKgCTk4CUw" },
+      { title: "Piyar Farak Wali", film: null, year: null, singers: "Pawan Singh, Anupma Yadav", duration: 193, side: "A", yt: "4OegwK4kcVA" },
+      { title: "Chulhi Me Jhok Di", film: null, year: null, singers: "Shilpi Raj", duration: 211, side: "A", yt: "uUzSniB8tLk" },
+      { title: "Lehenga Lucknowwa", film: null, year: null, singers: "Khesari Lal Yadav, Antra Singh Priyanka", duration: 228, side: "A", yt: "5HYOaKQZMKs" },
+      { title: "Payal", film: null, year: null, singers: "Khesari Lal Yadav, Shilpi Raj", duration: 198, side: "A", yt: "cd6_A6MEL1o" },
       { title: "Lal Ghaghra", film: null, year: 2024, singers: "Pawan Singh, Shilpi Raj", duration: 246, side: "B", yt: "qZId59qml_4" },
       { title: "Rajaji Ke Dilwa", film: null, year: 2024, singers: "Pawan Singh, Shivani Singh", duration: 185, side: "B", yt: "mmpibVMv0AA" },
       { title: "Palang Sagwan Ke", film: null, year: 2021, singers: "Khesari Lal Yadav", duration: 225, side: "B", yt: "BdMTcZwCokI" },
-      { title: "Nathuniya", film: null, year: 2023, singers: "Khesari Lal Yadav, Priyanka Singh", duration: 228, side: "B", yt: "iYRqAc10Ii8" }
+      { title: "Nathuniya", film: null, year: 2023, singers: "Khesari Lal Yadav, Priyanka Singh", duration: 228, side: "B", yt: "iYRqAc10Ii8" },
+      { title: "Maja Milela Na Pura", film: null, year: null, singers: "Neelkamal Singh", duration: 217, side: "B", yt: "oxhdCm1ZGX8" },
+      { title: "Pagli Dekhave Agarbatti", film: null, year: null, singers: "Neelkamal Singh", duration: 225, side: "B", yt: "W3y-tkuLhvY" },
+      { title: "Nadi Biche Naiya Dole", film: null, year: null, singers: "Shilpi Raj, Rani", duration: 237, side: "B", yt: "BRQ-n5OYUuM" },
+      { title: "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke", film: null, year: null, singers: "Neelkamal Singh, Shilpi Raj", duration: 271, side: "B", yt: "5IjA5rfllC0" },
+      { title: "Kamar Dabadi", film: null, year: null, singers: "Pawan Singh, Shilpi Raj", duration: 198, side: "B", yt: "GAM6m2JGIrc" },
+      { title: "Lagelu Jahar", film: null, year: null, singers: "Khesari Lal Yadav, Shilpi Raj", duration: 233, side: "B", yt: "tZyG7QXDHCg" }
     ]
   }
 ];

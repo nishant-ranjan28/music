@@ -4,142 +4,222 @@ window.PLAYLIST = [
   {
     "title": "Ab Tere Bin Ji Lenge Hum",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Ab Tere Bin Ji Lenge Hum Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 346,
+    "q": "Ab Tere Bin Ji Lenge Hum Kumar Sanu Aashiqui",
+    "yt": "rXHY4Cv9cA8"
   },
   {
     "title": "Dheere Dheere Se Meri Zindagi",
     "artist": "Kumar Sanu, Anuradha Paudwal",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Dheere Dheere Se Meri Zindagi Kumar Sanu, Anuradha Paudwal",
-    "yt": null
+    "singers": "Kumar Sanu, Anuradha Paudwal",
+    "side": "A",
+    "duration": 296,
+    "q": "Dheere Dheere Se Meri Zindagi Kumar Sanu, Anuradha Paudwal Aashiqui",
+    "yt": "KeyfUuXPOcY"
   },
   {
     "title": "Bas Ek Sanam Chahiye",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Bas Ek Sanam Chahiye Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 332,
+    "q": "Bas Ek Sanam Chahiye Kumar Sanu Aashiqui",
+    "yt": "yXbSZFNBvvE"
   },
   {
     "title": "Saanson Ki Zaroorat Hai Jaise",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Saanson Ki Zaroorat Hai Jaise Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 357,
+    "q": "Saanson Ki Zaroorat Hai Jaise Kumar Sanu Aashiqui",
+    "yt": "YCuhzjK11iA"
   },
   {
     "title": "Mera Dil Bhi Kitna Pagal Hai",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Saajan",
     "year": 1991,
-    "q": "Mera Dil Bhi Kitna Pagal Hai Kumar Sanu, Alka Yagnik",
-    "yt": "DIvHIjOYq3U"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "A",
+    "duration": 333,
+    "q": "Mera Dil Bhi Kitna Pagal Hai Kumar Sanu, Alka Yagnik Saajan",
+    "yt": "FsNc7I33w60"
   },
   {
     "title": "Dil Hai Ke Manta Nahin",
     "artist": "Kumar Sanu, Anuradha Paudwal",
+    "film": "Dil Hai Ke Manta Nahin",
     "year": 1991,
-    "q": "Dil Hai Ke Manta Nahin Kumar Sanu, Anuradha Paudwal",
-    "yt": "U0qBRoeQa-g"
+    "singers": "Kumar Sanu, Anuradha Paudwal",
+    "side": "A",
+    "duration": 357,
+    "q": "Dil Hai Ke Manta Nahin Kumar Sanu, Anuradha Paudwal Dil Hai Ke Manta Nahin",
+    "yt": "C9efe0rjDlE"
   },
   {
     "title": "Sochenge Tumhe Pyar",
     "artist": "Kumar Sanu",
+    "film": "Deewana",
     "year": 1992,
-    "q": "Sochenge Tumhe Pyar Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 390,
+    "q": "Sochenge Tumhe Pyar Kumar Sanu Deewana",
+    "yt": "lFdSi01tpYM"
   },
   {
     "title": "Aisi Deewangi",
     "artist": "Kumar Sanu, Vinod Rathod",
+    "film": "Deewana",
     "year": 1992,
-    "q": "Aisi Deewangi Kumar Sanu, Vinod Rathod",
-    "yt": null
-  },
-  {
-    "title": "Wada Raha Sanam",
-    "artist": "Kumar Sanu",
-    "year": 1992,
-    "q": "Wada Raha Sanam Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu, Vinod Rathod",
+    "side": "A",
+    "duration": 446,
+    "q": "Aisi Deewangi Kumar Sanu, Vinod Rathod Deewana",
+    "yt": "_YjSmLlmqLM"
   },
   {
     "title": "Baazigar O Baazigar",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Baazigar",
     "year": 1993,
-    "q": "Baazigar O Baazigar Kumar Sanu, Alka Yagnik",
-    "yt": "dPElPtPAz7Y"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "A",
+    "duration": 459,
+    "q": "Baazigar O Baazigar Kumar Sanu, Alka Yagnik Baazigar",
+    "yt": "PUO7_Gi6ipg"
   },
   {
     "title": "Yeh Kaali Kaali Aankhein",
     "artist": "Kumar Sanu",
+    "film": "Baazigar",
     "year": 1993,
-    "q": "Yeh Kaali Kaali Aankhein Kumar Sanu",
-    "yt": null
-  },
-  {
-    "title": "Kitabein Bahut Si",
-    "artist": "Kumar Sanu, Asha Bhosle",
-    "year": 1993,
-    "q": "Kitabein Bahut Si Kumar Sanu, Asha Bhosle",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 449,
+    "q": "Yeh Kaali Kaali Aankhein Kumar Sanu Baazigar",
+    "yt": "KC-DuX51NY0"
   },
   {
     "title": "Chura Ke Dil Mera",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Main Khiladi Tu Anari",
     "year": 1994,
-    "q": "Chura Ke Dil Mera Kumar Sanu, Alka Yagnik",
-    "yt": "Yqj1_V90KJo"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 441,
+    "q": "Chura Ke Dil Mera Kumar Sanu, Alka Yagnik Main Khiladi Tu Anari",
+    "yt": "WfUujUWEXjc"
   },
   {
     "title": "Ek Ladki Ko Dekha",
     "artist": "Kumar Sanu",
+    "film": "1942: A Love Story",
     "year": 1994,
-    "q": "Ek Ladki Ko Dekha Kumar Sanu",
-    "yt": "fTauOK8J-U8"
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 283,
+    "q": "Ek Ladki Ko Dekha Kumar Sanu 1942: A Love Story",
+    "yt": "htMvfOfixuM"
   },
   {
     "title": "Kuch Na Kaho",
     "artist": "Kumar Sanu",
+    "film": "1942: A Love Story",
     "year": 1994,
-    "q": "Kuch Na Kaho Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 373,
+    "q": "Kuch Na Kaho Kumar Sanu 1942: A Love Story",
+    "yt": "Kidtrrn4aUM"
   },
   {
-    "title": "Bahon Ke Darmiyan",
-    "artist": "Kumar Sanu, Kavita Krishnamurthy",
-    "year": 1996,
-    "q": "Bahon Ke Darmiyan Kumar Sanu, Kavita Krishnamurthy",
-    "yt": null
+    "title": "Tujhe Dekha To",
+    "artist": "Kumar Sanu, Lata Mangeshkar",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "singers": "Kumar Sanu, Lata Mangeshkar",
+    "side": "B",
+    "duration": 314,
+    "q": "Tujhe Dekha To Kumar Sanu, Lata Mangeshkar Dilwale Dulhania Le Jayenge",
+    "yt": "cNV5hLSa9H8"
+  },
+  {
+    "title": "Humko Sirf Tumse Pyar Hai",
+    "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Barsaat",
+    "year": 1995,
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 408,
+    "q": "Humko Sirf Tumse Pyar Hai Kumar Sanu, Alka Yagnik Barsaat",
+    "yt": "XORxoZS8FtA"
   },
   {
     "title": "Do Dil Mil Rahe Hain",
     "artist": "Kumar Sanu",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Do Dil Mil Rahe Hain Kumar Sanu",
-    "yt": "eKIpHujNdX0"
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 292,
+    "q": "Do Dil Mil Rahe Hain Kumar Sanu Pardes",
+    "yt": "5SvIuD6wJRI"
   },
   {
     "title": "Meri Mehbooba",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Meri Mehbooba Kumar Sanu, Alka Yagnik",
-    "yt": null
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 339,
+    "q": "Meri Mehbooba Kumar Sanu, Alka Yagnik Pardes",
+    "yt": "k2CuG5E4OAo"
   },
   {
     "title": "Ek Din Aap Yun Humko Mil Jayenge",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Yes Boss",
     "year": 1997,
-    "q": "Ek Din Aap Yun Humko Mil Jayenge Kumar Sanu, Alka Yagnik",
-    "yt": null
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 214,
+    "q": "Ek Din Aap Yun Humko Mil Jayenge Kumar Sanu, Alka Yagnik Yes Boss",
+    "yt": "90Q5bMN6u2w"
   },
   {
-    "title": "Tumhe Jo Maine Dekha",
+    "title": "Chaand Sitare",
     "artist": "Kumar Sanu",
-    "year": 2004,
-    "q": "Tumhe Jo Maine Dekha Kumar Sanu",
-    "yt": null
+    "film": "Kaho Naa Pyaar Hai",
+    "year": 2000,
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 322,
+    "q": "Chaand Sitare Kumar Sanu Kaho Naa Pyaar Hai",
+    "yt": "a6SCEu_fEKM"
+  },
+  {
+    "title": "Tum Dil Ki Dhadkan Mein",
+    "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Dhadkan",
+    "year": 2000,
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 349,
+    "q": "Tum Dil Ki Dhadkan Mein Kumar Sanu, Alka Yagnik Dhadkan",
+    "yt": "5P69J6v__g4"
   }
 ];
 
@@ -147,8 +227,9 @@ window.SITE = {
   "name": "Kumar Sanu",
   "tagline": "Side A of a tape bought in 1990, still holding its pitch.",
   "glyph": "♪",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLinVjP-aRmluiFicvkJtzUsm18L556cpK",
+  "ytPlaylist": null,
   "maxSeconds": null
 };

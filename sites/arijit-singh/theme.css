@@ -34,3 +34,12 @@
       .bokeh b{position:absolute;left:var(--x);top:var(--y);width:26px;height:26px;
         border-radius:50%;background:var(--c);opacity:.14;filter:blur(7px)}
       .bokeh b:nth-child(even){width:16px;height:16px}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #8f7bff30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #45e0c826, transparent 55%),
+    linear-gradient(165deg, #06070d 0%, #05060a 100%);
+}

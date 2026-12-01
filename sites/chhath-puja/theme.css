@@ -31,3 +31,12 @@
         background:#ffcf7a;box-shadow:0 0 14px 4px rgba(255,207,122,.6);
         animation:drift 18s linear infinite;animation-delay:var(--d)}
       @keyframes drift{to{transform:translate(22px,-6vh);opacity:0}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ff8c1a30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #58c4b026, transparent 55%),
+    linear-gradient(165deg, #150c05 0%, #05060a 100%);
+}

@@ -2,7 +2,9 @@
    themes.mjs — every site is one entry in this array.
    Adding an artist = adding an object here, then `node build.mjs`.
 
-   tracks: [title, artist, year]  → year optional
+   tracks: [title, artist, year]  → year optional (playlist mode)
+   tracks: { title, film, year, singers, duration, side, yt }
+                                → curated "tape" station
    ============================================================ */
 
 export const GRAIN =
@@ -12,9 +14,11 @@ export const themes = [
   /* ================================================================ 1 */
   {
     slug: "udit-narayan",
-    // kuchh bhi dekho dosto (कुछ भी देखो दोस्तो) — Udit Narayan songs, ~455 tracks
-    ytPlaylist: "PLHNOeF1Yw3i0Swt9LUXe5azHLMDn7V-ng",
+    // A hand-picked tape, not the 455-track public playlist it used to stream.
+    // ytPlaylist: "PLHNOeF1Yw3i0Swt9LUXe5azHLMDn7V-ng",
     kind: "artist",
+    tape: true,
+    shuffle: false,
     name: "Udit Narayan",
     sign: "S A N A M",
     kicker: "udit narayan · pehla nasha forever",
@@ -80,36 +84,41 @@ export const themes = [
         animation:petal 13s linear infinite;animation-delay:var(--d)}
       @keyframes petal{to{transform:translate(-26px,116vh) rotate(320deg);opacity:0}}
       @media(max-width:640px){.bike{opacity:.22}}`,
-    /* Curated fallback for when the playlist breaks — the essentials,
-       roughly in career order. */
+    /* The tape — 20 songs, 10 per side, every id verified embeddable.
+       `duration` is seconds, filled from the YouTube Data API. */
     tracks: [
-      ["Papa Kehte Hain", "Udit Narayan", 1988],
-      ["Ae Mere Humsafar", "Udit Narayan, Alka Yagnik", 1988],
-      ["Pehla Nasha", "Udit Narayan, Sadhana Sargam", 1992],
-      ["Dhak Dhak Karne Laga", "Anuradha Paudwal, Udit Narayan", 1992],
-      ["Jaadu Teri Nazar", "Udit Narayan", 1993],
-      ["Tu Cheez Badi Hai Mast", "Udit Narayan, Kavita Krishnamurthy", 1994],
-      ["Ho Gaya Hai Tujhko To Pyar Hai", "Udit Narayan, Lata Mangeshkar", 1995],
-      ["Mehndi Laga Ke Rakhna", "Udit Narayan, Lata Mangeshkar", 1995],
-      ["Ruk Ja O Dil Deewane", "Udit Narayan", 1995],
-      ["Pardesi Pardesi", "Udit Narayan, Alka Yagnik", 1996],
-      ["Kuch Kuch Hota Hai", "Udit Narayan, Alka Yagnik", 1998],
-      ["Ladki Badi Anjani Hai", "Udit Narayan, Alka Yagnik", 1998],
-      ["Chand Chhupa Badal Mein", "Udit Narayan, Alka Yagnik", 1999],
-      ["Kaho Naa Pyaar Hai", "Udit Narayan, Alka Yagnik", 2000],
-      ["Main Nikla Gaddi Leke", "Udit Narayan", 2001],
-      ["Udja Kale Kawan", "Udit Narayan", 2001],
-      ["Idhar Chala Main Udhar Chala", "Udit Narayan, Alka Yagnik", 2003],
-      ["Main Yahaan Hoon", "Udit Narayan", 2004]
+      { title: "Papa Kehte Hain", film: "Qayamat Se Qayamat Tak", year: 1988, singers: "Udit Narayan", duration: 367, side: "A", yt: "FEvBiayarlc" },
+      { title: "Ae Mere Humsafar", film: "Qayamat Se Qayamat Tak", year: 1988, singers: "Udit Narayan, Alka Yagnik", duration: 314, side: "A", yt: "sWqjZpBtcxc" },
+      { title: "Pehla Nasha", film: "Jo Jeeta Wohi Sikandar", year: 1992, singers: "Udit Narayan, Sadhana Sargam", duration: 308, side: "A", yt: "Ki41AKu0iHc" },
+      { title: "Jaadu Teri Nazar", film: "Darr", year: 1993, singers: "Udit Narayan", duration: 303, side: "A", yt: "FD3vgLOEdgk" },
+      { title: "Tu Cheez Badi Hai Mast", film: "Mohra", year: 1994, singers: "Udit Narayan, Kavita Krishnamurthy", duration: 373, side: "A", yt: "bH_8yww6BAI" },
+      { title: "Tip Tip Barsa Paani", film: "Mohra", year: 1994, singers: "Udit Narayan, Alka Yagnik", duration: 365, side: "A", yt: "BtlnpBb4O8E" },
+      { title: "Raja Ko Rani Se Pyar Ho Gaya", film: "Akele Hum Akele Tum", year: 1995, singers: "Udit Narayan, Alka Yagnik", duration: 284, side: "A", yt: "t5JSLRB9ZAU" },
+      { title: "Mehndi Laga Ke Rakhna", film: "Dilwale Dulhania Le Jayenge", year: 1995, singers: "Udit Narayan, Lata Mangeshkar", duration: 281, side: "A", yt: "-bNwqXvMuB8" },
+      { title: "Ruk Ja O Dil Deewane", film: "Dilwale Dulhania Le Jayenge", year: 1995, singers: "Udit Narayan", duration: 237, side: "A", yt: "jBpRItrod-Q" },
+      { title: "Pardesi Pardesi", film: "Raja Hindustani", year: 1996, singers: "Udit Narayan, Alka Yagnik", duration: 705, side: "A", yt: "QKfGl39ZJWI" },
+
+      { title: "Kuch Kuch Hota Hai", film: "Kuch Kuch Hota Hai", year: 1998, singers: "Udit Narayan, Alka Yagnik", duration: 309, side: "B", yt: "bKZTnnFU9HA" },
+      { title: "Chand Chhupa Badal Mein", film: "Hum Dil De Chuke Sanam", year: 1999, singers: "Udit Narayan, Alka Yagnik", duration: 356, side: "B", yt: "9a6UaCBEV6o" },
+      { title: "Kaho Naa Pyaar Hai", film: "Kaho Naa Pyaar Hai", year: 2000, singers: "Udit Narayan, Alka Yagnik", duration: 361, side: "B", yt: "-LESbtPT8uw" },
+      { title: "Main Nikla Gaddi Leke", film: "Gadar", year: 2001, singers: "Udit Narayan", duration: 287, side: "B", yt: "IJNR_UVLDhs" },
+      { title: "Udja Kale Kawan", film: "Gadar", year: 2001, singers: "Udit Narayan, Alka Yagnik", duration: 313, side: "B", yt: "dOd7mmzCzpI" },
+      { title: "Yeh Ladka Hai Allah", film: "Kabhi Khushi Kabhie Gham", year: 2001, singers: "Udit Narayan, Alka Yagnik", duration: 313, side: "B", yt: "BE8_rNJOQ-0" },
+      { title: "Bole Chudiyan", film: "Kabhi Khushi Kabhie Gham", year: 2001, singers: "Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar", duration: 404, side: "B", yt: "IBvg3WeqP1U" },
+      { title: "Idhar Chala Main Udhar Chala", film: "Koi Mil Gaya", year: 2003, singers: "Udit Narayan, Alka Yagnik", duration: 341, side: "B", yt: "iQPg7ht5aHU" },
+      { title: "Laal Dupatta", film: "Mujhse Shaadi Karogi", year: 2004, singers: "Udit Narayan, Alka Yagnik", duration: 299, side: "B", yt: "1jjDs69WWUQ" },
+      { title: "Main Yahaan Hoon", film: "Veer-Zaara", year: 2004, singers: "Udit Narayan", duration: 297, side: "B", yt: "m6Y8xEfyXTs" }
     ]
   },
 
   /* ================================================================ 2 */
   {
     slug: "sonu-nigam",
-    // Bollywood Melodies — Sonu Nigam & Alka Yagnik Romantic Hit Songs, ~289 tracks
-    ytPlaylist: "PLoN8qntcwH4itUYa8LT1H8YKGLhLYdtWd",
+    // A hand-picked tape, not the 289-track public playlist it used to stream.
+    // ytPlaylist: "PLoN8qntcwH4itUYa8LT1H8YKGLhLYdtWd",
     kind: "artist",
+    tape: true,
+    shuffle: false,
     name: "Sonu Nigam",
     sign: "S I T A R A",
     kicker: "sonu nigam · border se kal ho naa ho tak",
@@ -180,34 +189,41 @@ export const themes = [
         88%{transform:translate(46vw,13vh);opacity:0}
         100%{transform:translate(46vw,13vh);opacity:0}}
       .skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:16vh;opacity:.9}`,
+    /* The tape — 20 songs, 10 per side, every id verified embeddable.
+       `duration` is seconds, filled from the YouTube Data API. */
     tracks: [
-      ["Sandese Aate Hain", "Sonu Nigam, Roop Kumar Rathod", 1997],
-      ["Yeh Dil Deewana", "Sonu Nigam", 1997],
-      ["Deewana Tera", "Sonu Nigam", 1999],
-      ["Satrangi Re", "Sonu Nigam, Kavita Krishnamurthy", 1998],
-      ["Suraj Hua Maddham", "Sonu Nigam, Alka Yagnik", 2001],
-      ["Tanhayee", "Sonu Nigam", 2001],
-      ["Saathiya", "Sonu Nigam", 2002],
-      ["Kal Ho Naa Ho", "Sonu Nigam", 2003],
-      ["Har Ghadi Badal Rahi Hai", "Sonu Nigam", 2003],
-      ["Maahi Ve", "Sonu Nigam, Sadhana Sargam", 2003],
-      ["Main Hoon Na", "Sonu Nigam", 2004],
-      ["Do Pal", "Sonu Nigam, Lata Mangeshkar", 2004],
-      ["Sau Dard", "Sonu Nigam", 2006],
-      ["Kabhi Alvida Naa Kehna", "Sonu Nigam", 2006],
-      ["In Lamhon Ke Daaman Mein", "Sonu Nigam, Madhushree", 2008],
-      ["Guzarish", "Sonu Nigam, Javed Ali", 2008],
-      ["Abhi Mujh Mein Kahin", "Sonu Nigam", 2012],
-      ["Suno Na Sangemarmar", "Sonu Nigam", 2014]
+      { title: "Sandese Aate Hain", film: "Border", year: 1997, singers: "Sonu Nigam, Roop Kumar Rathod", duration: 622, side: "A", yt: "NZBjH70KKJY" },
+      { title: "Yeh Dil Deewana", film: "Pardes", year: 1997, singers: "Sonu Nigam, Hema Sardesai, Shankar Mahadevan", duration: 449, side: "A", yt: "KUjswKk5vuM" },
+      { title: "Satrangi Re", film: "Dil Se", year: 1998, singers: "Sonu Nigam, Kavita Krishnamurthy", duration: 448, side: "A", yt: "OClXVLsI4jM" },
+      { title: "Ishq Bina", film: "Taal", year: 1999, singers: "Sonu Nigam, Anuradha Sriram, Sujatha", duration: 397, side: "A", yt: "zSCevtX7ud0" },
+      { title: "Suraj Hua Maddham", film: "Kabhi Khushi Kabhie Gham", year: 2001, singers: "Sonu Nigam, Alka Yagnik", duration: 478, side: "A", yt: "L0zKs8i7Nc8" },
+      { title: "You Are My Soniya", film: "Kabhi Khushi Kabhie Gham", year: 2001, singers: "Sonu Nigam, Alka Yagnik", duration: 344, side: "A", yt: "2qBWL5Fplu0" },
+      { title: "Tanhayee", film: "Dil Chahta Hai", year: 2001, singers: "Sonu Nigam", duration: 351, side: "A", yt: "ZkwaiIGoyT4" },
+      { title: "Saathiya", film: "Saathiya", year: 2002, singers: "Sonu Nigam", duration: 328, side: "A", yt: "eMA6GHTQ4WA" },
+      { title: "Kal Ho Naa Ho", film: "Kal Ho Naa Ho", year: 2003, singers: "Sonu Nigam", duration: 288, side: "A", yt: "g0eO74UmRBs" },
+      { title: "Main Hoon Na", film: "Main Hoon Na", year: 2004, singers: "Sonu Nigam, Shreya Ghoshal", duration: 357, side: "A", yt: "0L0QinW_A70" },
+
+      { title: "Do Pal", film: "Veer-Zaara", year: 2004, singers: "Sonu Nigam, Lata Mangeshkar", duration: 254, side: "B", yt: "HPsxxBhv9kc" },
+      { title: "Chup Chup Ke", film: "Bunty Aur Babli", year: 2005, singers: "Sonu Nigam, Mahalaxmi Iyer", duration: 385, side: "B", yt: "0MIr2VrA62Y" },
+      { title: "Mere Haath Mein", film: "Fanaa", year: 2006, singers: "Sonu Nigam, Sunidhi Chauhan", duration: 283, side: "B", yt: "qtz5mpvgAM0" },
+      { title: "Kabhi Alvida Naa Kehna", film: "Kabhi Alvida Naa Kehna", year: 2006, singers: "Sonu Nigam, Alka Yagnik", duration: 478, side: "B", yt: "nmTp_esz_Q8" },
+      { title: "Sau Dard", film: "Jaan-E-Mann", year: 2006, singers: "Sonu Nigam, Suzanne D'Mello", duration: 295, side: "B", yt: "xo8JU-Vc1C0" },
+      { title: "In Lamhon Ke Daaman Mein", film: "Jodhaa Akbar", year: 2008, singers: "Sonu Nigam, Madhushree", duration: 397, side: "B", yt: "ve4IQMlTMuY" },
+      { title: "Zoobi Doobi", film: "3 Idiots", year: 2009, singers: "Sonu Nigam, Shreya Ghoshal", duration: 256, side: "B", yt: "V056WNg3ECo" },
+      { title: "Tere Bin", film: "Dil Toh Baccha Hai Ji", year: 2011, singers: "Sonu Nigam", duration: 222, side: "B", yt: "N6ElyY_za48" },
+      { title: "Abhi Mujh Mein Kahin", film: "Agneepath", year: 2012, singers: "Sonu Nigam", duration: 366, side: "B", yt: "usSA3mPzOJY" },
+      { title: "Sapna Jahan", film: "Brothers", year: 2015, singers: "Sonu Nigam, Neeti Mohan", duration: 347, side: "B", yt: "lHJp_3g2MAI" }
     ]
   },
 
   /* ================================================================ 3 */
   {
     slug: "arijit-singh",
-    // SH Rakib — Arijit Singh All Songs, ~521 tracks
-    ytPlaylist: "PLizEqzsgQvPp8kTHGV9o6bjkz6t0TJtjm",
+    // A hand-picked tape, not the 521-track public playlist it used to stream.
+    // ytPlaylist: "PLizEqzsgQvPp8kTHGV9o6bjkz6t0TJtjm",
     kind: "artist",
+    tape: true,
+    shuffle: false,
     name: "Arijit Singh",
     sign: "R A A B T A",
     kicker: "arijit singh · late night · earphones in",
@@ -269,36 +285,41 @@ export const themes = [
       .bokeh b{position:absolute;left:var(--x);top:var(--y);width:26px;height:26px;
         border-radius:50%;background:var(--c);opacity:.14;filter:blur(7px)}
       .bokeh b:nth-child(even){width:16px;height:16px}`,
+    /* The tape — 20 songs, 10 per side, every id verified embeddable.
+       `duration` is seconds, filled from the YouTube Data API. */
     tracks: [
-      ["Phir Mohabbat", "Arijit Singh, Mithoon", 2011],
-      ["Duaa", "Arijit Singh, Nandini Srikar", 2012],
-      ["Raabta", "Arijit Singh, Hamsika Iyer", 2012],
-      ["Tum Hi Ho", "Arijit Singh", 2013],
-      ["Chahun Main Ya Naa", "Arijit Singh, Palak Muchhal", 2013],
-      ["Ilahi", "Arijit Singh", 2013],
-      ["Muskurane", "Arijit Singh", 2014],
-      ["Samjhawan", "Arijit Singh, Shreya Ghoshal", 2014],
-      ["Manwa Laage", "Arijit Singh, Shreya Ghoshal", 2014],
-      ["Sooraj Dooba Hain", "Arijit Singh, Aditi Singh Sharma", 2015],
-      ["Gerua", "Arijit Singh, Antara Mitra", 2015],
-      ["Janam Janam", "Arijit Singh, Antara Mitra", 2015],
-      ["Ae Dil Hai Mushkil", "Arijit Singh", 2016],
-      ["Channa Mereya", "Arijit Singh", 2016],
-      ["Enna Sona", "Arijit Singh, Shreya Ghoshal", 2017],
-      ["Zaalima", "Arijit Singh, Harshdeep Kaur", 2017],
-      ["Hawayein", "Arijit Singh", 2017],
-      ["Tera Yaar Hoon Main", "Arijit Singh", 2018],
-      ["Khairiyat", "Arijit Singh", 2019],
-      ["Kesariya", "Arijit Singh", 2022]
+      { title: "Phir Mohabbat", film: "Murder 2", year: 2011, singers: "Arijit Singh, Mithoon", duration: 349, side: "A", yt: "m1rcse8INWk" },
+      { title: "Duaa", film: "Shanghai", year: 2012, singers: "Arijit Singh, Nandini Srikar", duration: 261, side: "A", yt: "M_V8FLrll9w" },
+      { title: "Raabta", film: "Agent Vinod", year: 2012, singers: "Arijit Singh, Hamsika Iyer", duration: 233, side: "A", yt: "zlt38OOqwDc" },
+      { title: "Tum Hi Ho", film: "Aashiqui 2", year: 2013, singers: "Arijit Singh", duration: 300, side: "A", yt: "81qmmlsIE3k" },
+      { title: "Chahun Main Ya Naa", film: "Aashiqui 2", year: 2013, singers: "Arijit Singh, Palak Muchhal", duration: 241, side: "A", yt: "VdyBtGaspss" },
+      { title: "Ilahi", film: "Yeh Jawaani Hai Deewani", year: 2013, singers: "Arijit Singh", duration: 204, side: "A", yt: "fdubeMFwuGs" },
+      { title: "Suno Na Sangemarmar", film: "Youngistaan", year: 2014, singers: "Arijit Singh, Jackky Bhagnani, Neha Sharma", duration: 215, side: "A", yt: "83pr5QLz6Bc" },
+      { title: "Muskurane", film: "City Lights", year: 2014, singers: "Arijit Singh, Jeet Gannguli", duration: 341, side: "A", yt: "2ltGXfmI6mk" },
+      { title: "Samjhawan", film: "Humpty Sharma Ki Dulhania", year: 2014, singers: "Arijit Singh, Shreya Ghoshal", duration: 266, side: "A", yt: "H2f7MZaw3Yo" },
+      { title: "Manwa Laage", film: "Happy New Year", year: 2014, singers: "Arijit Singh, Shreya Ghoshal", duration: 269, side: "A", yt: "d8IT-16kA8M" },
+
+      { title: "Sooraj Dooba Hain", film: "Roy", year: 2015, singers: "Arijit Singh, Aditi Singh Sharma", duration: 248, side: "B", yt: "nJZcbidTutE" },
+      { title: "Gerua", film: "Dilwale", year: 2015, singers: "Arijit Singh, Antara Mitra", duration: 289, side: "B", yt: "NMegJueUzUk" },
+      { title: "Ae Dil Hai Mushkil", film: "Ae Dil Hai Mushkil", year: 2016, singers: "Arijit Singh", duration: 301, side: "B", yt: "6FURuLYrR_Q" },
+      { title: "Channa Mereya", film: "Ae Dil Hai Mushkil", year: 2016, singers: "Arijit Singh", duration: 292, side: "B", yt: "jglVv0JfZUc" },
+      { title: "Enna Sona", film: "OK Jaanu", year: 2017, singers: "Arijit Singh, Shreya Ghoshal", duration: 221, side: "B", yt: "mrdRHsIkK_c" },
+      { title: "Zaalima", film: "Raees", year: 2017, singers: "Arijit Singh, Harshdeep Kaur", duration: 307, side: "B", yt: "hhdSyBHuI88" },
+      { title: "Hawayein", film: "Jab Harry Met Sejal", year: 2017, singers: "Arijit Singh", duration: 292, side: "B", yt: "cYOB941gyXI" },
+      { title: "Tera Yaar Hoon Main", film: "Sonu Ke Titu Ki Sweety", year: 2018, singers: "Arijit Singh, Rochak Kohli", duration: 268, side: "B", yt: "EatzcaVJRMs" },
+      { title: "Khairiyat", film: "Chhichhore", year: 2019, singers: "Arijit Singh", duration: 207, side: "B", yt: "DMRRC0rwO_I" },
+      { title: "Kesariya", film: "Brahmastra", year: 2022, singers: "Arijit Singh", duration: 173, side: "B", yt: "BddP6PYo2gs" }
     ]
   },
 
   /* ================================================================ 4 */
   {
     slug: "kumar-sanu",
-    // Tips Official — Kumar Sanu 90's Hits | Romantic Love Songs | Hindi Hits, ~2415 tracks
-    ytPlaylist: "PLinVjP-aRmluiFicvkJtzUsm18L556cpK",
+    // A hand-picked tape, not the 2,415-track public playlist it used to stream.
+    // ytPlaylist: "PLinVjP-aRmluiFicvkJtzUsm18L556cpK",
     kind: "artist",
+    tape: true,
+    shuffle: false,
     name: "Kumar Sanu",
     sign: "A A S H I Q U I",
     kicker: "kumar sanu · the melody king",
@@ -362,36 +383,41 @@ export const themes = [
         background:#e3b04b66;animation:mote 12s linear infinite;animation-delay:var(--d)}
       @keyframes mote{to{transform:translate(-14px,-114vh);opacity:0}}
       @media(max-width:640px){.vinyl{bottom:-40vh}}`,
+    /* The tape — 20 songs, 10 per side, every id verified embeddable.
+       `duration` is seconds, filled from the YouTube Data API. */
     tracks: [
-      ["Ab Tere Bin Ji Lenge Hum", "Kumar Sanu", 1990],
-      ["Dheere Dheere Se Meri Zindagi", "Kumar Sanu, Anuradha Paudwal", 1990],
-      ["Bas Ek Sanam Chahiye", "Kumar Sanu", 1990],
-      ["Saanson Ki Zaroorat Hai Jaise", "Kumar Sanu", 1990],
-      ["Mera Dil Bhi Kitna Pagal Hai", "Kumar Sanu, Alka Yagnik", 1991],
-      ["Dil Hai Ke Manta Nahin", "Kumar Sanu, Anuradha Paudwal", 1991],
-      ["Sochenge Tumhe Pyar", "Kumar Sanu", 1992],
-      ["Aisi Deewangi", "Kumar Sanu, Vinod Rathod", 1992],
-      ["Wada Raha Sanam", "Kumar Sanu", 1992],
-      ["Baazigar O Baazigar", "Kumar Sanu, Alka Yagnik", 1993],
-      ["Yeh Kaali Kaali Aankhein", "Kumar Sanu", 1993],
-      ["Kitabein Bahut Si", "Kumar Sanu, Asha Bhosle", 1993],
-      ["Chura Ke Dil Mera", "Kumar Sanu, Alka Yagnik", 1994],
-      ["Ek Ladki Ko Dekha", "Kumar Sanu", 1994],
-      ["Kuch Na Kaho", "Kumar Sanu", 1994],
-      ["Bahon Ke Darmiyan", "Kumar Sanu, Kavita Krishnamurthy", 1996],
-      ["Do Dil Mil Rahe Hain", "Kumar Sanu", 1997],
-      ["Meri Mehbooba", "Kumar Sanu, Alka Yagnik", 1997],
-      ["Ek Din Aap Yun Humko Mil Jayenge", "Kumar Sanu, Alka Yagnik", 1997],
-      ["Tumhe Jo Maine Dekha", "Kumar Sanu", 2004]
+      { title: "Ab Tere Bin Ji Lenge Hum", film: "Aashiqui", year: 1990, singers: "Kumar Sanu", duration: 346, side: "A", yt: "rXHY4Cv9cA8" },
+      { title: "Dheere Dheere Se Meri Zindagi", film: "Aashiqui", year: 1990, singers: "Kumar Sanu, Anuradha Paudwal", duration: 296, side: "A", yt: "KeyfUuXPOcY" },
+      { title: "Bas Ek Sanam Chahiye", film: "Aashiqui", year: 1990, singers: "Kumar Sanu", duration: 332, side: "A", yt: "yXbSZFNBvvE" },
+      { title: "Saanson Ki Zaroorat Hai Jaise", film: "Aashiqui", year: 1990, singers: "Kumar Sanu", duration: 357, side: "A", yt: "YCuhzjK11iA" },
+      { title: "Mera Dil Bhi Kitna Pagal Hai", film: "Saajan", year: 1991, singers: "Kumar Sanu, Alka Yagnik", duration: 333, side: "A", yt: "FsNc7I33w60" },
+      { title: "Dil Hai Ke Manta Nahin", film: "Dil Hai Ke Manta Nahin", year: 1991, singers: "Kumar Sanu, Anuradha Paudwal", duration: 357, side: "A", yt: "C9efe0rjDlE" },
+      { title: "Sochenge Tumhe Pyar", film: "Deewana", year: 1992, singers: "Kumar Sanu", duration: 390, side: "A", yt: "lFdSi01tpYM" },
+      { title: "Aisi Deewangi", film: "Deewana", year: 1992, singers: "Kumar Sanu, Vinod Rathod", duration: 446, side: "A", yt: "_YjSmLlmqLM" },
+      { title: "Baazigar O Baazigar", film: "Baazigar", year: 1993, singers: "Kumar Sanu, Alka Yagnik", duration: 459, side: "A", yt: "PUO7_Gi6ipg" },
+      { title: "Yeh Kaali Kaali Aankhein", film: "Baazigar", year: 1993, singers: "Kumar Sanu", duration: 449, side: "A", yt: "KC-DuX51NY0" },
+
+      { title: "Chura Ke Dil Mera", film: "Main Khiladi Tu Anari", year: 1994, singers: "Kumar Sanu, Alka Yagnik", duration: 441, side: "B", yt: "WfUujUWEXjc" },
+      { title: "Ek Ladki Ko Dekha", film: "1942: A Love Story", year: 1994, singers: "Kumar Sanu", duration: 283, side: "B", yt: "htMvfOfixuM" },
+      { title: "Kuch Na Kaho", film: "1942: A Love Story", year: 1994, singers: "Kumar Sanu", duration: 373, side: "B", yt: "Kidtrrn4aUM" },
+      { title: "Tujhe Dekha To", film: "Dilwale Dulhania Le Jayenge", year: 1995, singers: "Kumar Sanu, Lata Mangeshkar", duration: 314, side: "B", yt: "cNV5hLSa9H8" },
+      { title: "Humko Sirf Tumse Pyar Hai", film: "Barsaat", year: 1995, singers: "Kumar Sanu, Alka Yagnik", duration: 408, side: "B", yt: "XORxoZS8FtA" },
+      { title: "Do Dil Mil Rahe Hain", film: "Pardes", year: 1997, singers: "Kumar Sanu", duration: 292, side: "B", yt: "5SvIuD6wJRI" },
+      { title: "Meri Mehbooba", film: "Pardes", year: 1997, singers: "Kumar Sanu, Alka Yagnik", duration: 339, side: "B", yt: "k2CuG5E4OAo" },
+      { title: "Ek Din Aap Yun Humko Mil Jayenge", film: "Yes Boss", year: 1997, singers: "Kumar Sanu, Alka Yagnik", duration: 214, side: "B", yt: "90Q5bMN6u2w" },
+      { title: "Chaand Sitare", film: "Kaho Naa Pyaar Hai", year: 2000, singers: "Kumar Sanu", duration: 322, side: "B", yt: "a6SCEu_fEKM" },
+      { title: "Tum Dil Ki Dhadkan Mein", film: "Dhadkan", year: 2000, singers: "Kumar Sanu, Alka Yagnik", duration: 349, side: "B", yt: "5P69J6v__g4" }
     ]
   },
 
   /* ================================================================ 5 */
   {
     slug: "himesh-reshammiya",
-    // H K — HIMESH RESHAMMIYA SONGS, ~173 tracks
-    ytPlaylist: "PLEOiStG7CxDKEx0W4AMsDlEDk2qrlns0I",
+    // A hand-picked tape, not the 173-track public playlist it used to stream.
+    // ytPlaylist: "PLEOiStG7CxDKEx0W4AMsDlEDk2qrlns0I",
     kind: "artist",
+    tape: true,
+    shuffle: false,
     name: "Himesh Reshammiya",
     sign: "S U R R O O R",
     kicker: "himesh reshammiya · cap · high note",
@@ -437,34 +463,40 @@ export const themes = [
       .beam.b2{right:18vw;transform:rotate(-14deg);background:linear-gradient(180deg,rgba(201,209,224,.7),transparent 70%)}
       .sparks b{position:absolute;bottom:-4vh;left:var(--x);width:6px;height:6px;border-radius:50%;background:#ff2d5588;animation:spark 11s linear infinite;animation-delay:var(--d)}
       @keyframes spark{to{transform:translate(-18px,-114vh);opacity:0}}`,
+    /* The tape — 18 songs, 9 per side, every id embeddable and Himesh-named.
+       `duration` is seconds, filled from the YouTube Data API. */
     tracks: [
-      ["Aashiq Banaya Aapne", "Himesh Reshammiya, Shreya Ghoshal", 2005],
-      ["Jhalak Dikhla Ja", "Himesh Reshammiya", 2006],
-      ["Tera Surroor", "Himesh Reshammiya", 2006],
-      ["Afsana", "Himesh Reshammiya", 2006],
-      ["Naam Hai Tera", "Himesh Reshammiya", 2006],
-      ["Tum Saanson Mein", "Himesh Reshammiya, Tulsi Kumar", 2007],
-      ["Soniye", "Himesh Reshammiya", 2006],
-      ["Main Jahan Rahoon", "Himesh Reshammiya", 2007],
-      ["Teri Meri", "Himesh Reshammiya, Shreya Ghoshal", 2011],
-      ["Hookah Bar", "Himesh Reshammiya, Vineet Singh, Aman Trikha", 2012],
-      ["Long Drive", "Himesh Reshammiya", 2012],
-      ["Balma", "Himesh Reshammiya, Shreya Ghoshal", 2012],
-      ["Chalao Na Naino Se", "Himesh Reshammiya, Shreya Ghoshal", 2012],
-      ["Jumme Ki Raat", "Himesh Reshammiya, Palak Muchhal", 2014],
-      ["Tu Hi Tu", "Himesh Reshammiya", 2014],
-      ["Ice Cream Khaungi", "Himesh Reshammiya, Palak Muchhal", 2014],
-      ["Hangover", "Himesh Reshammiya, Shreya Ghoshal", 2014],
-      ["Dard Dilo Ke", "Himesh Reshammiya", 2014]
+      { title: "Aashiq Banaya Aapne", film: null, year: 2005, singers: "Himesh Reshammiya, Shreya Ghoshal", duration: 228, side: "A", yt: "al1Rlto5o6E" },
+      { title: "Jhalak Dikhla Ja", film: "Aksar", year: 2006, singers: "Himesh Reshammiya", duration: 274, side: "A", yt: "vnlk8V-q0oU" },
+      { title: "Afsana", film: "Dil Diya Hai", year: 2006, singers: "Himesh Reshammiya", duration: 296, side: "A", yt: "psaBpso9BG4" },
+      { title: "Naam Hai Tera", film: "Aap Kaa Surroor", year: 2006, singers: "Himesh Reshammiya", duration: 273, side: "A", yt: "DULrvDVqyXI" },
+      { title: "Soniye", film: "Aksar", year: 2006, singers: "Himesh Reshammiya", duration: 327, side: "A", yt: "mK-XfCnttkE" },
+      { title: "Tera Surroor", film: "Aap Kaa Surroor", year: 2006, singers: "Himesh Reshammiya", duration: 235, side: "A", yt: "Oqe_2fs5RIQ" },
+      { title: "Tum Saanson Mein", film: null, year: 2007, singers: "Himesh Reshammiya, Tulsi Kumar", duration: 364, side: "A", yt: "x9RSKCfUnhg" },
+      { title: "Main Jahan Rahoon", film: "Namastey London", year: 2007, singers: "Himesh Reshammiya", duration: 382, side: "A", yt: "ZQlH0D_GPiE" },
+      { title: "Balma", film: "Khiladi 786", year: 2012, singers: "Himesh Reshammiya, Shreya Ghoshal", duration: 228, side: "A", yt: "_YezK32FUFo" },
+
+      { title: "Long Drive", film: "Khiladi 786", year: 2012, singers: "Himesh Reshammiya", duration: 181, side: "B", yt: "TCOlBJOo5Zw" },
+      { title: "Chalao Na Naino Se", film: "Bol Bachchan", year: 2012, singers: "Himesh Reshammiya, Shreya Ghoshal", duration: 181, side: "B", yt: "z-2ObrQ2Ct0" },
+      { title: "Tu Hi Tu", film: "Kick", year: 2014, singers: "Himesh Reshammiya", duration: 329, side: "B", yt: "KGCX6vG-MJE" },
+      { title: "Jumme Ki Raat", film: "Kick", year: 2014, singers: "Himesh Reshammiya, Palak Muchhal", duration: 121, side: "B", yt: "_Cx77rgKxGQ" },
+      { title: "Ice Cream Khaungi", film: "The Xpose", year: 2014, singers: "Himesh Reshammiya, Palak Muchhal", duration: 204, side: "B", yt: "bsBQFYQCH-o" },
+      { title: "Hangover", film: "Kick", year: 2014, singers: "Himesh Reshammiya, Shreya Ghoshal", duration: 306, side: "B", yt: "1gqBb4Y7LJA" },
+      { title: "Dard Dilo Ke", film: "The Xpose", year: 2014, singers: "Himesh Reshammiya, Yo Yo Honey Singh", duration: 149, side: "B", yt: "CExS4CBufng" },
+      { title: "O Sajnaa", film: null, year: 2005, singers: "Himesh Reshammiya, Sawai Bhatt", duration: 258, side: "B", yt: "kJ-rvX2DcMU" },
+      { title: "Tu Hai Meri Zindagi", film: null, year: 2005, singers: "Himesh Reshammiya, Rajashri Bag", duration: 273, side: "B", yt: "Ei6SonN0NkE" }
     ]
   },
 
   /* ================================================================ 6 */
   {
     slug: "bhajan",
-    // Kesri Divine — मंत्र | चालीसा | आरती | Mantra Collection | Chalisa | Aarti , ~126 tracks
-    ytPlaylist: "PLNfE7hS9WuZUOBZgQIL-X8R-Jy1kXIjWY",
+    // A hand-picked devotional tape, not the 126-track bhajan playlist it used
+    // to stream. ytPlaylist: "PLNfE7hS9WuZUOBZgQIL-X8R-Jy1kXIjWY",
     kind: "genre",
+    maxSeconds: 3600,
+    tape: true,
+    shuffle: false,
     maxSeconds: 3600,
     name: "Bhajan",
     sign: "B H A J A N",
@@ -545,31 +577,22 @@ export const themes = [
       @keyframes fall2{to{transform:translate(24px,118vh) rotate(200deg);opacity:0}}
       @media(max-width:640px){.mandala{opacity:.4}}`,
     tracks: [
-      ["Hanuman Chalisa", "Hariharan"],
-      ["Shiv Tandav Stotram", "Traditional"],
-      ["Om Jai Jagdish Hare", "Traditional"],
-      ["Sukhkarta Dukhharta", "Traditional"],
-      ["Jai Ambe Gauri", "Traditional"],
-      ["Om Jai Shiv Omkara", "Traditional"],
-      ["Aarti Kunj Bihari Ki", "Traditional"],
-      ["Achyutam Keshavam", "Traditional"],
-      ["Shri Ram Chandra Kripalu", "Traditional (Tulsidas)"],
-      ["Raghupati Raghav Raja Ram", "Traditional"],
-      ["Gayatri Mantra", "Anuradha Paudwal"],
-      ["Mahamrityunjaya Mantra", "Traditional"],
-      ["Man Tarpat Hari Darshan Ko Aaj", "Mohammed Rafi", 1952],
-      ["Itni Shakti Hamein Dena Data", "Sushma Shreshtha, Pushpa Pagdhare", 1983],
-      ["Ae Malik Tere Bande Hum", "Vani Jairam", 1957],
-      ["Tu Pyar Ka Sagar Hai", "Manna Dey", 1959]
+      { title: "Om Jai Jagdish Hare", film: "Vishnu Aarti", year: 1998, singers: "Anuradha Paudwal", duration: 332, side: "A", yt: "3ucCEjXS9n8" },
+      { title: "Jai Ambe Gauri", film: "Aartiyan", year: 1996, singers: "Aartiyan", duration: 300, side: "A", yt: "jsYWCRJq3CY" },
+      { title: "Shiv Tandav Stotram", film: null, year: 1988, singers: "Shankar Mahadevan", duration: 554, side: "A", yt: "S980-z1qx3g" },
+
+      { title: "Aarti Kunj Bihari Ki", film: "Krishna Aarti", year: 1992, singers: "Babita Sharma", duration: 247, side: "B", yt: "Eek4v1dsqQk" }
     ]
   },
 
   /* ================================================================ 7 */
   {
     slug: "chhath-puja",
-    // T-Series Bhakti Sagar — Sharda Sinha Chhath Pooja Geet, ~56 tracks
-    ytPlaylist: "PLyXHXSHxLqKy7hxvVopat1bvXLiyZS4Ga",
+    // A hand-picked Chhath Puja geet tape, not the 56-track public mix it used
+    // to stream. ytPlaylist: "PLyXHXSHxLqKy7hxvVopat1bvXLiyZS4Ga",
     kind: "place",
+    tape: true,
+    shuffle: false,
     name: "Chhath",
     sign: "C H H A T H",
     kicker: "soop · thekua · arghya to the sun",
@@ -625,23 +648,19 @@ export const themes = [
         animation:drift 18s linear infinite;animation-delay:var(--d)}
       @keyframes drift{to{transform:translate(22px,-6vh);opacity:0}}`,
     tracks: [
-      ["Kelwa Ke Paat Par", "Sharda Sinha"],
-      ["Pahile Pahil", "Sharda Sinha"],
-      ["Bahangi Laga Ke", "Sharda Sinha"],
-      ["Supawo Naa Mile Maahi", "Sharda Sinha"],
-      ["Uga Hai Suraj Dev", "Anuradha Paudwal"],
-      ["Hey Chhathi Maiya", "Narendra Chanchal"],
-      ["Saat Samundar Paar", "Pawan Singh"],
-      ["Jai Chhathi Maiya", "Kalpana Patowary"]
+      { title: "Pahile Pahil", film: null, year: 2020, singers: "Sharda Sinha", duration: 273, side: "A", yt: "nZwcCabd-1E" },
+      { title: "Supawo Naa Mile Maahi", film: null, year: 2020, singers: "Sharda Sinha", duration: 326, side: "A", yt: "7LbKUhXJpIs" }
     ]
   },
 
   /* ================================================================ 8 */
   {
     slug: "punjabi",
-    // Ishtar Punjabi — 💖 Best Punjabi Love Songs 2025 | New Romantic Punjabi Hits , ~259 tracks
-    ytPlaylist: "PLtzd6aavJNLgGx3tivZKYKHZQpfdi3Lw4",
+    // A hand-picked Punjabi bhangra/sufi tape, not the ~259-track public mix it
+    // used to stream. ytPlaylist: "PLtzd6aavJNLgGx3tivZKYKHZQpfdi3Lw4",
     kind: "genre",
+    tape: true,
+    shuffle: false,
     name: "Punjabi",
     sign: "P U N J A B",
     kicker: "bhangra · sufi · full volume",
@@ -695,33 +714,20 @@ export const themes = [
       .pollen b{position:absolute;bottom:-4vh;left:var(--x);width:5px;height:5px;border-radius:50%;background:#ffc93c66;animation:pollen 12s linear infinite;animation-delay:var(--d)}
       @keyframes pollen{to{transform:translate(-14px,-114vh);opacity:0}}`,
     tracks: [
-      ["Tunak Tunak Tun", "Daler Mehndi", 1998],
-      ["Bolo Ta Ra Ra", "Daler Mehndi", 1995],
-      ["Mundian To Bach Ke", "Panjabi MC", 1998],
-      ["Gur Nalo Ishq Mitha", "Malkit Singh", 1998],
-      ["Jugni", "Arif Lohar, Meesha Shafi", 2010],
-      ["Ki Banu Duniya Da", "Gurdas Maan", 1987],
-      ["3 Peg", "Sharry Mann", 2016],
-      ["Suit Suit", "Guru Randhawa", 2017],
-      ["High Rated Gabru", "Guru Randhawa", 2017],
-      ["Lahore", "Guru Randhawa", 2018],
-      ["Laembadgini", "Diljit Dosanjh", 2016],
-      ["5 Taara", "Diljit Dosanjh", 2017],
-      ["Proper Patola", "Diljit Dosanjh", 2013],
-      ["Wakhra Swag", "Navraj Hans", 2015],
-      ["Brown Munde", "AP Dhillon", 2020],
-      ["Excuses", "AP Dhillon", 2020],
-      ["Pasoori", "Ali Sethi, Shae Gill", 2022],
-      ["Lehenga", "Jass Manak", 2019]
+      { title: "High Rated Gabru", film: null, year: 2017, singers: "Guru Randhawa", duration: 217, side: "A", yt: "hjWf8A0YNSE" },
+      { title: "Brown Munde", film: null, year: 2020, singers: "AP Dhillon", duration: 268, side: "B", yt: "VNs_cCtdbPc" },
+      { title: "Laembadgini", film: null, year: 2016, singers: "Diljit Dosanjh", duration: 339, side: "B", yt: "15Sjjl_24x0" }
     ]
   },
 
   /* ================================================================ 9 */
   {
     slug: "bhojpuri",
-    // Kishu Raj — Top 50 Bhojpuri songs 2025, ~144 tracks
-    ytPlaylist: "PLGqUOt0CNckJib_vLMdgWzmIRd2X7dG5Z",
+    // A hand-picked Bhojpuri cassette, not the ~144-track public mix it used
+    // to stream. ytPlaylist: "PLGqUOt0CNckJib_vLMdgWzmIRd2X7dG5Z",
     kind: "genre",
+    tape: true,
+    shuffle: false,
     name: "Bhojpuri",
     sign: "B H O J P U R I",
     kicker: "pawan singh · khesari lal · nirahua",
@@ -771,24 +777,12 @@ export const themes = [
       .glitter b{position:absolute;bottom:-4vh;left:var(--x);width:7px;height:7px;border-radius:50%;background:#ff3d6e66;animation:glitter 10s linear infinite;animation-delay:var(--d)}
       @keyframes glitter{to{transform:translate(-12px,-114vh);opacity:0}}`,
     tracks: [
-      ["Lollipop Lagelu", "Dinesh Lal Yadav (Nirahua)", 2008],
-      ["Chhalakata Hamro Jawaniya", "Pawan Singh", 2017],
-      ["Hello Kaun", "Pawan Singh", 2018],
-      ["Balam Ji Love You", "Pawan Singh", 2018],
-      ["Kala Odhani", "Pawan Singh, Shilpi Raj", 2024],
-      ["Lal Ghaghra", "Pawan Singh, Shilpi Raj", 2024],
-      ["Rajaji Ke Dilwa", "Pawan Singh, Shivani Singh", 2024],
-      ["Jila Top", "Khesari Lal Yadav", 2019],
-      ["Palang Sagwan Ke", "Khesari Lal Yadav", 2021],
-      ["Nathuniya", "Khesari Lal Yadav, Priyanka Singh", 2023],
-      ["Lehenga Lucknowwa", "Khesari Lal Yadav", 2023],
-      ["Payal", "Khesari Lal Yadav, Shilpi Raj", 2024],
-      ["Pagli Dekhave Agarbatti", "Neelkamal Singh", 2024],
-      ["Maja Milela Na Pura", "Neelkamal Singh", 2024],
-      ["Saiyan Ji Dilwa Mangele Gamcha Bichai Ke", "Neelkamal Singh", 2022],
-      ["Chulhi Me Jhok Di", "Shilpi Raj", 2024],
-      ["Nadi Biche Naiya Dole", "Shilpi Raj, Rani", 2024],
-      ["Saiyaan Ji Sarkave", "Shilpi Raj", 2022]
+      { title: "Chhalakata Hamro Jawoniya", film: null, year: 2017, singers: "Pawan Singh", duration: 209, side: "A", yt: "c4JD7rEtIj8" },
+      { title: "Kala Odhani", film: null, year: 2024, singers: "Pawan Singh, Shilpi Raj", duration: 206, side: "A", yt: "mOu_zBiFi5U" },
+      { title: "Lal Ghaghra", film: null, year: 2024, singers: "Pawan Singh, Shilpi Raj", duration: 246, side: "B", yt: "qZId59qml_4" },
+      { title: "Rajaji Ke Dilwa", film: null, year: 2024, singers: "Pawan Singh, Shivani Singh", duration: 185, side: "B", yt: "mmpibVMv0AA" },
+      { title: "Palang Sagwan Ke", film: null, year: 2021, singers: "Khesari Lal Yadav", duration: 225, side: "B", yt: "BdMTcZwCokI" },
+      { title: "Nathuniya", film: null, year: 2023, singers: "Khesari Lal Yadav, Priyanka Singh", duration: 228, side: "B", yt: "iYRqAc10Ii8" }
     ]
   }
 ];

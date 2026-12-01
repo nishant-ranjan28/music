@@ -2,60 +2,26 @@
    they are preserved on the next build. */
 window.PLAYLIST = [
   {
-    "title": "Kelwa Ke Paat Par",
-    "artist": "Sharda Sinha",
-    "year": null,
-    "q": "Kelwa Ke Paat Par Sharda Sinha",
-    "yt": "zdT3FCqpG0s"
-  },
-  {
     "title": "Pahile Pahil",
     "artist": "Sharda Sinha",
-    "year": null,
+    "film": null,
+    "year": 2020,
+    "singers": "Sharda Sinha",
+    "side": "A",
+    "duration": 273,
     "q": "Pahile Pahil Sharda Sinha",
-    "yt": null
-  },
-  {
-    "title": "Bahangi Laga Ke",
-    "artist": "Sharda Sinha",
-    "year": null,
-    "q": "Bahangi Laga Ke Sharda Sinha",
-    "yt": null
+    "yt": "nZwcCabd-1E"
   },
   {
     "title": "Supawo Naa Mile Maahi",
     "artist": "Sharda Sinha",
-    "year": null,
+    "film": null,
+    "year": 2020,
+    "singers": "Sharda Sinha",
+    "side": "A",
+    "duration": 326,
     "q": "Supawo Naa Mile Maahi Sharda Sinha",
-    "yt": null
-  },
-  {
-    "title": "Uga Hai Suraj Dev",
-    "artist": "Anuradha Paudwal",
-    "year": null,
-    "q": "Uga Hai Suraj Dev Anuradha Paudwal",
-    "yt": "6e6Hp6R5SVU"
-  },
-  {
-    "title": "Hey Chhathi Maiya",
-    "artist": "Narendra Chanchal",
-    "year": null,
-    "q": "Hey Chhathi Maiya Narendra Chanchal",
-    "yt": null
-  },
-  {
-    "title": "Saat Samundar Paar",
-    "artist": "Pawan Singh",
-    "year": null,
-    "q": "Saat Samundar Paar Pawan Singh",
-    "yt": null
-  },
-  {
-    "title": "Jai Chhathi Maiya",
-    "artist": "Kalpana Patowary",
-    "year": null,
-    "q": "Jai Chhathi Maiya Kalpana Patowary",
-    "yt": null
+    "yt": "7LbKUhXJpIs"
   }
 ];
 
@@ -63,8 +29,9 @@ window.SITE = {
   "name": "Chhath",
   "tagline": "Waist-deep in the river, offering the last light to the sun.",
   "glyph": "☀",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLyXHXSHxLqKy7hxvVopat1bvXLiyZS4Ga",
+  "ytPlaylist": null,
   "maxSeconds": null
 };

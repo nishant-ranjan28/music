@@ -26,3 +26,12 @@
       @keyframes ray{to{transform:translateX(-50%) rotate(360deg)}}
       .glitter b{position:absolute;bottom:-4vh;left:var(--x);width:7px;height:7px;border-radius:50%;background:#ff3d6e66;animation:glitter 10s linear infinite;animation-delay:var(--d)}
       @keyframes glitter{to{transform:translate(-12px,-114vh);opacity:0}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ff3d6e30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #ffce3c26, transparent 55%),
+    linear-gradient(165deg, #170309 0%, #05060a 100%);
+}

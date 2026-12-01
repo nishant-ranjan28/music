@@ -16,137 +16,232 @@ window.STATIONS = [
    "name": "Udit Narayan",
    "tagline": "First love, second-hand bicycle, one voice that never aged.",
    "glyph": "♥",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLHNOeF1Yw3i0Swt9LUXe5azHLMDn7V-ng",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
     "title": "Papa Kehte Hain",
     "artist": "Udit Narayan",
+    "film": "Qayamat Se Qayamat Tak",
     "year": 1988,
-    "q": "Papa Kehte Hain Udit Narayan",
-    "yt": "ngBEVUKnhgY"
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 367,
+    "q": "Papa Kehte Hain Udit Narayan Qayamat Se Qayamat Tak",
+    "yt": "FEvBiayarlc"
    },
    {
     "title": "Ae Mere Humsafar",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Qayamat Se Qayamat Tak",
     "year": 1988,
-    "q": "Ae Mere Humsafar Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 314,
+    "q": "Ae Mere Humsafar Udit Narayan, Alka Yagnik Qayamat Se Qayamat Tak",
+    "yt": "sWqjZpBtcxc"
    },
    {
     "title": "Pehla Nasha",
     "artist": "Udit Narayan, Sadhana Sargam",
+    "film": "Jo Jeeta Wohi Sikandar",
     "year": 1992,
-    "q": "Pehla Nasha Udit Narayan, Sadhana Sargam",
-    "yt": null
-   },
-   {
-    "title": "Dhak Dhak Karne Laga",
-    "artist": "Anuradha Paudwal, Udit Narayan",
-    "year": 1992,
-    "q": "Dhak Dhak Karne Laga Anuradha Paudwal, Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan, Sadhana Sargam",
+    "side": "A",
+    "duration": 308,
+    "q": "Pehla Nasha Udit Narayan, Sadhana Sargam Jo Jeeta Wohi Sikandar",
+    "yt": "Ki41AKu0iHc"
    },
    {
     "title": "Jaadu Teri Nazar",
     "artist": "Udit Narayan",
+    "film": "Darr",
     "year": 1993,
-    "q": "Jaadu Teri Nazar Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 303,
+    "q": "Jaadu Teri Nazar Udit Narayan Darr",
+    "yt": "FD3vgLOEdgk"
    },
    {
     "title": "Tu Cheez Badi Hai Mast",
     "artist": "Udit Narayan, Kavita Krishnamurthy",
+    "film": "Mohra",
     "year": 1994,
-    "q": "Tu Cheez Badi Hai Mast Udit Narayan, Kavita Krishnamurthy",
-    "yt": null
+    "singers": "Udit Narayan, Kavita Krishnamurthy",
+    "side": "A",
+    "duration": 373,
+    "q": "Tu Cheez Badi Hai Mast Udit Narayan, Kavita Krishnamurthy Mohra",
+    "yt": "bH_8yww6BAI"
    },
    {
-    "title": "Ho Gaya Hai Tujhko To Pyar Hai",
-    "artist": "Udit Narayan, Lata Mangeshkar",
+    "title": "Tip Tip Barsa Paani",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Mohra",
+    "year": 1994,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 365,
+    "q": "Tip Tip Barsa Paani Udit Narayan, Alka Yagnik Mohra",
+    "yt": "BtlnpBb4O8E"
+   },
+   {
+    "title": "Raja Ko Rani Se Pyar Ho Gaya",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Akele Hum Akele Tum",
     "year": 1995,
-    "q": "Ho Gaya Hai Tujhko To Pyar Hai Udit Narayan, Lata Mangeshkar",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 284,
+    "q": "Raja Ko Rani Se Pyar Ho Gaya Udit Narayan, Alka Yagnik Akele Hum Akele Tum",
+    "yt": "t5JSLRB9ZAU"
    },
    {
     "title": "Mehndi Laga Ke Rakhna",
     "artist": "Udit Narayan, Lata Mangeshkar",
+    "film": "Dilwale Dulhania Le Jayenge",
     "year": 1995,
-    "q": "Mehndi Laga Ke Rakhna Udit Narayan, Lata Mangeshkar",
-    "yt": null
+    "singers": "Udit Narayan, Lata Mangeshkar",
+    "side": "A",
+    "duration": 281,
+    "q": "Mehndi Laga Ke Rakhna Udit Narayan, Lata Mangeshkar Dilwale Dulhania Le Jayenge",
+    "yt": "-bNwqXvMuB8"
    },
    {
     "title": "Ruk Ja O Dil Deewane",
     "artist": "Udit Narayan",
+    "film": "Dilwale Dulhania Le Jayenge",
     "year": 1995,
-    "q": "Ruk Ja O Dil Deewane Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 237,
+    "q": "Ruk Ja O Dil Deewane Udit Narayan Dilwale Dulhania Le Jayenge",
+    "yt": "jBpRItrod-Q"
    },
    {
     "title": "Pardesi Pardesi",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Raja Hindustani",
     "year": 1996,
-    "q": "Pardesi Pardesi Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 705,
+    "q": "Pardesi Pardesi Udit Narayan, Alka Yagnik Raja Hindustani",
+    "yt": "QKfGl39ZJWI"
    },
    {
     "title": "Kuch Kuch Hota Hai",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kuch Kuch Hota Hai",
     "year": 1998,
-    "q": "Kuch Kuch Hota Hai Udit Narayan, Alka Yagnik",
-    "yt": null
-   },
-   {
-    "title": "Ladki Badi Anjani Hai",
-    "artist": "Udit Narayan, Alka Yagnik",
-    "year": 1998,
-    "q": "Ladki Badi Anjani Hai Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 309,
+    "q": "Kuch Kuch Hota Hai Udit Narayan, Alka Yagnik Kuch Kuch Hota Hai",
+    "yt": "bKZTnnFU9HA"
    },
    {
     "title": "Chand Chhupa Badal Mein",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Hum Dil De Chuke Sanam",
     "year": 1999,
-    "q": "Chand Chhupa Badal Mein Udit Narayan, Alka Yagnik",
-    "yt": "lqYUYuw0b1k"
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 356,
+    "q": "Chand Chhupa Badal Mein Udit Narayan, Alka Yagnik Hum Dil De Chuke Sanam",
+    "yt": "9a6UaCBEV6o"
    },
    {
     "title": "Kaho Naa Pyaar Hai",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kaho Naa Pyaar Hai",
     "year": 2000,
-    "q": "Kaho Naa Pyaar Hai Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 361,
+    "q": "Kaho Naa Pyaar Hai Udit Narayan, Alka Yagnik Kaho Naa Pyaar Hai",
+    "yt": "-LESbtPT8uw"
    },
    {
     "title": "Main Nikla Gaddi Leke",
     "artist": "Udit Narayan",
+    "film": "Gadar",
     "year": 2001,
-    "q": "Main Nikla Gaddi Leke Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "B",
+    "duration": 287,
+    "q": "Main Nikla Gaddi Leke Udit Narayan Gadar",
+    "yt": "IJNR_UVLDhs"
    },
    {
     "title": "Udja Kale Kawan",
-    "artist": "Udit Narayan",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Gadar",
     "year": 2001,
-    "q": "Udja Kale Kawan Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 313,
+    "q": "Udja Kale Kawan Udit Narayan, Alka Yagnik Gadar",
+    "yt": "dOd7mmzCzpI"
+   },
+   {
+    "title": "Yeh Ladka Hai Allah",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 313,
+    "q": "Yeh Ladka Hai Allah Udit Narayan, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "BE8_rNJOQ-0"
+   },
+   {
+    "title": "Bole Chudiyan",
+    "artist": "Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar",
+    "side": "B",
+    "duration": 404,
+    "q": "Bole Chudiyan Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar Kabhi Khushi Kabhie Gham",
+    "yt": "IBvg3WeqP1U"
    },
    {
     "title": "Idhar Chala Main Udhar Chala",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Koi Mil Gaya",
     "year": 2003,
-    "q": "Idhar Chala Main Udhar Chala Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 341,
+    "q": "Idhar Chala Main Udhar Chala Udit Narayan, Alka Yagnik Koi Mil Gaya",
+    "yt": "iQPg7ht5aHU"
+   },
+   {
+    "title": "Laal Dupatta",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Mujhse Shaadi Karogi",
+    "year": 2004,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 299,
+    "q": "Laal Dupatta Udit Narayan, Alka Yagnik Mujhse Shaadi Karogi",
+    "yt": "1jjDs69WWUQ"
    },
    {
     "title": "Main Yahaan Hoon",
     "artist": "Udit Narayan",
+    "film": "Veer-Zaara",
     "year": 2004,
-    "q": "Main Yahaan Hoon Udit Narayan",
-    "yt": "yqtGt2IjyKg"
+    "singers": "Udit Narayan",
+    "side": "B",
+    "duration": 297,
+    "q": "Main Yahaan Hoon Udit Narayan Veer-Zaara",
+    "yt": "m6Y8xEfyXTs"
    }
   ]
  },
@@ -167,137 +262,232 @@ window.STATIONS = [
    "name": "Sonu Nigam",
    "tagline": "The voice you played on the rooftop while the whole colony slept.",
    "glyph": "☾",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLoN8qntcwH4itUYa8LT1H8YKGLhLYdtWd",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
     "title": "Sandese Aate Hain",
     "artist": "Sonu Nigam, Roop Kumar Rathod",
+    "film": "Border",
     "year": 1997,
-    "q": "Sandese Aate Hain Sonu Nigam, Roop Kumar Rathod",
-    "yt": null
+    "singers": "Sonu Nigam, Roop Kumar Rathod",
+    "side": "A",
+    "duration": 622,
+    "q": "Sandese Aate Hain Sonu Nigam, Roop Kumar Rathod Border",
+    "yt": "NZBjH70KKJY"
    },
    {
     "title": "Yeh Dil Deewana",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Hema Sardesai, Shankar Mahadevan",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Yeh Dil Deewana Sonu Nigam",
-    "yt": "_4Ft9UIKzwk"
-   },
-   {
-    "title": "Deewana Tera",
-    "artist": "Sonu Nigam",
-    "year": 1999,
-    "q": "Deewana Tera Sonu Nigam",
-    "yt": null
+    "singers": "Sonu Nigam, Hema Sardesai, Shankar Mahadevan",
+    "side": "A",
+    "duration": 449,
+    "q": "Yeh Dil Deewana Sonu Nigam, Hema Sardesai, Shankar Mahadevan Pardes",
+    "yt": "KUjswKk5vuM"
    },
    {
     "title": "Satrangi Re",
     "artist": "Sonu Nigam, Kavita Krishnamurthy",
+    "film": "Dil Se",
     "year": 1998,
-    "q": "Satrangi Re Sonu Nigam, Kavita Krishnamurthy",
-    "yt": null
+    "singers": "Sonu Nigam, Kavita Krishnamurthy",
+    "side": "A",
+    "duration": 448,
+    "q": "Satrangi Re Sonu Nigam, Kavita Krishnamurthy Dil Se",
+    "yt": "OClXVLsI4jM"
+   },
+   {
+    "title": "Ishq Bina",
+    "artist": "Sonu Nigam, Anuradha Sriram, Sujatha",
+    "film": "Taal",
+    "year": 1999,
+    "singers": "Sonu Nigam, Anuradha Sriram, Sujatha",
+    "side": "A",
+    "duration": 397,
+    "q": "Ishq Bina Sonu Nigam, Anuradha Sriram, Sujatha Taal",
+    "yt": "zSCevtX7ud0"
    },
    {
     "title": "Suraj Hua Maddham",
     "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
     "year": 2001,
-    "q": "Suraj Hua Maddham Sonu Nigam, Alka Yagnik",
-    "yt": "iqNS2Qe4pp0"
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "A",
+    "duration": 478,
+    "q": "Suraj Hua Maddham Sonu Nigam, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "L0zKs8i7Nc8"
+   },
+   {
+    "title": "You Are My Soniya",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "A",
+    "duration": 344,
+    "q": "You Are My Soniya Sonu Nigam, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "2qBWL5Fplu0"
    },
    {
     "title": "Tanhayee",
     "artist": "Sonu Nigam",
+    "film": "Dil Chahta Hai",
     "year": 2001,
-    "q": "Tanhayee Sonu Nigam",
-    "yt": "ikZp7S19-eo"
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 351,
+    "q": "Tanhayee Sonu Nigam Dil Chahta Hai",
+    "yt": "ZkwaiIGoyT4"
    },
    {
     "title": "Saathiya",
     "artist": "Sonu Nigam",
+    "film": "Saathiya",
     "year": 2002,
-    "q": "Saathiya Sonu Nigam",
-    "yt": "6vMEtXqLh1A"
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 328,
+    "q": "Saathiya Sonu Nigam Saathiya",
+    "yt": "eMA6GHTQ4WA"
    },
    {
     "title": "Kal Ho Naa Ho",
     "artist": "Sonu Nigam",
+    "film": "Kal Ho Naa Ho",
     "year": 2003,
-    "q": "Kal Ho Naa Ho Sonu Nigam",
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 288,
+    "q": "Kal Ho Naa Ho Sonu Nigam Kal Ho Naa Ho",
     "yt": "g0eO74UmRBs"
    },
    {
-    "title": "Har Ghadi Badal Rahi Hai",
-    "artist": "Sonu Nigam",
-    "year": 2003,
-    "q": "Har Ghadi Badal Rahi Hai Sonu Nigam",
-    "yt": null
-   },
-   {
-    "title": "Maahi Ve",
-    "artist": "Sonu Nigam, Sadhana Sargam",
-    "year": 2003,
-    "q": "Maahi Ve Sonu Nigam, Sadhana Sargam",
-    "yt": null
-   },
-   {
     "title": "Main Hoon Na",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Shreya Ghoshal",
+    "film": "Main Hoon Na",
     "year": 2004,
-    "q": "Main Hoon Na Sonu Nigam",
-    "yt": "Op_UWVBWj3c"
+    "singers": "Sonu Nigam, Shreya Ghoshal",
+    "side": "A",
+    "duration": 357,
+    "q": "Main Hoon Na Sonu Nigam, Shreya Ghoshal Main Hoon Na",
+    "yt": "0L0QinW_A70"
    },
    {
     "title": "Do Pal",
     "artist": "Sonu Nigam, Lata Mangeshkar",
+    "film": "Veer-Zaara",
     "year": 2004,
-    "q": "Do Pal Sonu Nigam, Lata Mangeshkar",
-    "yt": null
+    "singers": "Sonu Nigam, Lata Mangeshkar",
+    "side": "B",
+    "duration": 254,
+    "q": "Do Pal Sonu Nigam, Lata Mangeshkar Veer-Zaara",
+    "yt": "HPsxxBhv9kc"
    },
    {
-    "title": "Sau Dard",
-    "artist": "Sonu Nigam",
+    "title": "Chup Chup Ke",
+    "artist": "Sonu Nigam, Mahalaxmi Iyer",
+    "film": "Bunty Aur Babli",
+    "year": 2005,
+    "singers": "Sonu Nigam, Mahalaxmi Iyer",
+    "side": "B",
+    "duration": 385,
+    "q": "Chup Chup Ke Sonu Nigam, Mahalaxmi Iyer Bunty Aur Babli",
+    "yt": "0MIr2VrA62Y"
+   },
+   {
+    "title": "Mere Haath Mein",
+    "artist": "Sonu Nigam, Sunidhi Chauhan",
+    "film": "Fanaa",
     "year": 2006,
-    "q": "Sau Dard Sonu Nigam",
-    "yt": "6tFtRnkhSe4"
+    "singers": "Sonu Nigam, Sunidhi Chauhan",
+    "side": "B",
+    "duration": 283,
+    "q": "Mere Haath Mein Sonu Nigam, Sunidhi Chauhan Fanaa",
+    "yt": "qtz5mpvgAM0"
    },
    {
     "title": "Kabhi Alvida Naa Kehna",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Alvida Naa Kehna",
     "year": 2006,
-    "q": "Kabhi Alvida Naa Kehna Sonu Nigam",
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "B",
+    "duration": 478,
+    "q": "Kabhi Alvida Naa Kehna Sonu Nigam, Alka Yagnik Kabhi Alvida Naa Kehna",
     "yt": "nmTp_esz_Q8"
+   },
+   {
+    "title": "Sau Dard",
+    "artist": "Sonu Nigam, Suzanne D'Mello",
+    "film": "Jaan-E-Mann",
+    "year": 2006,
+    "singers": "Sonu Nigam, Suzanne D'Mello",
+    "side": "B",
+    "duration": 295,
+    "q": "Sau Dard Sonu Nigam, Suzanne D'Mello Jaan-E-Mann",
+    "yt": "xo8JU-Vc1C0"
    },
    {
     "title": "In Lamhon Ke Daaman Mein",
     "artist": "Sonu Nigam, Madhushree",
+    "film": "Jodhaa Akbar",
     "year": 2008,
-    "q": "In Lamhon Ke Daaman Mein Sonu Nigam, Madhushree",
-    "yt": null
+    "singers": "Sonu Nigam, Madhushree",
+    "side": "B",
+    "duration": 397,
+    "q": "In Lamhon Ke Daaman Mein Sonu Nigam, Madhushree Jodhaa Akbar",
+    "yt": "ve4IQMlTMuY"
    },
    {
-    "title": "Guzarish",
-    "artist": "Sonu Nigam, Javed Ali",
-    "year": 2008,
-    "q": "Guzarish Sonu Nigam, Javed Ali",
-    "yt": null
+    "title": "Zoobi Doobi",
+    "artist": "Sonu Nigam, Shreya Ghoshal",
+    "film": "3 Idiots",
+    "year": 2009,
+    "singers": "Sonu Nigam, Shreya Ghoshal",
+    "side": "B",
+    "duration": 256,
+    "q": "Zoobi Doobi Sonu Nigam, Shreya Ghoshal 3 Idiots",
+    "yt": "V056WNg3ECo"
+   },
+   {
+    "title": "Tere Bin",
+    "artist": "Sonu Nigam",
+    "film": "Dil Toh Baccha Hai Ji",
+    "year": 2011,
+    "singers": "Sonu Nigam",
+    "side": "B",
+    "duration": 222,
+    "q": "Tere Bin Sonu Nigam Dil Toh Baccha Hai Ji",
+    "yt": "N6ElyY_za48"
    },
    {
     "title": "Abhi Mujh Mein Kahin",
     "artist": "Sonu Nigam",
+    "film": "Agneepath",
     "year": 2012,
-    "q": "Abhi Mujh Mein Kahin Sonu Nigam",
-    "yt": "oWKgpB2zpgw"
+    "singers": "Sonu Nigam",
+    "side": "B",
+    "duration": 366,
+    "q": "Abhi Mujh Mein Kahin Sonu Nigam Agneepath",
+    "yt": "usSA3mPzOJY"
    },
    {
-    "title": "Suno Na Sangemarmar",
-    "artist": "Sonu Nigam",
-    "year": 2014,
-    "q": "Suno Na Sangemarmar Sonu Nigam",
-    "yt": null
+    "title": "Sapna Jahan",
+    "artist": "Sonu Nigam, Neeti Mohan",
+    "film": "Brothers",
+    "year": 2015,
+    "singers": "Sonu Nigam, Neeti Mohan",
+    "side": "B",
+    "duration": 347,
+    "q": "Sapna Jahan Sonu Nigam, Neeti Mohan Brothers",
+    "yt": "lHJp_3g2MAI"
    }
   ]
  },
@@ -318,151 +508,232 @@ window.STATIONS = [
    "name": "Arijit Singh",
    "tagline": "One unread chat, city rain, and a voice that reads it out loud.",
    "glyph": "☂",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLizEqzsgQvPp8kTHGV9o6bjkz6t0TJtjm",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
     "title": "Phir Mohabbat",
     "artist": "Arijit Singh, Mithoon",
+    "film": "Murder 2",
     "year": 2011,
-    "q": "Phir Mohabbat Arijit Singh, Mithoon",
-    "yt": null
+    "singers": "Arijit Singh, Mithoon",
+    "side": "A",
+    "duration": 349,
+    "q": "Phir Mohabbat Arijit Singh, Mithoon Murder 2",
+    "yt": "m1rcse8INWk"
    },
    {
     "title": "Duaa",
     "artist": "Arijit Singh, Nandini Srikar",
+    "film": "Shanghai",
     "year": 2012,
-    "q": "Duaa Arijit Singh, Nandini Srikar",
-    "yt": null
+    "singers": "Arijit Singh, Nandini Srikar",
+    "side": "A",
+    "duration": 261,
+    "q": "Duaa Arijit Singh, Nandini Srikar Shanghai",
+    "yt": "M_V8FLrll9w"
    },
    {
     "title": "Raabta",
     "artist": "Arijit Singh, Hamsika Iyer",
+    "film": "Agent Vinod",
     "year": 2012,
-    "q": "Raabta Arijit Singh, Hamsika Iyer",
-    "yt": "piUHBTXsoiY"
+    "singers": "Arijit Singh, Hamsika Iyer",
+    "side": "A",
+    "duration": 233,
+    "q": "Raabta Arijit Singh, Hamsika Iyer Agent Vinod",
+    "yt": "zlt38OOqwDc"
    },
    {
     "title": "Tum Hi Ho",
     "artist": "Arijit Singh",
+    "film": "Aashiqui 2",
     "year": 2013,
-    "q": "Tum Hi Ho Arijit Singh",
-    "yt": "fsiPzT50ZiM"
+    "singers": "Arijit Singh",
+    "side": "A",
+    "duration": 300,
+    "q": "Tum Hi Ho Arijit Singh Aashiqui 2",
+    "yt": "81qmmlsIE3k"
    },
    {
     "title": "Chahun Main Ya Naa",
     "artist": "Arijit Singh, Palak Muchhal",
+    "film": "Aashiqui 2",
     "year": 2013,
-    "q": "Chahun Main Ya Naa Arijit Singh, Palak Muchhal",
-    "yt": null
+    "singers": "Arijit Singh, Palak Muchhal",
+    "side": "A",
+    "duration": 241,
+    "q": "Chahun Main Ya Naa Arijit Singh, Palak Muchhal Aashiqui 2",
+    "yt": "VdyBtGaspss"
    },
    {
     "title": "Ilahi",
     "artist": "Arijit Singh",
+    "film": "Yeh Jawaani Hai Deewani",
     "year": 2013,
-    "q": "Ilahi Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh",
+    "side": "A",
+    "duration": 204,
+    "q": "Ilahi Arijit Singh Yeh Jawaani Hai Deewani",
+    "yt": "fdubeMFwuGs"
+   },
+   {
+    "title": "Suno Na Sangemarmar",
+    "artist": "Arijit Singh, Jackky Bhagnani, Neha Sharma",
+    "film": "Youngistaan",
+    "year": 2014,
+    "singers": "Arijit Singh, Jackky Bhagnani, Neha Sharma",
+    "side": "A",
+    "duration": 215,
+    "q": "Suno Na Sangemarmar Arijit Singh, Jackky Bhagnani, Neha Sharma Youngistaan",
+    "yt": "83pr5QLz6Bc"
    },
    {
     "title": "Muskurane",
-    "artist": "Arijit Singh",
+    "artist": "Arijit Singh, Jeet Gannguli",
+    "film": "City Lights",
     "year": 2014,
-    "q": "Muskurane Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh, Jeet Gannguli",
+    "side": "A",
+    "duration": 341,
+    "q": "Muskurane Arijit Singh, Jeet Gannguli City Lights",
+    "yt": "2ltGXfmI6mk"
    },
    {
     "title": "Samjhawan",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "Humpty Sharma Ki Dulhania",
     "year": 2014,
-    "q": "Samjhawan Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "A",
+    "duration": 266,
+    "q": "Samjhawan Arijit Singh, Shreya Ghoshal Humpty Sharma Ki Dulhania",
+    "yt": "H2f7MZaw3Yo"
    },
    {
     "title": "Manwa Laage",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "Happy New Year",
     "year": 2014,
-    "q": "Manwa Laage Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "A",
+    "duration": 269,
+    "q": "Manwa Laage Arijit Singh, Shreya Ghoshal Happy New Year",
+    "yt": "d8IT-16kA8M"
    },
    {
     "title": "Sooraj Dooba Hain",
     "artist": "Arijit Singh, Aditi Singh Sharma",
+    "film": "Roy",
     "year": 2015,
-    "q": "Sooraj Dooba Hain Arijit Singh, Aditi Singh Sharma",
-    "yt": null
+    "singers": "Arijit Singh, Aditi Singh Sharma",
+    "side": "B",
+    "duration": 248,
+    "q": "Sooraj Dooba Hain Arijit Singh, Aditi Singh Sharma Roy",
+    "yt": "nJZcbidTutE"
    },
    {
     "title": "Gerua",
     "artist": "Arijit Singh, Antara Mitra",
+    "film": "Dilwale",
     "year": 2015,
-    "q": "Gerua Arijit Singh, Antara Mitra",
-    "yt": null
-   },
-   {
-    "title": "Janam Janam",
-    "artist": "Arijit Singh, Antara Mitra",
-    "year": 2015,
-    "q": "Janam Janam Arijit Singh, Antara Mitra",
-    "yt": null
+    "singers": "Arijit Singh, Antara Mitra",
+    "side": "B",
+    "duration": 289,
+    "q": "Gerua Arijit Singh, Antara Mitra Dilwale",
+    "yt": "NMegJueUzUk"
    },
    {
     "title": "Ae Dil Hai Mushkil",
     "artist": "Arijit Singh",
+    "film": "Ae Dil Hai Mushkil",
     "year": 2016,
-    "q": "Ae Dil Hai Mushkil Arijit Singh",
-    "yt": "wx89ZdkwtS8"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 301,
+    "q": "Ae Dil Hai Mushkil Arijit Singh Ae Dil Hai Mushkil",
+    "yt": "6FURuLYrR_Q"
    },
    {
     "title": "Channa Mereya",
     "artist": "Arijit Singh",
+    "film": "Ae Dil Hai Mushkil",
     "year": 2016,
-    "q": "Channa Mereya Arijit Singh",
-    "yt": "FO9rBogdRRQ"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 292,
+    "q": "Channa Mereya Arijit Singh Ae Dil Hai Mushkil",
+    "yt": "jglVv0JfZUc"
    },
    {
     "title": "Enna Sona",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "OK Jaanu",
     "year": 2017,
-    "q": "Enna Sona Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "B",
+    "duration": 221,
+    "q": "Enna Sona Arijit Singh, Shreya Ghoshal OK Jaanu",
+    "yt": "mrdRHsIkK_c"
    },
    {
     "title": "Zaalima",
     "artist": "Arijit Singh, Harshdeep Kaur",
+    "film": "Raees",
     "year": 2017,
-    "q": "Zaalima Arijit Singh, Harshdeep Kaur",
-    "yt": "eXkHvT--DBU"
+    "singers": "Arijit Singh, Harshdeep Kaur",
+    "side": "B",
+    "duration": 307,
+    "q": "Zaalima Arijit Singh, Harshdeep Kaur Raees",
+    "yt": "hhdSyBHuI88"
    },
    {
     "title": "Hawayein",
     "artist": "Arijit Singh",
+    "film": "Jab Harry Met Sejal",
     "year": 2017,
-    "q": "Hawayein Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 292,
+    "q": "Hawayein Arijit Singh Jab Harry Met Sejal",
+    "yt": "cYOB941gyXI"
    },
    {
     "title": "Tera Yaar Hoon Main",
-    "artist": "Arijit Singh",
+    "artist": "Arijit Singh, Rochak Kohli",
+    "film": "Sonu Ke Titu Ki Sweety",
     "year": 2018,
-    "q": "Tera Yaar Hoon Main Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh, Rochak Kohli",
+    "side": "B",
+    "duration": 268,
+    "q": "Tera Yaar Hoon Main Arijit Singh, Rochak Kohli Sonu Ke Titu Ki Sweety",
+    "yt": "EatzcaVJRMs"
    },
    {
     "title": "Khairiyat",
     "artist": "Arijit Singh",
+    "film": "Chhichhore",
     "year": 2019,
-    "q": "Khairiyat Arijit Singh",
-    "yt": "qTAegUy7mo4"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 207,
+    "q": "Khairiyat Arijit Singh Chhichhore",
+    "yt": "DMRRC0rwO_I"
    },
    {
     "title": "Kesariya",
     "artist": "Arijit Singh",
+    "film": "Brahmastra",
     "year": 2022,
-    "q": "Kesariya Arijit Singh",
-    "yt": "6mr4cYJ7yew"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 173,
+    "q": "Kesariya Arijit Singh Brahmastra",
+    "yt": "BddP6PYo2gs"
    }
   ]
  },
@@ -483,151 +754,232 @@ window.STATIONS = [
    "name": "Kumar Sanu",
    "tagline": "Side A of a tape bought in 1990, still holding its pitch.",
    "glyph": "♪",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLinVjP-aRmluiFicvkJtzUsm18L556cpK",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
     "title": "Ab Tere Bin Ji Lenge Hum",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Ab Tere Bin Ji Lenge Hum Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 346,
+    "q": "Ab Tere Bin Ji Lenge Hum Kumar Sanu Aashiqui",
+    "yt": "rXHY4Cv9cA8"
    },
    {
     "title": "Dheere Dheere Se Meri Zindagi",
     "artist": "Kumar Sanu, Anuradha Paudwal",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Dheere Dheere Se Meri Zindagi Kumar Sanu, Anuradha Paudwal",
-    "yt": null
+    "singers": "Kumar Sanu, Anuradha Paudwal",
+    "side": "A",
+    "duration": 296,
+    "q": "Dheere Dheere Se Meri Zindagi Kumar Sanu, Anuradha Paudwal Aashiqui",
+    "yt": "KeyfUuXPOcY"
    },
    {
     "title": "Bas Ek Sanam Chahiye",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Bas Ek Sanam Chahiye Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 332,
+    "q": "Bas Ek Sanam Chahiye Kumar Sanu Aashiqui",
+    "yt": "yXbSZFNBvvE"
    },
    {
     "title": "Saanson Ki Zaroorat Hai Jaise",
     "artist": "Kumar Sanu",
+    "film": "Aashiqui",
     "year": 1990,
-    "q": "Saanson Ki Zaroorat Hai Jaise Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 357,
+    "q": "Saanson Ki Zaroorat Hai Jaise Kumar Sanu Aashiqui",
+    "yt": "YCuhzjK11iA"
    },
    {
     "title": "Mera Dil Bhi Kitna Pagal Hai",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Saajan",
     "year": 1991,
-    "q": "Mera Dil Bhi Kitna Pagal Hai Kumar Sanu, Alka Yagnik",
-    "yt": "DIvHIjOYq3U"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "A",
+    "duration": 333,
+    "q": "Mera Dil Bhi Kitna Pagal Hai Kumar Sanu, Alka Yagnik Saajan",
+    "yt": "FsNc7I33w60"
    },
    {
     "title": "Dil Hai Ke Manta Nahin",
     "artist": "Kumar Sanu, Anuradha Paudwal",
+    "film": "Dil Hai Ke Manta Nahin",
     "year": 1991,
-    "q": "Dil Hai Ke Manta Nahin Kumar Sanu, Anuradha Paudwal",
-    "yt": "U0qBRoeQa-g"
+    "singers": "Kumar Sanu, Anuradha Paudwal",
+    "side": "A",
+    "duration": 357,
+    "q": "Dil Hai Ke Manta Nahin Kumar Sanu, Anuradha Paudwal Dil Hai Ke Manta Nahin",
+    "yt": "C9efe0rjDlE"
    },
    {
     "title": "Sochenge Tumhe Pyar",
     "artist": "Kumar Sanu",
+    "film": "Deewana",
     "year": 1992,
-    "q": "Sochenge Tumhe Pyar Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 390,
+    "q": "Sochenge Tumhe Pyar Kumar Sanu Deewana",
+    "yt": "lFdSi01tpYM"
    },
    {
     "title": "Aisi Deewangi",
     "artist": "Kumar Sanu, Vinod Rathod",
+    "film": "Deewana",
     "year": 1992,
-    "q": "Aisi Deewangi Kumar Sanu, Vinod Rathod",
-    "yt": null
-   },
-   {
-    "title": "Wada Raha Sanam",
-    "artist": "Kumar Sanu",
-    "year": 1992,
-    "q": "Wada Raha Sanam Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu, Vinod Rathod",
+    "side": "A",
+    "duration": 446,
+    "q": "Aisi Deewangi Kumar Sanu, Vinod Rathod Deewana",
+    "yt": "_YjSmLlmqLM"
    },
    {
     "title": "Baazigar O Baazigar",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Baazigar",
     "year": 1993,
-    "q": "Baazigar O Baazigar Kumar Sanu, Alka Yagnik",
-    "yt": "dPElPtPAz7Y"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "A",
+    "duration": 459,
+    "q": "Baazigar O Baazigar Kumar Sanu, Alka Yagnik Baazigar",
+    "yt": "PUO7_Gi6ipg"
    },
    {
     "title": "Yeh Kaali Kaali Aankhein",
     "artist": "Kumar Sanu",
+    "film": "Baazigar",
     "year": 1993,
-    "q": "Yeh Kaali Kaali Aankhein Kumar Sanu",
-    "yt": null
-   },
-   {
-    "title": "Kitabein Bahut Si",
-    "artist": "Kumar Sanu, Asha Bhosle",
-    "year": 1993,
-    "q": "Kitabein Bahut Si Kumar Sanu, Asha Bhosle",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "A",
+    "duration": 449,
+    "q": "Yeh Kaali Kaali Aankhein Kumar Sanu Baazigar",
+    "yt": "KC-DuX51NY0"
    },
    {
     "title": "Chura Ke Dil Mera",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Main Khiladi Tu Anari",
     "year": 1994,
-    "q": "Chura Ke Dil Mera Kumar Sanu, Alka Yagnik",
-    "yt": "Yqj1_V90KJo"
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 441,
+    "q": "Chura Ke Dil Mera Kumar Sanu, Alka Yagnik Main Khiladi Tu Anari",
+    "yt": "WfUujUWEXjc"
    },
    {
     "title": "Ek Ladki Ko Dekha",
     "artist": "Kumar Sanu",
+    "film": "1942: A Love Story",
     "year": 1994,
-    "q": "Ek Ladki Ko Dekha Kumar Sanu",
-    "yt": "fTauOK8J-U8"
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 283,
+    "q": "Ek Ladki Ko Dekha Kumar Sanu 1942: A Love Story",
+    "yt": "htMvfOfixuM"
    },
    {
     "title": "Kuch Na Kaho",
     "artist": "Kumar Sanu",
+    "film": "1942: A Love Story",
     "year": 1994,
-    "q": "Kuch Na Kaho Kumar Sanu",
-    "yt": null
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 373,
+    "q": "Kuch Na Kaho Kumar Sanu 1942: A Love Story",
+    "yt": "Kidtrrn4aUM"
    },
    {
-    "title": "Bahon Ke Darmiyan",
-    "artist": "Kumar Sanu, Kavita Krishnamurthy",
-    "year": 1996,
-    "q": "Bahon Ke Darmiyan Kumar Sanu, Kavita Krishnamurthy",
-    "yt": null
+    "title": "Tujhe Dekha To",
+    "artist": "Kumar Sanu, Lata Mangeshkar",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "singers": "Kumar Sanu, Lata Mangeshkar",
+    "side": "B",
+    "duration": 314,
+    "q": "Tujhe Dekha To Kumar Sanu, Lata Mangeshkar Dilwale Dulhania Le Jayenge",
+    "yt": "cNV5hLSa9H8"
+   },
+   {
+    "title": "Humko Sirf Tumse Pyar Hai",
+    "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Barsaat",
+    "year": 1995,
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 408,
+    "q": "Humko Sirf Tumse Pyar Hai Kumar Sanu, Alka Yagnik Barsaat",
+    "yt": "XORxoZS8FtA"
    },
    {
     "title": "Do Dil Mil Rahe Hain",
     "artist": "Kumar Sanu",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Do Dil Mil Rahe Hain Kumar Sanu",
-    "yt": "eKIpHujNdX0"
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 292,
+    "q": "Do Dil Mil Rahe Hain Kumar Sanu Pardes",
+    "yt": "5SvIuD6wJRI"
    },
    {
     "title": "Meri Mehbooba",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Meri Mehbooba Kumar Sanu, Alka Yagnik",
-    "yt": null
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 339,
+    "q": "Meri Mehbooba Kumar Sanu, Alka Yagnik Pardes",
+    "yt": "k2CuG5E4OAo"
    },
    {
     "title": "Ek Din Aap Yun Humko Mil Jayenge",
     "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Yes Boss",
     "year": 1997,
-    "q": "Ek Din Aap Yun Humko Mil Jayenge Kumar Sanu, Alka Yagnik",
-    "yt": null
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 214,
+    "q": "Ek Din Aap Yun Humko Mil Jayenge Kumar Sanu, Alka Yagnik Yes Boss",
+    "yt": "90Q5bMN6u2w"
    },
    {
-    "title": "Tumhe Jo Maine Dekha",
+    "title": "Chaand Sitare",
     "artist": "Kumar Sanu",
-    "year": 2004,
-    "q": "Tumhe Jo Maine Dekha Kumar Sanu",
-    "yt": null
+    "film": "Kaho Naa Pyaar Hai",
+    "year": 2000,
+    "singers": "Kumar Sanu",
+    "side": "B",
+    "duration": 322,
+    "q": "Chaand Sitare Kumar Sanu Kaho Naa Pyaar Hai",
+    "yt": "a6SCEu_fEKM"
+   },
+   {
+    "title": "Tum Dil Ki Dhadkan Mein",
+    "artist": "Kumar Sanu, Alka Yagnik",
+    "film": "Dhadkan",
+    "year": 2000,
+    "singers": "Kumar Sanu, Alka Yagnik",
+    "side": "B",
+    "duration": 349,
+    "q": "Tum Dil Ki Dhadkan Mein Kumar Sanu, Alka Yagnik Dhadkan",
+    "yt": "5P69J6v__g4"
    }
   ]
  },
@@ -648,137 +1000,210 @@ window.STATIONS = [
    "name": "Himesh Reshammiya",
    "tagline": "One cap, one nasal high note, a thousand ringtone hits.",
    "glyph": "♫",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLEOiStG7CxDKEx0W4AMsDlEDk2qrlns0I",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
     "title": "Aashiq Banaya Aapne",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": null,
     "year": 2005,
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "A",
+    "duration": 228,
     "q": "Aashiq Banaya Aapne Himesh Reshammiya, Shreya Ghoshal",
     "yt": "al1Rlto5o6E"
    },
    {
     "title": "Jhalak Dikhla Ja",
     "artist": "Himesh Reshammiya",
+    "film": "Aksar",
     "year": 2006,
-    "q": "Jhalak Dikhla Ja Himesh Reshammiya",
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 274,
+    "q": "Jhalak Dikhla Ja Himesh Reshammiya Aksar",
     "yt": "vnlk8V-q0oU"
-   },
-   {
-    "title": "Tera Surroor",
-    "artist": "Himesh Reshammiya",
-    "year": 2006,
-    "q": "Tera Surroor Himesh Reshammiya",
-    "yt": "Oqe_2fs5RIQ"
    },
    {
     "title": "Afsana",
     "artist": "Himesh Reshammiya",
+    "film": "Dil Diya Hai",
     "year": 2006,
-    "q": "Afsana Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 296,
+    "q": "Afsana Himesh Reshammiya Dil Diya Hai",
+    "yt": "psaBpso9BG4"
    },
    {
     "title": "Naam Hai Tera",
     "artist": "Himesh Reshammiya",
+    "film": "Aap Kaa Surroor",
     "year": 2006,
-    "q": "Naam Hai Tera Himesh Reshammiya",
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 273,
+    "q": "Naam Hai Tera Himesh Reshammiya Aap Kaa Surroor",
     "yt": "DULrvDVqyXI"
-   },
-   {
-    "title": "Tum Saanson Mein",
-    "artist": "Himesh Reshammiya, Tulsi Kumar",
-    "year": 2007,
-    "q": "Tum Saanson Mein Himesh Reshammiya, Tulsi Kumar",
-    "yt": "x9RSKCfUnhg"
    },
    {
     "title": "Soniye",
     "artist": "Himesh Reshammiya",
+    "film": "Aksar",
     "year": 2006,
-    "q": "Soniye Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 327,
+    "q": "Soniye Himesh Reshammiya Aksar",
+    "yt": "mK-XfCnttkE"
+   },
+   {
+    "title": "Tera Surroor",
+    "artist": "Himesh Reshammiya",
+    "film": "Aap Kaa Surroor",
+    "year": 2006,
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 235,
+    "q": "Tera Surroor Himesh Reshammiya Aap Kaa Surroor",
+    "yt": "Oqe_2fs5RIQ"
+   },
+   {
+    "title": "Tum Saanson Mein",
+    "artist": "Himesh Reshammiya, Tulsi Kumar",
+    "film": null,
+    "year": 2007,
+    "singers": "Himesh Reshammiya, Tulsi Kumar",
+    "side": "A",
+    "duration": 364,
+    "q": "Tum Saanson Mein Himesh Reshammiya, Tulsi Kumar",
+    "yt": "x9RSKCfUnhg"
    },
    {
     "title": "Main Jahan Rahoon",
     "artist": "Himesh Reshammiya",
+    "film": "Namastey London",
     "year": 2007,
-    "q": "Main Jahan Rahoon Himesh Reshammiya",
-    "yt": null
-   },
-   {
-    "title": "Teri Meri",
-    "artist": "Himesh Reshammiya, Shreya Ghoshal",
-    "year": 2011,
-    "q": "Teri Meri Himesh Reshammiya, Shreya Ghoshal",
-    "yt": "VCTk-IUNnpc"
-   },
-   {
-    "title": "Hookah Bar",
-    "artist": "Himesh Reshammiya, Vineet Singh, Aman Trikha",
-    "year": 2012,
-    "q": "Hookah Bar Himesh Reshammiya, Vineet Singh, Aman Trikha",
-    "yt": null
-   },
-   {
-    "title": "Long Drive",
-    "artist": "Himesh Reshammiya",
-    "year": 2012,
-    "q": "Long Drive Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 382,
+    "q": "Main Jahan Rahoon Himesh Reshammiya Namastey London",
+    "yt": "ZQlH0D_GPiE"
    },
    {
     "title": "Balma",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Khiladi 786",
     "year": 2012,
-    "q": "Balma Himesh Reshammiya, Shreya Ghoshal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "A",
+    "duration": 228,
+    "q": "Balma Himesh Reshammiya, Shreya Ghoshal Khiladi 786",
+    "yt": "_YezK32FUFo"
+   },
+   {
+    "title": "Long Drive",
+    "artist": "Himesh Reshammiya",
+    "film": "Khiladi 786",
+    "year": 2012,
+    "singers": "Himesh Reshammiya",
+    "side": "B",
+    "duration": 181,
+    "q": "Long Drive Himesh Reshammiya Khiladi 786",
+    "yt": "TCOlBJOo5Zw"
    },
    {
     "title": "Chalao Na Naino Se",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Bol Bachchan",
     "year": 2012,
-    "q": "Chalao Na Naino Se Himesh Reshammiya, Shreya Ghoshal",
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "B",
+    "duration": 181,
+    "q": "Chalao Na Naino Se Himesh Reshammiya, Shreya Ghoshal Bol Bachchan",
     "yt": "z-2ObrQ2Ct0"
-   },
-   {
-    "title": "Jumme Ki Raat",
-    "artist": "Himesh Reshammiya, Palak Muchhal",
-    "year": 2014,
-    "q": "Jumme Ki Raat Himesh Reshammiya, Palak Muchhal",
-    "yt": null
    },
    {
     "title": "Tu Hi Tu",
     "artist": "Himesh Reshammiya",
+    "film": "Kick",
     "year": 2014,
-    "q": "Tu Hi Tu Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "B",
+    "duration": 329,
+    "q": "Tu Hi Tu Himesh Reshammiya Kick",
+    "yt": "KGCX6vG-MJE"
+   },
+   {
+    "title": "Jumme Ki Raat",
+    "artist": "Himesh Reshammiya, Palak Muchhal",
+    "film": "Kick",
+    "year": 2014,
+    "singers": "Himesh Reshammiya, Palak Muchhal",
+    "side": "B",
+    "duration": 121,
+    "q": "Jumme Ki Raat Himesh Reshammiya, Palak Muchhal Kick",
+    "yt": "_Cx77rgKxGQ"
    },
    {
     "title": "Ice Cream Khaungi",
     "artist": "Himesh Reshammiya, Palak Muchhal",
+    "film": "The Xpose",
     "year": 2014,
-    "q": "Ice Cream Khaungi Himesh Reshammiya, Palak Muchhal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Palak Muchhal",
+    "side": "B",
+    "duration": 204,
+    "q": "Ice Cream Khaungi Himesh Reshammiya, Palak Muchhal The Xpose",
+    "yt": "bsBQFYQCH-o"
    },
    {
     "title": "Hangover",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Kick",
     "year": 2014,
-    "q": "Hangover Himesh Reshammiya, Shreya Ghoshal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "B",
+    "duration": 306,
+    "q": "Hangover Himesh Reshammiya, Shreya Ghoshal Kick",
+    "yt": "1gqBb4Y7LJA"
    },
    {
     "title": "Dard Dilo Ke",
-    "artist": "Himesh Reshammiya",
+    "artist": "Himesh Reshammiya, Yo Yo Honey Singh",
+    "film": "The Xpose",
     "year": 2014,
-    "q": "Dard Dilo Ke Himesh Reshammiya",
+    "singers": "Himesh Reshammiya, Yo Yo Honey Singh",
+    "side": "B",
+    "duration": 149,
+    "q": "Dard Dilo Ke Himesh Reshammiya, Yo Yo Honey Singh The Xpose",
     "yt": "CExS4CBufng"
+   },
+   {
+    "title": "O Sajnaa",
+    "artist": "Himesh Reshammiya, Sawai Bhatt",
+    "film": null,
+    "year": 2005,
+    "singers": "Himesh Reshammiya, Sawai Bhatt",
+    "side": "B",
+    "duration": 258,
+    "q": "O Sajnaa Himesh Reshammiya, Sawai Bhatt",
+    "yt": "kJ-rvX2DcMU"
+   },
+   {
+    "title": "Tu Hai Meri Zindagi",
+    "artist": "Himesh Reshammiya, Rajashri Bag",
+    "film": null,
+    "year": 2005,
+    "singers": "Himesh Reshammiya, Rajashri Bag",
+    "side": "B",
+    "duration": 273,
+    "q": "Tu Hai Meri Zindagi Himesh Reshammiya, Rajashri Bag",
+    "yt": "Ei6SonN0NkE"
    }
   ]
  },
@@ -799,123 +1224,56 @@ window.STATIONS = [
    "name": "Bhajan",
    "tagline": "Evening aarti, the Chalisa, and whatever plays after.",
    "glyph": "✿",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLNfE7hS9WuZUOBZgQIL-X8R-Jy1kXIjWY",
+   "ytPlaylist": null,
    "maxSeconds": 3600
   },
   "tracks": [
    {
-    "title": "Hanuman Chalisa",
-    "artist": "Hariharan",
-    "year": null,
-    "q": "Hanuman Chalisa Hariharan",
-    "yt": "w5Hw58_LcI8"
-   },
-   {
-    "title": "Shiv Tandav Stotram",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Shiv Tandav Stotram Traditional",
-    "yt": null
-   },
-   {
     "title": "Om Jai Jagdish Hare",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Om Jai Jagdish Hare Traditional",
+    "artist": "Anuradha Paudwal",
+    "film": "Vishnu Aarti",
+    "year": 1998,
+    "singers": "Anuradha Paudwal",
+    "side": "A",
+    "duration": 332,
+    "q": "Om Jai Jagdish Hare Anuradha Paudwal Vishnu Aarti",
     "yt": "3ucCEjXS9n8"
    },
    {
-    "title": "Sukhkarta Dukhharta",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Sukhkarta Dukhharta Traditional",
-    "yt": null
-   },
-   {
     "title": "Jai Ambe Gauri",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Jai Ambe Gauri Traditional",
+    "artist": "Aartiyan",
+    "film": "Aartiyan",
+    "year": 1996,
+    "singers": "Aartiyan",
+    "side": "A",
+    "duration": 300,
+    "q": "Jai Ambe Gauri Aartiyan Aartiyan",
     "yt": "jsYWCRJq3CY"
    },
    {
-    "title": "Om Jai Shiv Omkara",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Om Jai Shiv Omkara Traditional",
-    "yt": null
+    "title": "Shiv Tandav Stotram",
+    "artist": "Shankar Mahadevan",
+    "film": null,
+    "year": 1988,
+    "singers": "Shankar Mahadevan",
+    "side": "A",
+    "duration": 554,
+    "q": "Shiv Tandav Stotram Shankar Mahadevan",
+    "yt": "S980-z1qx3g"
    },
    {
     "title": "Aarti Kunj Bihari Ki",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Aarti Kunj Bihari Ki Traditional",
+    "artist": "Babita Sharma",
+    "film": "Krishna Aarti",
+    "year": 1992,
+    "singers": "Babita Sharma",
+    "side": "B",
+    "duration": 247,
+    "q": "Aarti Kunj Bihari Ki Babita Sharma Krishna Aarti",
     "yt": "Eek4v1dsqQk"
-   },
-   {
-    "title": "Achyutam Keshavam",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Achyutam Keshavam Traditional",
-    "yt": null
-   },
-   {
-    "title": "Shri Ram Chandra Kripalu",
-    "artist": "Traditional (Tulsidas)",
-    "year": null,
-    "q": "Shri Ram Chandra Kripalu Traditional (Tulsidas)",
-    "yt": "3imBcsF8Vi8"
-   },
-   {
-    "title": "Raghupati Raghav Raja Ram",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Raghupati Raghav Raja Ram Traditional",
-    "yt": null
-   },
-   {
-    "title": "Gayatri Mantra",
-    "artist": "Anuradha Paudwal",
-    "year": null,
-    "q": "Gayatri Mantra Anuradha Paudwal",
-    "yt": "nAapw6s2s-k"
-   },
-   {
-    "title": "Mahamrityunjaya Mantra",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Mahamrityunjaya Mantra Traditional",
-    "yt": null
-   },
-   {
-    "title": "Man Tarpat Hari Darshan Ko Aaj",
-    "artist": "Mohammed Rafi",
-    "year": 1952,
-    "q": "Man Tarpat Hari Darshan Ko Aaj Mohammed Rafi",
-    "yt": null
-   },
-   {
-    "title": "Itni Shakti Hamein Dena Data",
-    "artist": "Sushma Shreshtha, Pushpa Pagdhare",
-    "year": 1983,
-    "q": "Itni Shakti Hamein Dena Data Sushma Shreshtha, Pushpa Pagdhare",
-    "yt": null
-   },
-   {
-    "title": "Ae Malik Tere Bande Hum",
-    "artist": "Vani Jairam",
-    "year": 1957,
-    "q": "Ae Malik Tere Bande Hum Vani Jairam",
-    "yt": null
-   },
-   {
-    "title": "Tu Pyar Ka Sagar Hai",
-    "artist": "Manna Dey",
-    "year": 1959,
-    "q": "Tu Pyar Ka Sagar Hai Manna Dey",
-    "yt": null
    }
   ]
  },
@@ -936,67 +1294,34 @@ window.STATIONS = [
    "name": "Chhath",
    "tagline": "Waist-deep in the river, offering the last light to the sun.",
    "glyph": "☀",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLyXHXSHxLqKy7hxvVopat1bvXLiyZS4Ga",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
-    "title": "Kelwa Ke Paat Par",
-    "artist": "Sharda Sinha",
-    "year": null,
-    "q": "Kelwa Ke Paat Par Sharda Sinha",
-    "yt": "zdT3FCqpG0s"
-   },
-   {
     "title": "Pahile Pahil",
     "artist": "Sharda Sinha",
-    "year": null,
+    "film": null,
+    "year": 2020,
+    "singers": "Sharda Sinha",
+    "side": "A",
+    "duration": 273,
     "q": "Pahile Pahil Sharda Sinha",
-    "yt": null
-   },
-   {
-    "title": "Bahangi Laga Ke",
-    "artist": "Sharda Sinha",
-    "year": null,
-    "q": "Bahangi Laga Ke Sharda Sinha",
-    "yt": null
+    "yt": "nZwcCabd-1E"
    },
    {
     "title": "Supawo Naa Mile Maahi",
     "artist": "Sharda Sinha",
-    "year": null,
+    "film": null,
+    "year": 2020,
+    "singers": "Sharda Sinha",
+    "side": "A",
+    "duration": 326,
     "q": "Supawo Naa Mile Maahi Sharda Sinha",
-    "yt": null
-   },
-   {
-    "title": "Uga Hai Suraj Dev",
-    "artist": "Anuradha Paudwal",
-    "year": null,
-    "q": "Uga Hai Suraj Dev Anuradha Paudwal",
-    "yt": "6e6Hp6R5SVU"
-   },
-   {
-    "title": "Hey Chhathi Maiya",
-    "artist": "Narendra Chanchal",
-    "year": null,
-    "q": "Hey Chhathi Maiya Narendra Chanchal",
-    "yt": null
-   },
-   {
-    "title": "Saat Samundar Paar",
-    "artist": "Pawan Singh",
-    "year": null,
-    "q": "Saat Samundar Paar Pawan Singh",
-    "yt": null
-   },
-   {
-    "title": "Jai Chhathi Maiya",
-    "artist": "Kalpana Patowary",
-    "year": null,
-    "q": "Jai Chhathi Maiya Kalpana Patowary",
-    "yt": null
+    "yt": "7LbKUhXJpIs"
    }
   ]
  },
@@ -1017,137 +1342,45 @@ window.STATIONS = [
    "name": "Punjabi",
    "tagline": "Sarson fields, a dhol that won't quit, swag inherited not bought.",
    "glyph": "✺",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLtzd6aavJNLgGx3tivZKYKHZQpfdi3Lw4",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
-    "title": "Tunak Tunak Tun",
-    "artist": "Daler Mehndi",
-    "year": 1998,
-    "q": "Tunak Tunak Tun Daler Mehndi",
-    "yt": null
-   },
-   {
-    "title": "Bolo Ta Ra Ra",
-    "artist": "Daler Mehndi",
-    "year": 1995,
-    "q": "Bolo Ta Ra Ra Daler Mehndi",
-    "yt": null
-   },
-   {
-    "title": "Mundian To Bach Ke",
-    "artist": "Panjabi MC",
-    "year": 1998,
-    "q": "Mundian To Bach Ke Panjabi MC",
-    "yt": null
-   },
-   {
-    "title": "Gur Nalo Ishq Mitha",
-    "artist": "Malkit Singh",
-    "year": 1998,
-    "q": "Gur Nalo Ishq Mitha Malkit Singh",
-    "yt": null
-   },
-   {
-    "title": "Jugni",
-    "artist": "Arif Lohar, Meesha Shafi",
-    "year": 2010,
-    "q": "Jugni Arif Lohar, Meesha Shafi",
-    "yt": null
-   },
-   {
-    "title": "Ki Banu Duniya Da",
-    "artist": "Gurdas Maan",
-    "year": 1987,
-    "q": "Ki Banu Duniya Da Gurdas Maan",
-    "yt": null
-   },
-   {
-    "title": "3 Peg",
-    "artist": "Sharry Mann",
-    "year": 2016,
-    "q": "3 Peg Sharry Mann",
-    "yt": null
-   },
-   {
-    "title": "Suit Suit",
-    "artist": "Guru Randhawa",
-    "year": 2017,
-    "q": "Suit Suit Guru Randhawa",
-    "yt": null
-   },
-   {
     "title": "High Rated Gabru",
     "artist": "Guru Randhawa",
+    "film": null,
     "year": 2017,
+    "singers": "Guru Randhawa",
+    "side": "A",
+    "duration": 217,
     "q": "High Rated Gabru Guru Randhawa",
     "yt": "hjWf8A0YNSE"
    },
    {
-    "title": "Lahore",
-    "artist": "Guru Randhawa",
-    "year": 2018,
-    "q": "Lahore Guru Randhawa",
-    "yt": null
-   },
-   {
-    "title": "Laembadgini",
-    "artist": "Diljit Dosanjh",
-    "year": 2016,
-    "q": "Laembadgini Diljit Dosanjh",
-    "yt": "15Sjjl_24x0"
-   },
-   {
-    "title": "5 Taara",
-    "artist": "Diljit Dosanjh",
-    "year": 2017,
-    "q": "5 Taara Diljit Dosanjh",
-    "yt": null
-   },
-   {
-    "title": "Proper Patola",
-    "artist": "Diljit Dosanjh",
-    "year": 2013,
-    "q": "Proper Patola Diljit Dosanjh",
-    "yt": null
-   },
-   {
-    "title": "Wakhra Swag",
-    "artist": "Navraj Hans",
-    "year": 2015,
-    "q": "Wakhra Swag Navraj Hans",
-    "yt": null
-   },
-   {
     "title": "Brown Munde",
     "artist": "AP Dhillon",
+    "film": null,
     "year": 2020,
+    "singers": "AP Dhillon",
+    "side": "B",
+    "duration": 268,
     "q": "Brown Munde AP Dhillon",
     "yt": "VNs_cCtdbPc"
    },
    {
-    "title": "Excuses",
-    "artist": "AP Dhillon",
-    "year": 2020,
-    "q": "Excuses AP Dhillon",
-    "yt": null
-   },
-   {
-    "title": "Pasoori",
-    "artist": "Ali Sethi, Shae Gill",
-    "year": 2022,
-    "q": "Pasoori Ali Sethi, Shae Gill",
-    "yt": null
-   },
-   {
-    "title": "Lehenga",
-    "artist": "Jass Manak",
-    "year": 2019,
-    "q": "Lehenga Jass Manak",
-    "yt": null
+    "title": "Laembadgini",
+    "artist": "Diljit Dosanjh",
+    "film": null,
+    "year": 2016,
+    "singers": "Diljit Dosanjh",
+    "side": "B",
+    "duration": 339,
+    "q": "Laembadgini Diljit Dosanjh",
+    "yt": "15Sjjl_24x0"
    }
   ]
  },
@@ -1168,137 +1401,78 @@ window.STATIONS = [
    "name": "Bhojpuri",
    "tagline": "Sequin disco, loud speakers, and songs your landlord also knows.",
    "glyph": "★",
-   "shuffle": true,
+   "shuffle": false,
+   "tape": true,
    "searchFallback": true,
-   "ytPlaylist": "PLGqUOt0CNckJib_vLMdgWzmIRd2X7dG5Z",
+   "ytPlaylist": null,
    "maxSeconds": null
   },
   "tracks": [
    {
-    "title": "Lollipop Lagelu",
-    "artist": "Dinesh Lal Yadav (Nirahua)",
-    "year": 2008,
-    "q": "Lollipop Lagelu Dinesh Lal Yadav (Nirahua)",
-    "yt": null
-   },
-   {
-    "title": "Chhalakata Hamro Jawaniya",
+    "title": "Chhalakata Hamro Jawoniya",
     "artist": "Pawan Singh",
+    "film": null,
     "year": 2017,
-    "q": "Chhalakata Hamro Jawaniya Pawan Singh",
+    "singers": "Pawan Singh",
+    "side": "A",
+    "duration": 209,
+    "q": "Chhalakata Hamro Jawoniya Pawan Singh",
     "yt": "c4JD7rEtIj8"
-   },
-   {
-    "title": "Hello Kaun",
-    "artist": "Pawan Singh",
-    "year": 2018,
-    "q": "Hello Kaun Pawan Singh",
-    "yt": null
-   },
-   {
-    "title": "Balam Ji Love You",
-    "artist": "Pawan Singh",
-    "year": 2018,
-    "q": "Balam Ji Love You Pawan Singh",
-    "yt": null
    },
    {
     "title": "Kala Odhani",
     "artist": "Pawan Singh, Shilpi Raj",
+    "film": null,
     "year": 2024,
+    "singers": "Pawan Singh, Shilpi Raj",
+    "side": "A",
+    "duration": 206,
     "q": "Kala Odhani Pawan Singh, Shilpi Raj",
     "yt": "mOu_zBiFi5U"
    },
    {
     "title": "Lal Ghaghra",
     "artist": "Pawan Singh, Shilpi Raj",
+    "film": null,
     "year": 2024,
+    "singers": "Pawan Singh, Shilpi Raj",
+    "side": "B",
+    "duration": 246,
     "q": "Lal Ghaghra Pawan Singh, Shilpi Raj",
     "yt": "qZId59qml_4"
    },
    {
     "title": "Rajaji Ke Dilwa",
     "artist": "Pawan Singh, Shivani Singh",
+    "film": null,
     "year": 2024,
+    "singers": "Pawan Singh, Shivani Singh",
+    "side": "B",
+    "duration": 185,
     "q": "Rajaji Ke Dilwa Pawan Singh, Shivani Singh",
     "yt": "mmpibVMv0AA"
    },
    {
-    "title": "Jila Top",
-    "artist": "Khesari Lal Yadav",
-    "year": 2019,
-    "q": "Jila Top Khesari Lal Yadav",
-    "yt": null
-   },
-   {
     "title": "Palang Sagwan Ke",
     "artist": "Khesari Lal Yadav",
+    "film": null,
     "year": 2021,
+    "singers": "Khesari Lal Yadav",
+    "side": "B",
+    "duration": 225,
     "q": "Palang Sagwan Ke Khesari Lal Yadav",
     "yt": "BdMTcZwCokI"
    },
    {
     "title": "Nathuniya",
     "artist": "Khesari Lal Yadav, Priyanka Singh",
+    "film": null,
     "year": 2023,
+    "singers": "Khesari Lal Yadav, Priyanka Singh",
+    "side": "B",
+    "duration": 228,
     "q": "Nathuniya Khesari Lal Yadav, Priyanka Singh",
     "yt": "iYRqAc10Ii8"
-   },
-   {
-    "title": "Lehenga Lucknowwa",
-    "artist": "Khesari Lal Yadav",
-    "year": 2023,
-    "q": "Lehenga Lucknowwa Khesari Lal Yadav",
-    "yt": null
-   },
-   {
-    "title": "Payal",
-    "artist": "Khesari Lal Yadav, Shilpi Raj",
-    "year": 2024,
-    "q": "Payal Khesari Lal Yadav, Shilpi Raj",
-    "yt": null
-   },
-   {
-    "title": "Pagli Dekhave Agarbatti",
-    "artist": "Neelkamal Singh",
-    "year": 2024,
-    "q": "Pagli Dekhave Agarbatti Neelkamal Singh",
-    "yt": "YAtgKpugpQ4"
-   },
-   {
-    "title": "Maja Milela Na Pura",
-    "artist": "Neelkamal Singh",
-    "year": 2024,
-    "q": "Maja Milela Na Pura Neelkamal Singh",
-    "yt": "oxhdCm1ZGX8"
-   },
-   {
-    "title": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke",
-    "artist": "Neelkamal Singh",
-    "year": 2022,
-    "q": "Saiyan Ji Dilwa Mangele Gamcha Bichai Ke Neelkamal Singh",
-    "yt": "5IjA5rfllC0"
-   },
-   {
-    "title": "Chulhi Me Jhok Di",
-    "artist": "Shilpi Raj",
-    "year": 2024,
-    "q": "Chulhi Me Jhok Di Shilpi Raj",
-    "yt": "uUzSniB8tLk"
-   },
-   {
-    "title": "Nadi Biche Naiya Dole",
-    "artist": "Shilpi Raj, Rani",
-    "year": 2024,
-    "q": "Nadi Biche Naiya Dole Shilpi Raj, Rani",
-    "yt": "BRQ-n5OYUuM"
-   },
-   {
-    "title": "Saiyaan Ji Sarkave",
-    "artist": "Shilpi Raj",
-    "year": 2022,
-    "q": "Saiyaan Ji Sarkave Shilpi Raj",
-    "yt": null
    }
   ]
  }

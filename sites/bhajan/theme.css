@@ -30,3 +30,12 @@
         animation:fall2 16s linear infinite;animation-delay:var(--d)}
       @keyframes fall2{to{transform:translate(24px,118vh) rotate(200deg);opacity:0}}
       @media(max-width:640px){.mandala{opacity:.4}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #e9b44c30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #86a06f26, transparent 55%),
+    linear-gradient(165deg, #100d07 0%, #05060a 100%);
+}

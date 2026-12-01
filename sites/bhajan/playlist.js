@@ -2,116 +2,48 @@
    they are preserved on the next build. */
 window.PLAYLIST = [
   {
-    "title": "Hanuman Chalisa",
-    "artist": "Hariharan",
-    "year": null,
-    "q": "Hanuman Chalisa Hariharan",
-    "yt": "w5Hw58_LcI8"
-  },
-  {
-    "title": "Shiv Tandav Stotram",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Shiv Tandav Stotram Traditional",
-    "yt": null
-  },
-  {
     "title": "Om Jai Jagdish Hare",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Om Jai Jagdish Hare Traditional",
+    "artist": "Anuradha Paudwal",
+    "film": "Vishnu Aarti",
+    "year": 1998,
+    "singers": "Anuradha Paudwal",
+    "side": "A",
+    "duration": 332,
+    "q": "Om Jai Jagdish Hare Anuradha Paudwal Vishnu Aarti",
     "yt": "3ucCEjXS9n8"
   },
   {
-    "title": "Sukhkarta Dukhharta",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Sukhkarta Dukhharta Traditional",
-    "yt": null
-  },
-  {
     "title": "Jai Ambe Gauri",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Jai Ambe Gauri Traditional",
+    "artist": "Aartiyan",
+    "film": "Aartiyan",
+    "year": 1996,
+    "singers": "Aartiyan",
+    "side": "A",
+    "duration": 300,
+    "q": "Jai Ambe Gauri Aartiyan Aartiyan",
     "yt": "jsYWCRJq3CY"
   },
   {
-    "title": "Om Jai Shiv Omkara",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Om Jai Shiv Omkara Traditional",
-    "yt": null
+    "title": "Shiv Tandav Stotram",
+    "artist": "Shankar Mahadevan",
+    "film": null,
+    "year": 1988,
+    "singers": "Shankar Mahadevan",
+    "side": "A",
+    "duration": 554,
+    "q": "Shiv Tandav Stotram Shankar Mahadevan",
+    "yt": "S980-z1qx3g"
   },
   {
     "title": "Aarti Kunj Bihari Ki",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Aarti Kunj Bihari Ki Traditional",
+    "artist": "Babita Sharma",
+    "film": "Krishna Aarti",
+    "year": 1992,
+    "singers": "Babita Sharma",
+    "side": "B",
+    "duration": 247,
+    "q": "Aarti Kunj Bihari Ki Babita Sharma Krishna Aarti",
     "yt": "Eek4v1dsqQk"
-  },
-  {
-    "title": "Achyutam Keshavam",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Achyutam Keshavam Traditional",
-    "yt": null
-  },
-  {
-    "title": "Shri Ram Chandra Kripalu",
-    "artist": "Traditional (Tulsidas)",
-    "year": null,
-    "q": "Shri Ram Chandra Kripalu Traditional (Tulsidas)",
-    "yt": "3imBcsF8Vi8"
-  },
-  {
-    "title": "Raghupati Raghav Raja Ram",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Raghupati Raghav Raja Ram Traditional",
-    "yt": null
-  },
-  {
-    "title": "Gayatri Mantra",
-    "artist": "Anuradha Paudwal",
-    "year": null,
-    "q": "Gayatri Mantra Anuradha Paudwal",
-    "yt": "nAapw6s2s-k"
-  },
-  {
-    "title": "Mahamrityunjaya Mantra",
-    "artist": "Traditional",
-    "year": null,
-    "q": "Mahamrityunjaya Mantra Traditional",
-    "yt": null
-  },
-  {
-    "title": "Man Tarpat Hari Darshan Ko Aaj",
-    "artist": "Mohammed Rafi",
-    "year": 1952,
-    "q": "Man Tarpat Hari Darshan Ko Aaj Mohammed Rafi",
-    "yt": null
-  },
-  {
-    "title": "Itni Shakti Hamein Dena Data",
-    "artist": "Sushma Shreshtha, Pushpa Pagdhare",
-    "year": 1983,
-    "q": "Itni Shakti Hamein Dena Data Sushma Shreshtha, Pushpa Pagdhare",
-    "yt": null
-  },
-  {
-    "title": "Ae Malik Tere Bande Hum",
-    "artist": "Vani Jairam",
-    "year": 1957,
-    "q": "Ae Malik Tere Bande Hum Vani Jairam",
-    "yt": null
-  },
-  {
-    "title": "Tu Pyar Ka Sagar Hai",
-    "artist": "Manna Dey",
-    "year": 1959,
-    "q": "Tu Pyar Ka Sagar Hai Manna Dey",
-    "yt": null
   }
 ];
 
@@ -119,8 +51,9 @@ window.SITE = {
   "name": "Bhajan",
   "tagline": "Evening aarti, the Chalisa, and whatever plays after.",
   "glyph": "✿",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLNfE7hS9WuZUOBZgQIL-X8R-Jy1kXIjWY",
+  "ytPlaylist": null,
   "maxSeconds": 3600
 };

@@ -23,3 +23,12 @@
       .beam.b2{right:18vw;transform:rotate(-14deg);background:linear-gradient(180deg,rgba(201,209,224,.7),transparent 70%)}
       .sparks b{position:absolute;bottom:-4vh;left:var(--x);width:6px;height:6px;border-radius:50%;background:#ff2d5588;animation:spark 11s linear infinite;animation-delay:var(--d)}
       @keyframes spark{to{transform:translate(-18px,-114vh);opacity:0}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ff2d5530, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #c9d1e026, transparent 55%),
+    linear-gradient(165deg, #120608 0%, #05060a 100%);
+}

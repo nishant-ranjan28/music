@@ -22,3 +22,12 @@
       .dhol{position:absolute;left:50%;bottom:2vh;transform:translateX(-50%);width:min(300px,48vw);opacity:.3}
       .pollen b{position:absolute;bottom:-4vh;left:var(--x);width:5px;height:5px;border-radius:50%;background:#ffc93c66;animation:pollen 12s linear infinite;animation-delay:var(--d)}
       @keyframes pollen{to{transform:translate(-14px,-114vh);opacity:0}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ffc93c30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #7cb34226, transparent 55%),
+    linear-gradient(165deg, #141003 0%, #05060a 100%);
+}

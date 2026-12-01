@@ -23,10 +23,32 @@
   var lastShown = null;
   var skips = 0;
 
+  // curated "tape" UI (only built for stations with SITE.tape)
+  var tapeEl = null;
+  var tapeList = null;
+  var sheetEl = null;
+  var sheetList = null;
+  var upnextEl = null;
+  var upnextTitle = null;
+  var upnextMeta = null;
+  var sheetOpen = false;
+
+  // resume state (tape stations): where the listener left off
+  var resumeAt = 0;
+  var resumeTrackYt = null;
+  var resumeRestored = false;
+  var lastResumeSave = 0;
+
   // ---------- dom ----------------------------------------------------
   var $ = function (sel) {
     return document.querySelector(sel);
   };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
 
   var el = {
     stage: $(".stage"),
@@ -35,6 +57,8 @@
     art: $("#art"),
     title: $("#track-title"),
     meta: $("#track-meta"),
+    kicker: $("#track-kicker"),
+    live: $("#live"),
     ticker: $("#ticker-text"),
     play: $("#btn-play"),
     playIcon: $("#icon-play"),
@@ -101,6 +125,22 @@
     lastShown = null;
     misses = 0;
     skips = 0;
+
+    document.body.classList.toggle("has-tape", !!SITE.tape);
+    resumeAt = 0;
+    resumeTrackYt = null;
+    resumeRestored = false;
+    lastResumeSave = 0;
+
+    if (SITE.tape) {
+      ensureTapeDom();
+      buildTape();
+      restoreResume();
+      setupGateResume();
+    } else {
+      closeSheet(true);
+      clearGateResume();
+    }
   }
 
   /* YouTube titles are written by uploaders, not designers:
@@ -253,20 +293,181 @@
     return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
   }
 
+  function fmtRuntime(list) {
+    var total = (list || []).reduce(function (sum, t) {
+      return sum + (Number(t.duration) || 0);
+    }, 0);
+    if (!total) return "";
+    var mins = Math.round(total / 60);
+    if (mins < 60) return mins + "m";
+    return Math.floor(mins / 60) + "h " + String(mins % 60).padStart(2, "0") + "m";
+  }
+
+  /* Curated metadata is the source of truth. Fall back to the old artist/year
+     shape for stations that still stream a public playlist. */
+  function trackCredit(track) {
+    if (track.film || track.singers) {
+      return [track.film, track.year, track.singers].filter(Boolean).join(" · ");
+    }
+    return [track.artist, track.year].filter(Boolean).join("  ·  ");
+  }
+
+  function sideIndexOf(track) {
+    if (!track || !track.side) return cursor + 1;
+    var n = 0;
+    for (var i = 0; i < PLAYLIST.length; i++) {
+      if (PLAYLIST[i].side === track.side) {
+        n++;
+        if (PLAYLIST[i] === track) return n;
+      }
+    }
+    return n || cursor + 1;
+  }
+
+  // ---------- resume (tape stations only) ------------------------------
+  /* One entry per station: the song and the second the listener left it at.
+     Kept in localStorage so a refresh continues the tape instead of opening
+     on track one every time. */
+  function resumeKey() {
+    return (
+      "radio-resume:" +
+      String(SITE.name || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "")
+    );
+  }
+
+  function readResume() {
+    try {
+      return JSON.parse(localStorage.getItem(resumeKey()) || "null");
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function restoreResume() {
+    var saved = readResume();
+    if (!saved || !saved.yt) return;
+    var pos = -1;
+    for (var i = 0; i < order.length; i++) {
+      var t = PLAYLIST[order[i]];
+      if (t && t.yt === saved.yt) {
+        pos = i;
+        break;
+      }
+    }
+    if (pos < 0) return;
+
+    var t = Math.max(0, Number(saved.t) || 0);
+    /* Track one at 0:00 is just the default — no prompt needed. Any other
+       track (or a real position) is a genuine resume. */
+    if (pos === 0 && t < 5) return;
+
+    cursor = pos;
+    resumeTrackYt = saved.yt;
+    resumeAt = t;
+    resumeRestored = true;
+  }
+
+  function saveResume(force) {
+    if (!SITE.tape || !ready || LIST_MODE) return;
+    var track = current();
+    if (!track || !track.yt || !player || !player.getCurrentTime) return;
+
+    var now = Date.now();
+    if (!force && now - lastResumeSave < 4000) return;
+    lastResumeSave = now;
+
+    var t = Math.max(0, Math.floor(Number(player.getCurrentTime()) || 0));
+    var d = Number(player.getDuration && player.getDuration());
+    /* A finished song should come back from the top, not from its last
+       second (which would just fall straight through to the next track). */
+    if (d > 0 && isFinite(d) && t > d - 5) t = 0;
+
+    try {
+      localStorage.setItem(
+        resumeKey(),
+        JSON.stringify({ yt: track.yt, t: t, at: now })
+      );
+    } catch (err) {
+      /* private mode / quota — resume is a nicety, never a blocker */
+    }
+  }
+
+  function clearResume() {
+    try {
+      localStorage.removeItem(resumeKey());
+    } catch (err) {
+      /* no-op */
+    }
+  }
+
+  function startOver() {
+    cursor = 0;
+    resumeAt = 0;
+    resumeTrackYt = null;
+    resumeRestored = false;
+    clearResume();
+    clearGateResume();
+    if (SITE.tape) buildTape();
+    renderTrack();
+  }
+
+  function clearGateResume() {
+    var old = el.gate && el.gate.querySelector(".gate-resume");
+    if (old) old.remove();
+  }
+
+  function setupGateResume() {
+    clearGateResume();
+    if (!SITE.tape || !resumeRestored || !el.gate || el.gate.hidden) return;
+
+    var track = current();
+    var p = document.createElement("p");
+    p.className = "gate-resume";
+    p.innerHTML =
+      "pick up where you left off — <b>" +
+      esc(track.title) +
+      "</b> at " +
+      fmtTime(resumeAt) +
+      " · <button type=\"button\" class=\"gate-alt\" id=\"gate-restart\">" +
+      "start from the top</button>";
+    el.gate.querySelector(".gate-inner").appendChild(p);
+
+    var restart = p.querySelector("#gate-restart");
+    if (restart) {
+      restart.addEventListener("click", function () {
+        startOver();
+        beginPlayback();
+      });
+    }
+  }
+
   // ---------- rendering ----------------------------------------------
   function renderTrack() {
     var track = current();
 
-    var meta = [track.artist, track.year].filter(Boolean).join("  ·  ");
+    var meta = trackCredit(track);
 
     el.title.textContent = track.title;
     el.meta.textContent = meta;
+
+    if (el.kicker) {
+      el.kicker.textContent = track.side
+        ? "SIDE " + track.side + " · " + String(sideIndexOf(track)).padStart(2, "0")
+        : "";
+    }
 
     if (el.swTitle) el.swTitle.textContent = track.title;
     if (el.swMeta) el.swMeta.textContent = meta;
 
     if (el.count) {
-      if (LIST_MODE) {
+      if (SITE.tape) {
+        var runtime = fmtRuntime(PLAYLIST);
+        el.count.textContent =
+          cursor + 1 + " / " + PLAYLIST.length + (runtime ? " · " + runtime : "");
+      } else if (LIST_MODE) {
         var n = player && player.getPlaylist && player.getPlaylist();
         var i = player && player.getPlaylistIndex && player.getPlaylistIndex();
         el.count.textContent = n && n.length ? i + 1 + " / " + n.length : "";
@@ -334,6 +535,13 @@
     }
 
     updateMediaSession(track);
+    markTape();
+    updateUpnext();
+
+    if (el.live) {
+      el.live.textContent =
+        "Now playing " + track.title + (track.artist ? " by " + track.artist : "");
+    }
 
     document.title = track.title + " · " + (SITE.name || "radio");
   }
@@ -365,8 +573,8 @@
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: track.title,
-        artist: track.artist || "",
-        album: SITE.name || "",
+        artist: track.singers || track.artist || "",
+        album: track.film || SITE.name || "",
         artwork: track.yt
           ? [{
               src: "https://i.ytimg.com/vi/" + track.yt + "/hqdefault.jpg",
@@ -395,7 +603,15 @@
     var track = current();
 
     if (track.yt) {
-      player.loadVideoById(track.yt);
+      /* Start mid-song only for the one restored from storage. Any explicit
+         choice clears resumeAt before getting here. */
+      if (resumeTrackYt === track.yt && resumeAt > 0) {
+        player.loadVideoById({ videoId: track.yt, startSeconds: resumeAt });
+      } else {
+        player.loadVideoById(track.yt);
+      }
+      resumeAt = 0;
+      resumeTrackYt = null;
       return;
     }
 
@@ -446,6 +662,9 @@
       if (ready) player.nextVideo();
       return;
     }
+    saveResume(true);
+    resumeAt = 0;
+    resumeTrackYt = null;
     cursor = (cursor + 1) % order.length;
     loadCurrent();
   }
@@ -455,8 +674,240 @@
       if (ready) player.previousVideo();
       return;
     }
+    saveResume(true);
+    resumeAt = 0;
+    resumeTrackYt = null;
     cursor = (cursor - 1 + order.length) % order.length;
     loadCurrent();
+  }
+
+  // ---------- the tape (curated stations only) -------------------------
+  /* Built lazily, so switching stations in place can turn the tape on for a
+     station that was not the entry page. */
+
+  function ensureTapeDom() {
+    if (tapeEl) return;
+
+    var center = $(".center");
+    var card = $(".card");
+    if (!center || !card) return;
+
+    /* Pages built for a non-tape station have no kicker element; switching
+       in place to a tape station has to add it. */
+    if (!el.kicker) {
+      var trackBox = $(".track");
+      if (trackBox) {
+        var k = document.createElement("p");
+        k.className = "track-kicker";
+        k.id = "track-kicker";
+        trackBox.insertBefore(k, trackBox.firstChild);
+        el.kicker = k;
+      }
+    }
+
+    tapeEl = document.createElement("aside");
+    tapeEl.className = "tape";
+    tapeEl.id = "tape";
+    tapeEl.setAttribute("aria-label", "The tape");
+    tapeEl.innerHTML =
+      '<div class="tape-head"><h2>The tape</h2><p id="tape-meta"></p></div>' +
+      '<div class="tape-list" id="tape-list"></div>';
+    center.appendChild(tapeEl);
+    tapeList = tapeEl.querySelector("#tape-list");
+
+    upnextEl = document.createElement("button");
+    upnextEl.type = "button";
+    upnextEl.className = "upnext";
+    upnextEl.id = "tape-open";
+    upnextEl.setAttribute("aria-haspopup", "dialog");
+    upnextEl.setAttribute("aria-controls", "tape-sheet");
+    upnextEl.innerHTML =
+      '<span class="upnext-copy"><span class="upnext-label">Up next</span>' +
+      '<b id="upnext-title">—</b><span id="upnext-meta"></span></span>' +
+      '<span class="upnext-arrow" aria-hidden="true">≡</span>';
+    var status = $("#status");
+    if (status) card.insertBefore(upnextEl, status);
+    else card.appendChild(upnextEl);
+
+    sheetEl = document.createElement("div");
+    sheetEl.className = "tape-sheet";
+    sheetEl.id = "tape-sheet";
+    sheetEl.hidden = true;
+    sheetEl.innerHTML =
+      '<div class="tape-sheet-scrim" data-tape-close></div>' +
+      '<div class="tape-sheet-panel" role="dialog" aria-modal="true" ' +
+      'aria-labelledby="tape-sheet-title">' +
+      '<div class="tape-sheet-grab" aria-hidden="true"></div>' +
+      '<header class="tape-sheet-head"><h2 id="tape-sheet-title">The tape</h2>' +
+      '<button type="button" class="tape-sheet-close" data-tape-close ' +
+      'aria-label="Close the tape">close</button></header>' +
+      '<div class="tape-sheet-list" id="tape-sheet-list"></div></div>';
+    document.body.appendChild(sheetEl);
+    sheetList = sheetEl.querySelector("#tape-sheet-list");
+    upnextTitle = upnextEl.querySelector("#upnext-title");
+    upnextMeta = upnextEl.querySelector("#upnext-meta");
+
+    upnextEl.addEventListener("click", openSheet);
+    tapeEl.addEventListener("click", function (e) {
+      var row = e.target.closest && e.target.closest(".tape-row");
+      if (row) playAt(Number(row.getAttribute("data-pos")));
+    });
+    sheetEl.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest("[data-tape-close]")) {
+        closeSheet();
+        return;
+      }
+      var row = e.target.closest && e.target.closest(".tape-row");
+      if (row) {
+        playAt(Number(row.getAttribute("data-pos")));
+        closeSheet();
+      }
+    });
+    sheetEl.addEventListener("keydown", trapSheetFocus);
+  }
+
+  function rowHtml(track, pos, number) {
+    var line = [track.film, track.year].filter(Boolean).join(" · ");
+    return (
+      '<button type="button" class="tape-row" data-pos="' + pos + '">' +
+      '<span class="tape-num">' + String(number).padStart(2, "0") + "</span>" +
+      '<span class="tape-text"><b>' + esc(track.title) + "</b>" +
+      (line ? "<span>" + esc(line) + "</span>" : "") +
+      "</span>" +
+      '<span class="tape-dur">' +
+      (track.duration ? fmtTime(track.duration) : "") +
+      "</span>" +
+      '<span class="tape-eq" aria-hidden="true"><i></i><i></i><i></i></span>' +
+      "</button>"
+    );
+  }
+
+  function buildTape() {
+    if (!SITE.tape || !tapeList || !sheetList) return;
+
+    var html = "";
+    var lastSide = null;
+    var number = 0;
+
+    order.forEach(function (idx, pos) {
+      var track = PLAYLIST[idx];
+      if (track.side && track.side !== lastSide) {
+        lastSide = track.side;
+        number = 0;
+        var sideTracks = PLAYLIST.filter(function (t) {
+          return t.side === track.side;
+        });
+        var rt = fmtRuntime(sideTracks);
+        html +=
+          '<p class="tape-side"><span>Side ' + esc(track.side) + "</span>" +
+          "<em>" + (sideTracks.length === 1 ? "song" : "songs") + (rt ? " · " + rt : "") +
+          "</em></p>";
+      }
+      number = track.side ? number + 1 : pos + 1;
+      html += rowHtml(track, pos, number);
+    });
+
+    tapeList.innerHTML = html;
+    sheetList.innerHTML = html;
+
+    var meta = tapeEl.querySelector("#tape-meta");
+    if (meta) {
+      var total = fmtRuntime(PLAYLIST);
+      meta.textContent =
+        PLAYLIST.length + (PLAYLIST.length === 1 ? " song" : " songs") + (total ? " · " + total : "");
+    }
+    markTape();
+  }
+
+  function markTape() {
+    if (!SITE.tape) return;
+    [tapeList, sheetList].forEach(function (list) {
+      if (!list) return;
+      Array.prototype.forEach.call(list.querySelectorAll(".tape-row"), function (row) {
+        if (Number(row.getAttribute("data-pos")) === cursor) {
+          row.setAttribute("aria-current", "true");
+        } else {
+          row.removeAttribute("aria-current");
+        }
+      });
+    });
+  }
+
+  function updateUpnext() {
+    if (!SITE.tape || !upnextEl) return;
+    var n = PLAYLIST[order[(cursor + 1) % order.length]];
+    if (!n) return;
+    upnextTitle.textContent = n.title;
+    upnextMeta.textContent = [n.film, n.year]
+      .filter(Boolean)
+      .join(" · ") + (n.duration ? " · " + fmtTime(n.duration) : "");
+    upnextEl.hidden = false;
+  }
+
+  function playAt(pos) {
+    if (!PLAYLIST.length || !isFinite(pos)) return;
+    if (pos === cursor) {
+      if (ready && !playing) player.playVideo();
+      return;
+    }
+    saveResume(true);
+    resumeAt = 0;
+    resumeTrackYt = null;
+    cursor = ((pos % order.length) + order.length) % order.length;
+    misses = 0;
+    if (!ready) {
+      pendingPlay = true;
+      renderTrack();
+      return;
+    }
+    loadCurrent();
+    player.playVideo();
+  }
+
+  function openSheet() {
+    if (!SITE.tape || !sheetEl) return;
+    sheetEl.hidden = false;
+    sheetOpen = true;
+    document.body.classList.add("sheet-open");
+    markTape();
+    var currentRow =
+      sheetList && sheetList.querySelector('.tape-row[aria-current="true"]');
+    if (currentRow) {
+      setTimeout(function () {
+        try {
+          currentRow.scrollIntoView({ block: "center" });
+        } catch (err) {
+          /* older browsers: leave it at the top */
+        }
+      }, 30);
+    }
+    var close = sheetEl.querySelector(".tape-sheet-close");
+    if (close) close.focus();
+  }
+
+  function closeSheet(silent) {
+    if (!sheetEl || sheetEl.hidden) return;
+    sheetEl.hidden = true;
+    sheetOpen = false;
+    document.body.classList.remove("sheet-open");
+    if (!silent && upnextEl && document.body.contains(upnextEl)) upnextEl.focus();
+  }
+
+  function trapSheetFocus(e) {
+    if (e.key !== "Tab") return;
+    var f = sheetEl.querySelectorAll(
+      'button, [href], [tabindex]:not([tabindex="-1"])'
+    );
+    if (!f.length) return;
+    var first = f[0];
+    var last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 
   function toggle() {
@@ -586,6 +1037,7 @@
       next();
       return;
     }
+    if (e.data === YT.PlayerState.PAUSED) saveResume(true);
     playing = e.data === YT.PlayerState.PLAYING;
     renderPlayState();
     if (playing) {
@@ -616,7 +1068,7 @@
   }
 
   // ---------- events ----------------------------------------------------
-  el.gateBtn.addEventListener("click", function () {
+  function beginPlayback() {
     el.gate.hidden = true;
     pendingPlay = true;
     bootYouTubeApi();
@@ -624,7 +1076,9 @@
       loadCurrent();
       player.playVideo();
     }
-  });
+  }
+
+  el.gateBtn.addEventListener("click", beginPlayback);
 
   el.play.addEventListener("click", toggle);
   // A manual skip clears the miss counter — the user asked for this track.
@@ -635,6 +1089,14 @@
   el.prev.addEventListener("click", function () {
     misses = 0;
     prev();
+  });
+
+  // Save on the ways out that never reach a pause event.
+  window.addEventListener("pagehide", function () {
+    saveResume(true);
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") saveResume(true);
   });
 
   // ---------- progress / seek --------------------------------------------
@@ -669,6 +1131,7 @@
       }
       var c = Math.min(Math.max(Number(player.getCurrentTime()) || 0, 0), d);
       setBar(c / d, d, c);
+      if (playing) saveResume(false);
     }, 400);
 
     function fracFromEvent(e) {
@@ -716,8 +1179,15 @@
   }
 
   document.addEventListener("keydown", function (e) {
-    if (e.target.tagName === "INPUT") return;
+    if (sheetOpen) return;
+    var t = e.target;
+    if (t && t.closest && t.closest("input, textarea, select, [contenteditable]")) {
+      return;
+    }
     if (e.code === "Space") {
+      /* A focused button or link owns its own activation; hijacking Space
+         here would fire it twice. */
+      if (t && t.closest && t.closest("button, a")) return;
       e.preventDefault();
       if (!el.gate.hidden) {
         el.gateBtn.click();
@@ -759,7 +1229,7 @@
       return a.featured - b.featured;
     });
 
-    [["featured", "Recommended"], ["place", "Places"], ["genre", "Genres"]].forEach(function (g) {
+    [["featured", "Recommended"], ["artist", "Singers"], ["place", "Places"], ["genre", "Genres"]].forEach(function (g) {
       var list =
         g[0] === "featured"
           ? featured
@@ -833,6 +1303,10 @@
     })[0];
     if (!st || !sw) return;
 
+    // Remember where the outgoing station was before swapping state.
+    saveResume(true);
+    if (sheetOpen) closeSheet(true);
+
     if (slug !== here) {
       here = slug;
 
@@ -849,7 +1323,7 @@
       var sign = document.querySelector(".sign");
       if (sign) sign.innerHTML = st.signHtml + "<small>" + st.kicker + "</small>";
 
-      var tag = document.querySelector(".footer span:last-child");
+      var tag = document.querySelector(".footer > span:last-child");
       if (tag) tag.textContent = st.tagline;
 
       var themeColor = document.querySelector('meta[name="theme-color"]');
@@ -905,12 +1379,18 @@
   if (allLink && STATIONS.length) {
     allLink.addEventListener("click", function (e) {
       e.preventDefault();
+      if (sheetOpen) closeSheet(true);
       sw.hidden = false;
     });
   }
 
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && sw && !sw.hidden) sw.hidden = true;
+    if (e.key !== "Escape") return;
+    if (sheetOpen) {
+      closeSheet();
+      return;
+    }
+    if (sw && !sw.hidden) sw.hidden = true;
   });
 
   renderTrack();

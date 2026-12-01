@@ -33,3 +33,12 @@
         88%{transform:translate(46vw,13vh);opacity:0}
         100%{transform:translate(46vw,13vh);opacity:0}}
       .skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:16vh;opacity:.9}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ffcf8730, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #9fb1ff26, transparent 55%),
+    linear-gradient(165deg, #0a0e23 0%, #05060a 100%);
+}

@@ -29,3 +29,12 @@
         animation:petal 13s linear infinite;animation-delay:var(--d)}
       @keyframes petal{to{transform:translate(-26px,116vh) rotate(320deg);opacity:0}}
       @media(max-width:640px){.bike{opacity:.22}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #ff5d7330, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #ffb35c26, transparent 55%),
+    linear-gradient(165deg, #1c0710 0%, #05060a 100%);
+}

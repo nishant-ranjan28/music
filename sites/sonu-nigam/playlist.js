@@ -4,128 +4,222 @@ window.PLAYLIST = [
   {
     "title": "Sandese Aate Hain",
     "artist": "Sonu Nigam, Roop Kumar Rathod",
+    "film": "Border",
     "year": 1997,
-    "q": "Sandese Aate Hain Sonu Nigam, Roop Kumar Rathod",
-    "yt": null
+    "singers": "Sonu Nigam, Roop Kumar Rathod",
+    "side": "A",
+    "duration": 622,
+    "q": "Sandese Aate Hain Sonu Nigam, Roop Kumar Rathod Border",
+    "yt": "NZBjH70KKJY"
   },
   {
     "title": "Yeh Dil Deewana",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Hema Sardesai, Shankar Mahadevan",
+    "film": "Pardes",
     "year": 1997,
-    "q": "Yeh Dil Deewana Sonu Nigam",
-    "yt": "_4Ft9UIKzwk"
-  },
-  {
-    "title": "Deewana Tera",
-    "artist": "Sonu Nigam",
-    "year": 1999,
-    "q": "Deewana Tera Sonu Nigam",
-    "yt": null
+    "singers": "Sonu Nigam, Hema Sardesai, Shankar Mahadevan",
+    "side": "A",
+    "duration": 449,
+    "q": "Yeh Dil Deewana Sonu Nigam, Hema Sardesai, Shankar Mahadevan Pardes",
+    "yt": "KUjswKk5vuM"
   },
   {
     "title": "Satrangi Re",
     "artist": "Sonu Nigam, Kavita Krishnamurthy",
+    "film": "Dil Se",
     "year": 1998,
-    "q": "Satrangi Re Sonu Nigam, Kavita Krishnamurthy",
-    "yt": null
+    "singers": "Sonu Nigam, Kavita Krishnamurthy",
+    "side": "A",
+    "duration": 448,
+    "q": "Satrangi Re Sonu Nigam, Kavita Krishnamurthy Dil Se",
+    "yt": "OClXVLsI4jM"
+  },
+  {
+    "title": "Ishq Bina",
+    "artist": "Sonu Nigam, Anuradha Sriram, Sujatha",
+    "film": "Taal",
+    "year": 1999,
+    "singers": "Sonu Nigam, Anuradha Sriram, Sujatha",
+    "side": "A",
+    "duration": 397,
+    "q": "Ishq Bina Sonu Nigam, Anuradha Sriram, Sujatha Taal",
+    "yt": "zSCevtX7ud0"
   },
   {
     "title": "Suraj Hua Maddham",
     "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
     "year": 2001,
-    "q": "Suraj Hua Maddham Sonu Nigam, Alka Yagnik",
-    "yt": "iqNS2Qe4pp0"
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "A",
+    "duration": 478,
+    "q": "Suraj Hua Maddham Sonu Nigam, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "L0zKs8i7Nc8"
+  },
+  {
+    "title": "You Are My Soniya",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "A",
+    "duration": 344,
+    "q": "You Are My Soniya Sonu Nigam, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "2qBWL5Fplu0"
   },
   {
     "title": "Tanhayee",
     "artist": "Sonu Nigam",
+    "film": "Dil Chahta Hai",
     "year": 2001,
-    "q": "Tanhayee Sonu Nigam",
-    "yt": "ikZp7S19-eo"
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 351,
+    "q": "Tanhayee Sonu Nigam Dil Chahta Hai",
+    "yt": "ZkwaiIGoyT4"
   },
   {
     "title": "Saathiya",
     "artist": "Sonu Nigam",
+    "film": "Saathiya",
     "year": 2002,
-    "q": "Saathiya Sonu Nigam",
-    "yt": "6vMEtXqLh1A"
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 328,
+    "q": "Saathiya Sonu Nigam Saathiya",
+    "yt": "eMA6GHTQ4WA"
   },
   {
     "title": "Kal Ho Naa Ho",
     "artist": "Sonu Nigam",
+    "film": "Kal Ho Naa Ho",
     "year": 2003,
-    "q": "Kal Ho Naa Ho Sonu Nigam",
+    "singers": "Sonu Nigam",
+    "side": "A",
+    "duration": 288,
+    "q": "Kal Ho Naa Ho Sonu Nigam Kal Ho Naa Ho",
     "yt": "g0eO74UmRBs"
   },
   {
-    "title": "Har Ghadi Badal Rahi Hai",
-    "artist": "Sonu Nigam",
-    "year": 2003,
-    "q": "Har Ghadi Badal Rahi Hai Sonu Nigam",
-    "yt": null
-  },
-  {
-    "title": "Maahi Ve",
-    "artist": "Sonu Nigam, Sadhana Sargam",
-    "year": 2003,
-    "q": "Maahi Ve Sonu Nigam, Sadhana Sargam",
-    "yt": null
-  },
-  {
     "title": "Main Hoon Na",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Shreya Ghoshal",
+    "film": "Main Hoon Na",
     "year": 2004,
-    "q": "Main Hoon Na Sonu Nigam",
-    "yt": "Op_UWVBWj3c"
+    "singers": "Sonu Nigam, Shreya Ghoshal",
+    "side": "A",
+    "duration": 357,
+    "q": "Main Hoon Na Sonu Nigam, Shreya Ghoshal Main Hoon Na",
+    "yt": "0L0QinW_A70"
   },
   {
     "title": "Do Pal",
     "artist": "Sonu Nigam, Lata Mangeshkar",
+    "film": "Veer-Zaara",
     "year": 2004,
-    "q": "Do Pal Sonu Nigam, Lata Mangeshkar",
-    "yt": null
+    "singers": "Sonu Nigam, Lata Mangeshkar",
+    "side": "B",
+    "duration": 254,
+    "q": "Do Pal Sonu Nigam, Lata Mangeshkar Veer-Zaara",
+    "yt": "HPsxxBhv9kc"
   },
   {
-    "title": "Sau Dard",
-    "artist": "Sonu Nigam",
+    "title": "Chup Chup Ke",
+    "artist": "Sonu Nigam, Mahalaxmi Iyer",
+    "film": "Bunty Aur Babli",
+    "year": 2005,
+    "singers": "Sonu Nigam, Mahalaxmi Iyer",
+    "side": "B",
+    "duration": 385,
+    "q": "Chup Chup Ke Sonu Nigam, Mahalaxmi Iyer Bunty Aur Babli",
+    "yt": "0MIr2VrA62Y"
+  },
+  {
+    "title": "Mere Haath Mein",
+    "artist": "Sonu Nigam, Sunidhi Chauhan",
+    "film": "Fanaa",
     "year": 2006,
-    "q": "Sau Dard Sonu Nigam",
-    "yt": "6tFtRnkhSe4"
+    "singers": "Sonu Nigam, Sunidhi Chauhan",
+    "side": "B",
+    "duration": 283,
+    "q": "Mere Haath Mein Sonu Nigam, Sunidhi Chauhan Fanaa",
+    "yt": "qtz5mpvgAM0"
   },
   {
     "title": "Kabhi Alvida Naa Kehna",
-    "artist": "Sonu Nigam",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "film": "Kabhi Alvida Naa Kehna",
     "year": 2006,
-    "q": "Kabhi Alvida Naa Kehna Sonu Nigam",
+    "singers": "Sonu Nigam, Alka Yagnik",
+    "side": "B",
+    "duration": 478,
+    "q": "Kabhi Alvida Naa Kehna Sonu Nigam, Alka Yagnik Kabhi Alvida Naa Kehna",
     "yt": "nmTp_esz_Q8"
+  },
+  {
+    "title": "Sau Dard",
+    "artist": "Sonu Nigam, Suzanne D'Mello",
+    "film": "Jaan-E-Mann",
+    "year": 2006,
+    "singers": "Sonu Nigam, Suzanne D'Mello",
+    "side": "B",
+    "duration": 295,
+    "q": "Sau Dard Sonu Nigam, Suzanne D'Mello Jaan-E-Mann",
+    "yt": "xo8JU-Vc1C0"
   },
   {
     "title": "In Lamhon Ke Daaman Mein",
     "artist": "Sonu Nigam, Madhushree",
+    "film": "Jodhaa Akbar",
     "year": 2008,
-    "q": "In Lamhon Ke Daaman Mein Sonu Nigam, Madhushree",
-    "yt": null
+    "singers": "Sonu Nigam, Madhushree",
+    "side": "B",
+    "duration": 397,
+    "q": "In Lamhon Ke Daaman Mein Sonu Nigam, Madhushree Jodhaa Akbar",
+    "yt": "ve4IQMlTMuY"
   },
   {
-    "title": "Guzarish",
-    "artist": "Sonu Nigam, Javed Ali",
-    "year": 2008,
-    "q": "Guzarish Sonu Nigam, Javed Ali",
-    "yt": null
+    "title": "Zoobi Doobi",
+    "artist": "Sonu Nigam, Shreya Ghoshal",
+    "film": "3 Idiots",
+    "year": 2009,
+    "singers": "Sonu Nigam, Shreya Ghoshal",
+    "side": "B",
+    "duration": 256,
+    "q": "Zoobi Doobi Sonu Nigam, Shreya Ghoshal 3 Idiots",
+    "yt": "V056WNg3ECo"
+  },
+  {
+    "title": "Tere Bin",
+    "artist": "Sonu Nigam",
+    "film": "Dil Toh Baccha Hai Ji",
+    "year": 2011,
+    "singers": "Sonu Nigam",
+    "side": "B",
+    "duration": 222,
+    "q": "Tere Bin Sonu Nigam Dil Toh Baccha Hai Ji",
+    "yt": "N6ElyY_za48"
   },
   {
     "title": "Abhi Mujh Mein Kahin",
     "artist": "Sonu Nigam",
+    "film": "Agneepath",
     "year": 2012,
-    "q": "Abhi Mujh Mein Kahin Sonu Nigam",
-    "yt": "oWKgpB2zpgw"
+    "singers": "Sonu Nigam",
+    "side": "B",
+    "duration": 366,
+    "q": "Abhi Mujh Mein Kahin Sonu Nigam Agneepath",
+    "yt": "usSA3mPzOJY"
   },
   {
-    "title": "Suno Na Sangemarmar",
-    "artist": "Sonu Nigam",
-    "year": 2014,
-    "q": "Suno Na Sangemarmar Sonu Nigam",
-    "yt": null
+    "title": "Sapna Jahan",
+    "artist": "Sonu Nigam, Neeti Mohan",
+    "film": "Brothers",
+    "year": 2015,
+    "singers": "Sonu Nigam, Neeti Mohan",
+    "side": "B",
+    "duration": 347,
+    "q": "Sapna Jahan Sonu Nigam, Neeti Mohan Brothers",
+    "yt": "lHJp_3g2MAI"
   }
 ];
 
@@ -133,8 +227,9 @@ window.SITE = {
   "name": "Sonu Nigam",
   "tagline": "The voice you played on the rooftop while the whole colony slept.",
   "glyph": "☾",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLoN8qntcwH4itUYa8LT1H8YKGLhLYdtWd",
+  "ytPlaylist": null,
   "maxSeconds": null
 };

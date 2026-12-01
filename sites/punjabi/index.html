@@ -23,10 +23,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@700&family=Rubik:wght@400;600&display=swap" id="theme-fonts">
-<link rel="stylesheet" href="../../shared/base.css?v=0124d878">
+<link rel="stylesheet" href="../../shared/base.css?v=34c16da2">
 <link rel="stylesheet" href="theme.css" id="theme-css">
 </head>
-<body>
+<body class="has-tape">
 
 <div class="scene"><svg class="field" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 80Q200 20 400 80T800 80V120H0z" fill="#7cb34233"/>
@@ -59,11 +59,12 @@
       <div class="art" id="art"></div>
 
       <div class="track">
+        <p class="track-kicker" id="track-kicker"></p>
         <h2 class="track-title" id="track-title">—</h2>
         <p class="track-meta" id="track-meta"></p>
       </div>
 
-      <div class="ticker"><span id="ticker-text"></span></div>
+      
 
       <div class="progress">
         <span class="time" id="time-cur">0:00</span>
@@ -97,6 +98,8 @@
   </footer>
 </main>
 
+<p class="sr-only" id="live" aria-live="polite"></p>
+
 <div class="gate" id="gate">
   <div class="gate-inner">
     <h2>Balle balle</h2>
@@ -112,7 +115,7 @@
 
 <script src="../../shared/stations.js"></script>
 <script src="playlist.js"></script>
-<script src="../../shared/player.js?v=fd199b60"></script>
+<script src="../../shared/player.js?v=6fe359b3"></script>
 <script src="../../shared/counter.js?v=dfdbc854" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 

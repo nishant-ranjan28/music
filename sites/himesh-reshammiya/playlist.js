@@ -4,128 +4,200 @@ window.PLAYLIST = [
   {
     "title": "Aashiq Banaya Aapne",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": null,
     "year": 2005,
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "A",
+    "duration": 228,
     "q": "Aashiq Banaya Aapne Himesh Reshammiya, Shreya Ghoshal",
     "yt": "al1Rlto5o6E"
   },
   {
     "title": "Jhalak Dikhla Ja",
     "artist": "Himesh Reshammiya",
+    "film": "Aksar",
     "year": 2006,
-    "q": "Jhalak Dikhla Ja Himesh Reshammiya",
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 274,
+    "q": "Jhalak Dikhla Ja Himesh Reshammiya Aksar",
     "yt": "vnlk8V-q0oU"
-  },
-  {
-    "title": "Tera Surroor",
-    "artist": "Himesh Reshammiya",
-    "year": 2006,
-    "q": "Tera Surroor Himesh Reshammiya",
-    "yt": "Oqe_2fs5RIQ"
   },
   {
     "title": "Afsana",
     "artist": "Himesh Reshammiya",
+    "film": "Dil Diya Hai",
     "year": 2006,
-    "q": "Afsana Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 296,
+    "q": "Afsana Himesh Reshammiya Dil Diya Hai",
+    "yt": "psaBpso9BG4"
   },
   {
     "title": "Naam Hai Tera",
     "artist": "Himesh Reshammiya",
+    "film": "Aap Kaa Surroor",
     "year": 2006,
-    "q": "Naam Hai Tera Himesh Reshammiya",
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 273,
+    "q": "Naam Hai Tera Himesh Reshammiya Aap Kaa Surroor",
     "yt": "DULrvDVqyXI"
-  },
-  {
-    "title": "Tum Saanson Mein",
-    "artist": "Himesh Reshammiya, Tulsi Kumar",
-    "year": 2007,
-    "q": "Tum Saanson Mein Himesh Reshammiya, Tulsi Kumar",
-    "yt": "x9RSKCfUnhg"
   },
   {
     "title": "Soniye",
     "artist": "Himesh Reshammiya",
+    "film": "Aksar",
     "year": 2006,
-    "q": "Soniye Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 327,
+    "q": "Soniye Himesh Reshammiya Aksar",
+    "yt": "mK-XfCnttkE"
+  },
+  {
+    "title": "Tera Surroor",
+    "artist": "Himesh Reshammiya",
+    "film": "Aap Kaa Surroor",
+    "year": 2006,
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 235,
+    "q": "Tera Surroor Himesh Reshammiya Aap Kaa Surroor",
+    "yt": "Oqe_2fs5RIQ"
+  },
+  {
+    "title": "Tum Saanson Mein",
+    "artist": "Himesh Reshammiya, Tulsi Kumar",
+    "film": null,
+    "year": 2007,
+    "singers": "Himesh Reshammiya, Tulsi Kumar",
+    "side": "A",
+    "duration": 364,
+    "q": "Tum Saanson Mein Himesh Reshammiya, Tulsi Kumar",
+    "yt": "x9RSKCfUnhg"
   },
   {
     "title": "Main Jahan Rahoon",
     "artist": "Himesh Reshammiya",
+    "film": "Namastey London",
     "year": 2007,
-    "q": "Main Jahan Rahoon Himesh Reshammiya",
-    "yt": null
-  },
-  {
-    "title": "Teri Meri",
-    "artist": "Himesh Reshammiya, Shreya Ghoshal",
-    "year": 2011,
-    "q": "Teri Meri Himesh Reshammiya, Shreya Ghoshal",
-    "yt": "VCTk-IUNnpc"
-  },
-  {
-    "title": "Hookah Bar",
-    "artist": "Himesh Reshammiya, Vineet Singh, Aman Trikha",
-    "year": 2012,
-    "q": "Hookah Bar Himesh Reshammiya, Vineet Singh, Aman Trikha",
-    "yt": null
-  },
-  {
-    "title": "Long Drive",
-    "artist": "Himesh Reshammiya",
-    "year": 2012,
-    "q": "Long Drive Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "A",
+    "duration": 382,
+    "q": "Main Jahan Rahoon Himesh Reshammiya Namastey London",
+    "yt": "ZQlH0D_GPiE"
   },
   {
     "title": "Balma",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Khiladi 786",
     "year": 2012,
-    "q": "Balma Himesh Reshammiya, Shreya Ghoshal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "A",
+    "duration": 228,
+    "q": "Balma Himesh Reshammiya, Shreya Ghoshal Khiladi 786",
+    "yt": "_YezK32FUFo"
+  },
+  {
+    "title": "Long Drive",
+    "artist": "Himesh Reshammiya",
+    "film": "Khiladi 786",
+    "year": 2012,
+    "singers": "Himesh Reshammiya",
+    "side": "B",
+    "duration": 181,
+    "q": "Long Drive Himesh Reshammiya Khiladi 786",
+    "yt": "TCOlBJOo5Zw"
   },
   {
     "title": "Chalao Na Naino Se",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Bol Bachchan",
     "year": 2012,
-    "q": "Chalao Na Naino Se Himesh Reshammiya, Shreya Ghoshal",
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "B",
+    "duration": 181,
+    "q": "Chalao Na Naino Se Himesh Reshammiya, Shreya Ghoshal Bol Bachchan",
     "yt": "z-2ObrQ2Ct0"
-  },
-  {
-    "title": "Jumme Ki Raat",
-    "artist": "Himesh Reshammiya, Palak Muchhal",
-    "year": 2014,
-    "q": "Jumme Ki Raat Himesh Reshammiya, Palak Muchhal",
-    "yt": null
   },
   {
     "title": "Tu Hi Tu",
     "artist": "Himesh Reshammiya",
+    "film": "Kick",
     "year": 2014,
-    "q": "Tu Hi Tu Himesh Reshammiya",
-    "yt": null
+    "singers": "Himesh Reshammiya",
+    "side": "B",
+    "duration": 329,
+    "q": "Tu Hi Tu Himesh Reshammiya Kick",
+    "yt": "KGCX6vG-MJE"
+  },
+  {
+    "title": "Jumme Ki Raat",
+    "artist": "Himesh Reshammiya, Palak Muchhal",
+    "film": "Kick",
+    "year": 2014,
+    "singers": "Himesh Reshammiya, Palak Muchhal",
+    "side": "B",
+    "duration": 121,
+    "q": "Jumme Ki Raat Himesh Reshammiya, Palak Muchhal Kick",
+    "yt": "_Cx77rgKxGQ"
   },
   {
     "title": "Ice Cream Khaungi",
     "artist": "Himesh Reshammiya, Palak Muchhal",
+    "film": "The Xpose",
     "year": 2014,
-    "q": "Ice Cream Khaungi Himesh Reshammiya, Palak Muchhal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Palak Muchhal",
+    "side": "B",
+    "duration": 204,
+    "q": "Ice Cream Khaungi Himesh Reshammiya, Palak Muchhal The Xpose",
+    "yt": "bsBQFYQCH-o"
   },
   {
     "title": "Hangover",
     "artist": "Himesh Reshammiya, Shreya Ghoshal",
+    "film": "Kick",
     "year": 2014,
-    "q": "Hangover Himesh Reshammiya, Shreya Ghoshal",
-    "yt": null
+    "singers": "Himesh Reshammiya, Shreya Ghoshal",
+    "side": "B",
+    "duration": 306,
+    "q": "Hangover Himesh Reshammiya, Shreya Ghoshal Kick",
+    "yt": "1gqBb4Y7LJA"
   },
   {
     "title": "Dard Dilo Ke",
-    "artist": "Himesh Reshammiya",
+    "artist": "Himesh Reshammiya, Yo Yo Honey Singh",
+    "film": "The Xpose",
     "year": 2014,
-    "q": "Dard Dilo Ke Himesh Reshammiya",
+    "singers": "Himesh Reshammiya, Yo Yo Honey Singh",
+    "side": "B",
+    "duration": 149,
+    "q": "Dard Dilo Ke Himesh Reshammiya, Yo Yo Honey Singh The Xpose",
     "yt": "CExS4CBufng"
+  },
+  {
+    "title": "O Sajnaa",
+    "artist": "Himesh Reshammiya, Sawai Bhatt",
+    "film": null,
+    "year": 2005,
+    "singers": "Himesh Reshammiya, Sawai Bhatt",
+    "side": "B",
+    "duration": 258,
+    "q": "O Sajnaa Himesh Reshammiya, Sawai Bhatt",
+    "yt": "kJ-rvX2DcMU"
+  },
+  {
+    "title": "Tu Hai Meri Zindagi",
+    "artist": "Himesh Reshammiya, Rajashri Bag",
+    "film": null,
+    "year": 2005,
+    "singers": "Himesh Reshammiya, Rajashri Bag",
+    "side": "B",
+    "duration": 273,
+    "q": "Tu Hai Meri Zindagi Himesh Reshammiya, Rajashri Bag",
+    "yt": "Ei6SonN0NkE"
   }
 ];
 
@@ -133,8 +205,9 @@ window.SITE = {
   "name": "Himesh Reshammiya",
   "tagline": "One cap, one nasal high note, a thousand ringtone hits.",
   "glyph": "♫",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLEOiStG7CxDKEx0W4AMsDlEDk2qrlns0I",
+  "ytPlaylist": null,
   "maxSeconds": null
 };

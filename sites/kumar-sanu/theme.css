@@ -29,3 +29,12 @@
         background:#e3b04b66;animation:mote 12s linear infinite;animation-delay:var(--d)}
       @keyframes mote{to{transform:translate(-14px,-114vh);opacity:0}}
       @media(max-width:640px){.vinyl{bottom:-40vh}}
+/* Generated station cover art — a layered token gradient gives every station
+   its own designed frame behind the artwork; the YouTube thumbnail (or the
+   glyph fallback) composes on top, letterboxed when needed. */
+.art {
+  background:
+    radial-gradient(130% 90% at 50% 0%, #e3b04b30, transparent 62%),
+    radial-gradient(130% 90% at 85% 100%, #c96f4a26, transparent 55%),
+    linear-gradient(165deg, #17100a 0%, #05060a 100%);
+}

@@ -4,142 +4,222 @@ window.PLAYLIST = [
   {
     "title": "Phir Mohabbat",
     "artist": "Arijit Singh, Mithoon",
+    "film": "Murder 2",
     "year": 2011,
-    "q": "Phir Mohabbat Arijit Singh, Mithoon",
-    "yt": null
+    "singers": "Arijit Singh, Mithoon",
+    "side": "A",
+    "duration": 349,
+    "q": "Phir Mohabbat Arijit Singh, Mithoon Murder 2",
+    "yt": "m1rcse8INWk"
   },
   {
     "title": "Duaa",
     "artist": "Arijit Singh, Nandini Srikar",
+    "film": "Shanghai",
     "year": 2012,
-    "q": "Duaa Arijit Singh, Nandini Srikar",
-    "yt": null
+    "singers": "Arijit Singh, Nandini Srikar",
+    "side": "A",
+    "duration": 261,
+    "q": "Duaa Arijit Singh, Nandini Srikar Shanghai",
+    "yt": "M_V8FLrll9w"
   },
   {
     "title": "Raabta",
     "artist": "Arijit Singh, Hamsika Iyer",
+    "film": "Agent Vinod",
     "year": 2012,
-    "q": "Raabta Arijit Singh, Hamsika Iyer",
-    "yt": "piUHBTXsoiY"
+    "singers": "Arijit Singh, Hamsika Iyer",
+    "side": "A",
+    "duration": 233,
+    "q": "Raabta Arijit Singh, Hamsika Iyer Agent Vinod",
+    "yt": "zlt38OOqwDc"
   },
   {
     "title": "Tum Hi Ho",
     "artist": "Arijit Singh",
+    "film": "Aashiqui 2",
     "year": 2013,
-    "q": "Tum Hi Ho Arijit Singh",
-    "yt": "fsiPzT50ZiM"
+    "singers": "Arijit Singh",
+    "side": "A",
+    "duration": 300,
+    "q": "Tum Hi Ho Arijit Singh Aashiqui 2",
+    "yt": "81qmmlsIE3k"
   },
   {
     "title": "Chahun Main Ya Naa",
     "artist": "Arijit Singh, Palak Muchhal",
+    "film": "Aashiqui 2",
     "year": 2013,
-    "q": "Chahun Main Ya Naa Arijit Singh, Palak Muchhal",
-    "yt": null
+    "singers": "Arijit Singh, Palak Muchhal",
+    "side": "A",
+    "duration": 241,
+    "q": "Chahun Main Ya Naa Arijit Singh, Palak Muchhal Aashiqui 2",
+    "yt": "VdyBtGaspss"
   },
   {
     "title": "Ilahi",
     "artist": "Arijit Singh",
+    "film": "Yeh Jawaani Hai Deewani",
     "year": 2013,
-    "q": "Ilahi Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh",
+    "side": "A",
+    "duration": 204,
+    "q": "Ilahi Arijit Singh Yeh Jawaani Hai Deewani",
+    "yt": "fdubeMFwuGs"
+  },
+  {
+    "title": "Suno Na Sangemarmar",
+    "artist": "Arijit Singh, Jackky Bhagnani, Neha Sharma",
+    "film": "Youngistaan",
+    "year": 2014,
+    "singers": "Arijit Singh, Jackky Bhagnani, Neha Sharma",
+    "side": "A",
+    "duration": 215,
+    "q": "Suno Na Sangemarmar Arijit Singh, Jackky Bhagnani, Neha Sharma Youngistaan",
+    "yt": "83pr5QLz6Bc"
   },
   {
     "title": "Muskurane",
-    "artist": "Arijit Singh",
+    "artist": "Arijit Singh, Jeet Gannguli",
+    "film": "City Lights",
     "year": 2014,
-    "q": "Muskurane Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh, Jeet Gannguli",
+    "side": "A",
+    "duration": 341,
+    "q": "Muskurane Arijit Singh, Jeet Gannguli City Lights",
+    "yt": "2ltGXfmI6mk"
   },
   {
     "title": "Samjhawan",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "Humpty Sharma Ki Dulhania",
     "year": 2014,
-    "q": "Samjhawan Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "A",
+    "duration": 266,
+    "q": "Samjhawan Arijit Singh, Shreya Ghoshal Humpty Sharma Ki Dulhania",
+    "yt": "H2f7MZaw3Yo"
   },
   {
     "title": "Manwa Laage",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "Happy New Year",
     "year": 2014,
-    "q": "Manwa Laage Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "A",
+    "duration": 269,
+    "q": "Manwa Laage Arijit Singh, Shreya Ghoshal Happy New Year",
+    "yt": "d8IT-16kA8M"
   },
   {
     "title": "Sooraj Dooba Hain",
     "artist": "Arijit Singh, Aditi Singh Sharma",
+    "film": "Roy",
     "year": 2015,
-    "q": "Sooraj Dooba Hain Arijit Singh, Aditi Singh Sharma",
-    "yt": null
+    "singers": "Arijit Singh, Aditi Singh Sharma",
+    "side": "B",
+    "duration": 248,
+    "q": "Sooraj Dooba Hain Arijit Singh, Aditi Singh Sharma Roy",
+    "yt": "nJZcbidTutE"
   },
   {
     "title": "Gerua",
     "artist": "Arijit Singh, Antara Mitra",
+    "film": "Dilwale",
     "year": 2015,
-    "q": "Gerua Arijit Singh, Antara Mitra",
-    "yt": null
-  },
-  {
-    "title": "Janam Janam",
-    "artist": "Arijit Singh, Antara Mitra",
-    "year": 2015,
-    "q": "Janam Janam Arijit Singh, Antara Mitra",
-    "yt": null
+    "singers": "Arijit Singh, Antara Mitra",
+    "side": "B",
+    "duration": 289,
+    "q": "Gerua Arijit Singh, Antara Mitra Dilwale",
+    "yt": "NMegJueUzUk"
   },
   {
     "title": "Ae Dil Hai Mushkil",
     "artist": "Arijit Singh",
+    "film": "Ae Dil Hai Mushkil",
     "year": 2016,
-    "q": "Ae Dil Hai Mushkil Arijit Singh",
-    "yt": "wx89ZdkwtS8"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 301,
+    "q": "Ae Dil Hai Mushkil Arijit Singh Ae Dil Hai Mushkil",
+    "yt": "6FURuLYrR_Q"
   },
   {
     "title": "Channa Mereya",
     "artist": "Arijit Singh",
+    "film": "Ae Dil Hai Mushkil",
     "year": 2016,
-    "q": "Channa Mereya Arijit Singh",
-    "yt": "FO9rBogdRRQ"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 292,
+    "q": "Channa Mereya Arijit Singh Ae Dil Hai Mushkil",
+    "yt": "jglVv0JfZUc"
   },
   {
     "title": "Enna Sona",
     "artist": "Arijit Singh, Shreya Ghoshal",
+    "film": "OK Jaanu",
     "year": 2017,
-    "q": "Enna Sona Arijit Singh, Shreya Ghoshal",
-    "yt": null
+    "singers": "Arijit Singh, Shreya Ghoshal",
+    "side": "B",
+    "duration": 221,
+    "q": "Enna Sona Arijit Singh, Shreya Ghoshal OK Jaanu",
+    "yt": "mrdRHsIkK_c"
   },
   {
     "title": "Zaalima",
     "artist": "Arijit Singh, Harshdeep Kaur",
+    "film": "Raees",
     "year": 2017,
-    "q": "Zaalima Arijit Singh, Harshdeep Kaur",
-    "yt": "eXkHvT--DBU"
+    "singers": "Arijit Singh, Harshdeep Kaur",
+    "side": "B",
+    "duration": 307,
+    "q": "Zaalima Arijit Singh, Harshdeep Kaur Raees",
+    "yt": "hhdSyBHuI88"
   },
   {
     "title": "Hawayein",
     "artist": "Arijit Singh",
+    "film": "Jab Harry Met Sejal",
     "year": 2017,
-    "q": "Hawayein Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 292,
+    "q": "Hawayein Arijit Singh Jab Harry Met Sejal",
+    "yt": "cYOB941gyXI"
   },
   {
     "title": "Tera Yaar Hoon Main",
-    "artist": "Arijit Singh",
+    "artist": "Arijit Singh, Rochak Kohli",
+    "film": "Sonu Ke Titu Ki Sweety",
     "year": 2018,
-    "q": "Tera Yaar Hoon Main Arijit Singh",
-    "yt": null
+    "singers": "Arijit Singh, Rochak Kohli",
+    "side": "B",
+    "duration": 268,
+    "q": "Tera Yaar Hoon Main Arijit Singh, Rochak Kohli Sonu Ke Titu Ki Sweety",
+    "yt": "EatzcaVJRMs"
   },
   {
     "title": "Khairiyat",
     "artist": "Arijit Singh",
+    "film": "Chhichhore",
     "year": 2019,
-    "q": "Khairiyat Arijit Singh",
-    "yt": "qTAegUy7mo4"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 207,
+    "q": "Khairiyat Arijit Singh Chhichhore",
+    "yt": "DMRRC0rwO_I"
   },
   {
     "title": "Kesariya",
     "artist": "Arijit Singh",
+    "film": "Brahmastra",
     "year": 2022,
-    "q": "Kesariya Arijit Singh",
-    "yt": "6mr4cYJ7yew"
+    "singers": "Arijit Singh",
+    "side": "B",
+    "duration": 173,
+    "q": "Kesariya Arijit Singh Brahmastra",
+    "yt": "BddP6PYo2gs"
   }
 ];
 
@@ -147,8 +227,9 @@ window.SITE = {
   "name": "Arijit Singh",
   "tagline": "One unread chat, city rain, and a voice that reads it out loud.",
   "glyph": "☂",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLizEqzsgQvPp8kTHGV9o6bjkz6t0TJtjm",
+  "ytPlaylist": null,
   "maxSeconds": null
 };

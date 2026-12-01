@@ -4,128 +4,222 @@ window.PLAYLIST = [
   {
     "title": "Papa Kehte Hain",
     "artist": "Udit Narayan",
+    "film": "Qayamat Se Qayamat Tak",
     "year": 1988,
-    "q": "Papa Kehte Hain Udit Narayan",
-    "yt": "ngBEVUKnhgY"
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 367,
+    "q": "Papa Kehte Hain Udit Narayan Qayamat Se Qayamat Tak",
+    "yt": "FEvBiayarlc"
   },
   {
     "title": "Ae Mere Humsafar",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Qayamat Se Qayamat Tak",
     "year": 1988,
-    "q": "Ae Mere Humsafar Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 314,
+    "q": "Ae Mere Humsafar Udit Narayan, Alka Yagnik Qayamat Se Qayamat Tak",
+    "yt": "sWqjZpBtcxc"
   },
   {
     "title": "Pehla Nasha",
     "artist": "Udit Narayan, Sadhana Sargam",
+    "film": "Jo Jeeta Wohi Sikandar",
     "year": 1992,
-    "q": "Pehla Nasha Udit Narayan, Sadhana Sargam",
-    "yt": null
-  },
-  {
-    "title": "Dhak Dhak Karne Laga",
-    "artist": "Anuradha Paudwal, Udit Narayan",
-    "year": 1992,
-    "q": "Dhak Dhak Karne Laga Anuradha Paudwal, Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan, Sadhana Sargam",
+    "side": "A",
+    "duration": 308,
+    "q": "Pehla Nasha Udit Narayan, Sadhana Sargam Jo Jeeta Wohi Sikandar",
+    "yt": "Ki41AKu0iHc"
   },
   {
     "title": "Jaadu Teri Nazar",
     "artist": "Udit Narayan",
+    "film": "Darr",
     "year": 1993,
-    "q": "Jaadu Teri Nazar Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 303,
+    "q": "Jaadu Teri Nazar Udit Narayan Darr",
+    "yt": "FD3vgLOEdgk"
   },
   {
     "title": "Tu Cheez Badi Hai Mast",
     "artist": "Udit Narayan, Kavita Krishnamurthy",
+    "film": "Mohra",
     "year": 1994,
-    "q": "Tu Cheez Badi Hai Mast Udit Narayan, Kavita Krishnamurthy",
-    "yt": null
+    "singers": "Udit Narayan, Kavita Krishnamurthy",
+    "side": "A",
+    "duration": 373,
+    "q": "Tu Cheez Badi Hai Mast Udit Narayan, Kavita Krishnamurthy Mohra",
+    "yt": "bH_8yww6BAI"
   },
   {
-    "title": "Ho Gaya Hai Tujhko To Pyar Hai",
-    "artist": "Udit Narayan, Lata Mangeshkar",
+    "title": "Tip Tip Barsa Paani",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Mohra",
+    "year": 1994,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 365,
+    "q": "Tip Tip Barsa Paani Udit Narayan, Alka Yagnik Mohra",
+    "yt": "BtlnpBb4O8E"
+  },
+  {
+    "title": "Raja Ko Rani Se Pyar Ho Gaya",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Akele Hum Akele Tum",
     "year": 1995,
-    "q": "Ho Gaya Hai Tujhko To Pyar Hai Udit Narayan, Lata Mangeshkar",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 284,
+    "q": "Raja Ko Rani Se Pyar Ho Gaya Udit Narayan, Alka Yagnik Akele Hum Akele Tum",
+    "yt": "t5JSLRB9ZAU"
   },
   {
     "title": "Mehndi Laga Ke Rakhna",
     "artist": "Udit Narayan, Lata Mangeshkar",
+    "film": "Dilwale Dulhania Le Jayenge",
     "year": 1995,
-    "q": "Mehndi Laga Ke Rakhna Udit Narayan, Lata Mangeshkar",
-    "yt": null
+    "singers": "Udit Narayan, Lata Mangeshkar",
+    "side": "A",
+    "duration": 281,
+    "q": "Mehndi Laga Ke Rakhna Udit Narayan, Lata Mangeshkar Dilwale Dulhania Le Jayenge",
+    "yt": "-bNwqXvMuB8"
   },
   {
     "title": "Ruk Ja O Dil Deewane",
     "artist": "Udit Narayan",
+    "film": "Dilwale Dulhania Le Jayenge",
     "year": 1995,
-    "q": "Ruk Ja O Dil Deewane Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "A",
+    "duration": 237,
+    "q": "Ruk Ja O Dil Deewane Udit Narayan Dilwale Dulhania Le Jayenge",
+    "yt": "jBpRItrod-Q"
   },
   {
     "title": "Pardesi Pardesi",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Raja Hindustani",
     "year": 1996,
-    "q": "Pardesi Pardesi Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "A",
+    "duration": 705,
+    "q": "Pardesi Pardesi Udit Narayan, Alka Yagnik Raja Hindustani",
+    "yt": "QKfGl39ZJWI"
   },
   {
     "title": "Kuch Kuch Hota Hai",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kuch Kuch Hota Hai",
     "year": 1998,
-    "q": "Kuch Kuch Hota Hai Udit Narayan, Alka Yagnik",
-    "yt": null
-  },
-  {
-    "title": "Ladki Badi Anjani Hai",
-    "artist": "Udit Narayan, Alka Yagnik",
-    "year": 1998,
-    "q": "Ladki Badi Anjani Hai Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 309,
+    "q": "Kuch Kuch Hota Hai Udit Narayan, Alka Yagnik Kuch Kuch Hota Hai",
+    "yt": "bKZTnnFU9HA"
   },
   {
     "title": "Chand Chhupa Badal Mein",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Hum Dil De Chuke Sanam",
     "year": 1999,
-    "q": "Chand Chhupa Badal Mein Udit Narayan, Alka Yagnik",
-    "yt": "lqYUYuw0b1k"
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 356,
+    "q": "Chand Chhupa Badal Mein Udit Narayan, Alka Yagnik Hum Dil De Chuke Sanam",
+    "yt": "9a6UaCBEV6o"
   },
   {
     "title": "Kaho Naa Pyaar Hai",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kaho Naa Pyaar Hai",
     "year": 2000,
-    "q": "Kaho Naa Pyaar Hai Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 361,
+    "q": "Kaho Naa Pyaar Hai Udit Narayan, Alka Yagnik Kaho Naa Pyaar Hai",
+    "yt": "-LESbtPT8uw"
   },
   {
     "title": "Main Nikla Gaddi Leke",
     "artist": "Udit Narayan",
+    "film": "Gadar",
     "year": 2001,
-    "q": "Main Nikla Gaddi Leke Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan",
+    "side": "B",
+    "duration": 287,
+    "q": "Main Nikla Gaddi Leke Udit Narayan Gadar",
+    "yt": "IJNR_UVLDhs"
   },
   {
     "title": "Udja Kale Kawan",
-    "artist": "Udit Narayan",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Gadar",
     "year": 2001,
-    "q": "Udja Kale Kawan Udit Narayan",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 313,
+    "q": "Udja Kale Kawan Udit Narayan, Alka Yagnik Gadar",
+    "yt": "dOd7mmzCzpI"
+  },
+  {
+    "title": "Yeh Ladka Hai Allah",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 313,
+    "q": "Yeh Ladka Hai Allah Udit Narayan, Alka Yagnik Kabhi Khushi Kabhie Gham",
+    "yt": "BE8_rNJOQ-0"
+  },
+  {
+    "title": "Bole Chudiyan",
+    "artist": "Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar",
+    "film": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "singers": "Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar",
+    "side": "B",
+    "duration": 404,
+    "q": "Bole Chudiyan Udit Narayan, Alka Yagnik, Sonu Nigam, Amit Kumar Kabhi Khushi Kabhie Gham",
+    "yt": "IBvg3WeqP1U"
   },
   {
     "title": "Idhar Chala Main Udhar Chala",
     "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Koi Mil Gaya",
     "year": 2003,
-    "q": "Idhar Chala Main Udhar Chala Udit Narayan, Alka Yagnik",
-    "yt": null
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 341,
+    "q": "Idhar Chala Main Udhar Chala Udit Narayan, Alka Yagnik Koi Mil Gaya",
+    "yt": "iQPg7ht5aHU"
+  },
+  {
+    "title": "Laal Dupatta",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "film": "Mujhse Shaadi Karogi",
+    "year": 2004,
+    "singers": "Udit Narayan, Alka Yagnik",
+    "side": "B",
+    "duration": 299,
+    "q": "Laal Dupatta Udit Narayan, Alka Yagnik Mujhse Shaadi Karogi",
+    "yt": "1jjDs69WWUQ"
   },
   {
     "title": "Main Yahaan Hoon",
     "artist": "Udit Narayan",
+    "film": "Veer-Zaara",
     "year": 2004,
-    "q": "Main Yahaan Hoon Udit Narayan",
-    "yt": "yqtGt2IjyKg"
+    "singers": "Udit Narayan",
+    "side": "B",
+    "duration": 297,
+    "q": "Main Yahaan Hoon Udit Narayan Veer-Zaara",
+    "yt": "m6Y8xEfyXTs"
   }
 ];
 
@@ -133,8 +227,9 @@ window.SITE = {
   "name": "Udit Narayan",
   "tagline": "First love, second-hand bicycle, one voice that never aged.",
   "glyph": "♥",
-  "shuffle": true,
+  "shuffle": false,
+  "tape": true,
   "searchFallback": true,
-  "ytPlaylist": "PLHNOeF1Yw3i0Swt9LUXe5azHLMDn7V-ng",
+  "ytPlaylist": null,
   "maxSeconds": null
 };
